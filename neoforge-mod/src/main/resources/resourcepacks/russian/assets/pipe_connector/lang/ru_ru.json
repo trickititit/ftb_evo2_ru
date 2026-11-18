@@ -2,7 +2,6 @@
   "item.pipe_connector.pipe_connector": "Соединитель трубы",
   "item.pipe_connector.message.holdValidItem": "Вы должны держать в левой руке действительную трубку.",
   "item.pipe_connector.gui.button.tooltip.disabledButtonHoldValidItem": "Вы должны держать в левой руке действительную трубку.",
-  "item.pipe_connector.message.UpSideNotAllowed": "Вы не можете подключить трубу к верхней части блока.",
   "item.pipe_connector.message.firstPositionSet": "1-я позиция выбрана: %s",
   "item.pipe_connector.message.secondPositionSet": "2-я позиция выбрана: %s",
   "item.pipe_connector.message.resettingPositions": "Сброс позиций",
@@ -97,5 +96,6 @@
   "item.pipe_connector.message.replaceSeedChanged": "Выбранная труба изменилась или была удалена – выберите ее еще раз",
   "item.pipe_connector.message.replaceWrongFamily": "%s не может заменить %s - трубы должны быть из одного мода",
   "item.pipe_connector.message.replaceSameAsTarget": "Выбранный путь уже состоит из этой трубы",
-  "item.pipe_connector.message.replaceEioDowngrade": "Ender IO каналы можно менять только при обновлении — понижение версии не поддерживается."
+  "item.pipe_connector.message.replaceEioDowngrade": "Ender IO каналы можно менять только при обновлении — понижение версии не поддерживается.",
+  "item.pipe_connector.message.topNodeBlockReached": "Трубы не могут проходить через %s: над ним расположена точка маршрута."
 }

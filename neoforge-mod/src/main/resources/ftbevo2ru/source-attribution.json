@@ -66,6 +66,19 @@
     ]
   },
   {
+    "jar": "ae2helpers-26.1.2-1.1.0.jar",
+    "namespaces": [
+      "ae2helpers"
+    ],
+    "license": "MIT License",
+    "mods": [
+      {
+        "name": "ae2helpers",
+        "authors": "rearth"
+      }
+    ]
+  },
+  {
     "jar": "ae2importexportcard-26.1.2-2.3.1.jar",
     "namespaces": [
       "ae2",
@@ -94,7 +107,7 @@
     ]
   },
   {
-    "jar": "ae2wtlib-26.1.2-beta.jar",
+    "jar": "ae2wtlib-26.1.3-beta.jar",
     "namespaces": [
       "ae2",
       "ae2wtlib"
@@ -238,7 +251,7 @@
     ]
   },
   {
-    "jar": "apothic_compats-0.3.1.jar",
+    "jar": "apothic_compats-0.3.1.1.jar",
     "namespaces": [
       "apotheosis",
       "apothic_compats"
@@ -318,7 +331,7 @@
     ]
   },
   {
-    "jar": "applied_oritech-1.0.6-26.1.2.jar",
+    "jar": "applied_oritech-1.0.7fix-26.1.2.jar",
     "namespaces": [
       "applied_oritech"
     ],
@@ -501,7 +514,7 @@
     ]
   },
   {
-    "jar": "baubley-heart-canisters-26.1.2-1.8.0.jar",
+    "jar": "baubley-heart-canisters-26.1.2-1.9.0.jar",
     "namespaces": [
       "bhc"
     ],
@@ -657,7 +670,7 @@
     ]
   },
   {
-    "jar": "cakesticklib-1.18.2.jar",
+    "jar": "cakesticklib-1.20.jar",
     "namespaces": [
       "cakesticklib"
     ],
@@ -735,7 +748,7 @@
     ]
   },
   {
-    "jar": "collective-26.1.2-8.85.jar",
+    "jar": "collective-26.1.2-8.87.jar",
     "namespaces": [
       "collective"
     ],
@@ -761,7 +774,7 @@
     ]
   },
   {
-    "jar": "colossal_reactors-2.6.0.0.0-neoforge-26.1.2.jar",
+    "jar": "colossal_reactors-2.6.0.1.1-neoforge-26.1.2.jar",
     "namespaces": [
       "colossal_reactors"
     ],
@@ -891,7 +904,7 @@
     ]
   },
   {
-    "jar": "cookingforblockheads-neoforge-26.1.2-26.1.2.6.jar",
+    "jar": "cookingforblockheads-neoforge-26.1.2-26.1.2.7.jar",
     "namespaces": [
       "cookingforblockheads"
     ],
@@ -995,7 +1008,7 @@
     ]
   },
   {
-    "jar": "cyclopscore-26.1.2-neoforge-1.31.4.jar",
+    "jar": "cyclopscore-26.1.2-neoforge-1.31.5.jar",
     "namespaces": [
       "cyclopscore"
     ],
@@ -1152,7 +1165,7 @@
     ]
   },
   {
-    "jar": "easy_npc-neoforge-26.1.2-7.18.0.jar",
+    "jar": "easy_npc-neoforge-26.1.2-7.19.0.jar",
     "namespaces": [
       "easy_npc",
       "easy_npc_example"
@@ -1231,7 +1244,7 @@
     ]
   },
   {
-    "jar": "enderio-9.0.6-alpha.jar",
+    "jar": "enderio-9.0.7-alpha.jar",
     "namespaces": [
       "enderio"
     ],
@@ -1257,7 +1270,7 @@
     ]
   },
   {
-    "jar": "enderio_evolution-4.0.6-NeoForge-26.1.2.jar",
+    "jar": "enderio_evolution-4.0.9-NeoForge-26.1.2.jar",
     "namespaces": [
       "enderio_evolution"
     ],
@@ -1270,7 +1283,7 @@
     ]
   },
   {
-    "jar": "energizedpower-3.0.7-26.1.x-neoforge.jar",
+    "jar": "energizedpower-3.0.11-26.1.x-neoforge.jar",
     "namespaces": [
       "energizedpower"
     ],
@@ -1309,7 +1322,7 @@
     ]
   },
   {
-    "jar": "entityculling-neoforge-1.11.3-mc26.1.2.jar",
+    "jar": "entityculling-neoforge-1.12.1-mc26.1.2.jar",
     "namespaces": [
       "entityculling"
     ],
@@ -1335,7 +1348,7 @@
     ]
   },
   {
-    "jar": "evilcraft-26.1.2-neoforge-1.2.110.jar",
+    "jar": "evilcraft-26.1.2-neoforge-1.2.112.jar",
     "namespaces": [
       "evilcraft",
       "evilcraftcompat"
@@ -1484,7 +1497,7 @@
     ]
   },
   {
-    "jar": "ForceCraft-26.1.2-7.0.2.jar",
+    "jar": "ForceCraft-26.1.2-7.0.6.jar",
     "namespaces": [
       "forcecraft"
     ],
@@ -1577,7 +1590,7 @@
     ]
   },
   {
-    "jar": "ftb-backups-3-26.1.2.2.jar",
+    "jar": "ftb-backups-3-26.1.2.3.jar",
     "namespaces": [
       "ftbbackups3"
     ],
@@ -1590,7 +1603,7 @@
     ]
   },
   {
-    "jar": "ftb-chunks-neoforge-26.1.2.10.jar",
+    "jar": "ftb-chunks-neoforge-26.1.2.11.jar",
     "namespaces": [
       "ae2",
       "ftbchunks",
@@ -1632,7 +1645,7 @@
     ]
   },
   {
-    "jar": "ftb-evolution-companion-26.1.2.29.jar",
+    "jar": "ftb-evolution-companion-26.1.2.32.jar",
     "namespaces": [
       "ftb",
       "ftbevolutioncompanion"
@@ -1763,7 +1776,7 @@
     ]
   },
   {
-    "jar": "functionalstorage-26.1.2-1.6.4.jar",
+    "jar": "functionalstorage-26.1.2-1.6.5.jar",
     "namespaces": [
       "functionalstorage"
     ],
@@ -1932,7 +1945,7 @@
     ]
   },
   {
-    "jar": "hephaestus_tools-neoforge-26.1.2-1.0.11.jar",
+    "jar": "hephaestus_tools-neoforge-26.1.2-1.0.12.jar",
     "namespaces": [
       "hephaestus_tools"
     ],
@@ -2049,7 +2062,7 @@
     ]
   },
   {
-    "jar": "integrateddynamics-26.1.2-neoforge-1.37.0.jar",
+    "jar": "integrateddynamics-26.1.2-neoforge-1.37.1.jar",
     "namespaces": [
       "integrateddynamics",
       "integrateddynamicscompat"
@@ -2067,7 +2080,7 @@
     ]
   },
   {
-    "jar": "integratedterminals-26.1.2-neoforge-1.11.1.jar",
+    "jar": "integratedterminals-26.1.2-neoforge-1.11.2.jar",
     "namespaces": [
       "cyclopscore",
       "integratedterminals",
@@ -2168,7 +2181,7 @@
     ]
   },
   {
-    "jar": "irons_artifice-26.1.2-1.1.1.jar",
+    "jar": "irons_artifice-26.1.2-1.2.0.jar",
     "namespaces": [
       "irons_artifice"
     ],
@@ -2207,7 +2220,7 @@
     ]
   },
   {
-    "jar": "iska_lib-1.14.0.0.0-neoforge-26.1.2.jar",
+    "jar": "iska_lib-1.14.0.1.0-neoforge-26.1.2.jar",
     "namespaces": [
       "iska_lib"
     ],
@@ -2350,7 +2363,7 @@
     ]
   },
   {
-    "jar": "justdynathings-2.0-alpha-build-14.jar",
+    "jar": "justdynathings-2.0-b1.jar",
     "namespaces": [
       "justdirethings",
       "justdynathings"
@@ -2364,7 +2377,7 @@
     ]
   },
   {
-    "jar": "justenoughcraftingtables-neoforge-26.1.2-1.0.1.jar",
+    "jar": "justenoughcraftingtables-neoforge-26.1.2-1.0.2.jar",
     "namespaces": [
       "justenoughcraftingtables"
     ],
@@ -2482,7 +2495,7 @@
     ]
   },
   {
-    "jar": "little-big-redstone-1.9.11-26.1.2.jar",
+    "jar": "little-big-redstone-1.9.12-26.1.2.jar",
     "namespaces": [
       "little_big_redstone"
     ],
@@ -2508,7 +2521,7 @@
     ]
   },
   {
-    "jar": "logisticsnetworks-26.1.2-1.13.0.jar",
+    "jar": "logisticsnetworks-26.1.2-1.14.0.jar",
     "namespaces": [
       "logisticsnetworks"
     ],
@@ -2573,7 +2586,7 @@
     ]
   },
   {
-    "jar": "malisisdoorsreborn-neoforge-26.1.2-1.0.17.jar",
+    "jar": "malisisdoorsreborn-neoforge-26.1.2-1.0.19.jar",
     "namespaces": [
       "malisisdoorsreborn"
     ],
@@ -2608,6 +2621,19 @@
       {
         "name": "Mystical Agriculture Tiered Crystals",
         "authors": "Electrolyte"
+      }
+    ]
+  },
+  {
+    "jar": "mcjtylib-26.1.2-10.0.3.jar",
+    "namespaces": [
+      "mcjtylib"
+    ],
+    "license": "MIT",
+    "mods": [
+      {
+        "name": "McJtyLib",
+        "authors": "McJty"
       }
     ]
   },
@@ -2703,7 +2729,7 @@
     ]
   },
   {
-    "jar": "meinfinitycell-26.1-1.0.0.jar",
+    "jar": "meinfinitycell-26.1-1.1.0.jar",
     "namespaces": [
       "meinfinitycell"
     ],
@@ -2795,7 +2821,7 @@
     ]
   },
   {
-    "jar": "modonomicon-26.1.2-neoforge-2.20.1.jar",
+    "jar": "modonomicon-26.1.2-neoforge-2.20.2.jar",
     "namespaces": [
       "modonomicon"
     ],
@@ -2938,7 +2964,7 @@
     ]
   },
   {
-    "jar": "mystianapiary-neoforge-1.10.jar",
+    "jar": "mystianapiary-neoforge-1.11.jar",
     "namespaces": [
       "mystianapiary"
     ],
@@ -3005,7 +3031,7 @@
     ]
   },
   {
-    "jar": "nautec-26.1.2-NeoForge-2.0.27.jar",
+    "jar": "nautec-26.1.2-NeoForge-2.0.28.jar",
     "namespaces": [
       "nautec"
     ],
@@ -3096,7 +3122,7 @@
     ]
   },
   {
-    "jar": "occultism-26.1.2-neoforge-1.262.0.jar",
+    "jar": "occultism-26.1.2-neoforge-1.265.0.jar",
     "namespaces": [
       "occultism"
     ],
@@ -3122,7 +3148,7 @@
     ]
   },
   {
-    "jar": "oritech-2.0.0-exp12.jar",
+    "jar": "oritech-2.0.0-exp13.jar",
     "namespaces": [
       "oracle_index",
       "oritech"
@@ -3188,7 +3214,7 @@
     ]
   },
   {
-    "jar": "pipe_connector-neoforge-0.6.8.jar",
+    "jar": "pipe_connector-neoforge-0.6.11.jar",
     "namespaces": [
       "pipe_connector"
     ],
@@ -3293,7 +3319,7 @@
     ]
   },
   {
-    "jar": "productivefarming-26.1.2-0.14.0.jar",
+    "jar": "productivefarming-26.1.2-0.14.1.jar",
     "namespaces": [
       "productivefarming"
     ],
@@ -3502,7 +3528,7 @@
     ]
   },
   {
-    "jar": "reliquary-26.1.2-2.0.100.1592.jar",
+    "jar": "reliquary-26.1.2-2.0.101.1598.jar",
     "namespaces": [
       "reliquary"
     ],
@@ -3515,7 +3541,7 @@
     ]
   },
   {
-    "jar": "Replication-26.1.2-1.2.8.jar",
+    "jar": "Replication-26.1.2-1.2.9.jar",
     "namespaces": [
       "replication"
     ],
@@ -3563,6 +3589,47 @@
       {
         "name": "Retro Factory Manager",
         "authors": "Saereth"
+      }
+    ]
+  },
+  {
+    "jar": "rftoolsbase-26.1.2-7.0.2.jar",
+    "namespaces": [
+      "rftoolsbase"
+    ],
+    "license": "MIT License https://github.com/McJtyMods/RFToolsBase/blob/1.16/LICENCE",
+    "mods": [
+      {
+        "name": "RFToolsBase",
+        "authors": "Not declared"
+      }
+    ]
+  },
+  {
+    "jar": "rftoolsbuilder-26.1.2-8.0.0.jar",
+    "namespaces": [
+      "rftoolsbase",
+      "rftoolsbuilder"
+    ],
+    "license": "MIT",
+    "mods": [
+      {
+        "name": "RFToolsBuilder",
+        "authors": "Not declared"
+      }
+    ]
+  },
+  {
+    "jar": "rftoolsutility-26.1.2-8.0.0.jar",
+    "namespaces": [
+      "rftoolsbase",
+      "rftoolsutility"
+    ],
+    "license": "MIT License https://github.com/McJtyMods/RFToolsUtility/blob/1.21_neo/LICENCE",
+    "mods": [
+      {
+        "name": "RFToolsUtility",
+        "authors": "Not declared"
       }
     ]
   },
@@ -3749,7 +3816,7 @@
     ]
   },
   {
-    "jar": "sophisticatedbackpacks-26.1.2-3.26.19.2245.jar",
+    "jar": "sophisticatedbackpacks-26.1.2-3.26.21.2254.jar",
     "namespaces": [
       "sophisticatedbackpacks"
     ],
@@ -3762,7 +3829,7 @@
     ]
   },
   {
-    "jar": "sophisticatedcore-26.1.2-1.5.33.2466.jar",
+    "jar": "sophisticatedcore-26.1.2-1.5.39.2485.jar",
     "namespaces": [
       "sophisticatedcore"
     ],
@@ -3775,7 +3842,7 @@
     ]
   },
   {
-    "jar": "sophisticatedinventoryinteractions-26.1.2-0.1.19.231.jar",
+    "jar": "sophisticatedinventoryinteractions-26.1.2-0.1.20.237.jar",
     "namespaces": [
       "sophisticatedinventoryinteractions"
     ],
@@ -3801,7 +3868,7 @@
     ]
   },
   {
-    "jar": "sophisticatedstorage-26.1.2-1.5.129.2218.jar",
+    "jar": "sophisticatedstorage-26.1.2-1.5.132.2235.jar",
     "namespaces": [
       "sophisticatedstorage"
     ],
@@ -3853,7 +3920,7 @@
     ]
   },
   {
-    "jar": "stellaris-26.1.2-neoforge-2.0.10.jar",
+    "jar": "stellaris-26.1.2-neoforge-2.0.11.jar",
     "namespaces": [
       "stellaris"
     ],
@@ -3970,7 +4037,7 @@
     ]
   },
   {
-    "jar": "the_bumblezone-7.18.7-26.1.2-neoforge.jar",
+    "jar": "the_bumblezone-7.19.2-26.1.2-neoforge.jar",
     "namespaces": [
       "the_bumblezone"
     ],
@@ -3996,7 +4063,7 @@
     ]
   },
   {
-    "jar": "titanium-26.1.2-4.0.16.jar",
+    "jar": "titanium-26.1.2-4.0.17.jar",
     "namespaces": [
       "titanium"
     ],
@@ -4035,7 +4102,7 @@
     ]
   },
   {
-    "jar": "transparentae2-26.1.2-1.1.1.jar",
+    "jar": "transparentae2-26.1.2-1.2.0.jar",
     "namespaces": [
       "transparentae2"
     ],
@@ -4087,7 +4154,7 @@
     ]
   },
   {
-    "jar": "twilightforest-26.1.2-4.9.3850-universal.jar",
+    "jar": "twilightforest-26.1.2-4.9.3912-universal.jar",
     "namespaces": [
       "twilightforest"
     ],
@@ -4113,7 +4180,7 @@
     ]
   },
   {
-    "jar": "universalgrid-neoforge-26.1.2-1.0.2.jar",
+    "jar": "universalgrid-neoforge-26.1.2-1.0.3.jar",
     "namespaces": [
       "universalgrid"
     ],
@@ -4152,7 +4219,7 @@
     ]
   },
   {
-    "jar": "waystones-neoforge-26.1.2-26.1.2.17.jar",
+    "jar": "waystones-neoforge-26.1.2-26.1.2.18.jar",
     "namespaces": [
       "waystones"
     ],
@@ -4200,6 +4267,20 @@
       {
         "name": "Witchery: Forbidden Magic",
         "authors": "mrsterner"
+      }
+    ]
+  },
+  {
+    "jar": "xnet-26.1.2-8.0.1.jar",
+    "namespaces": [
+      "rftoolsbase",
+      "xnet"
+    ],
+    "license": "MIT License https://github.com/McJtyMods/XNet/blob/1.21_neo/LICENCE",
+    "mods": [
+      {
+        "name": "XNet",
+        "authors": "Not declared"
       }
     ]
   },

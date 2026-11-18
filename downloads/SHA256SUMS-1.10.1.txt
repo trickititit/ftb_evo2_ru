@@ -1,0 +1,4 @@
+6f26f87857d078cfd0cf70dbb3caf0882e3ce27d1a16d1f18966e8ce4a223dc4  ftb-evolution-2-russian-neoforge-26.1.2-1.6.0.jar
+e6b9f8c8188cf3c322fa43a2c5be324f6d41f06e63021c2394788c1cc0eaa5bb  ftb-evolution-2-russian-1.6.0-source.zip
+6fc92cf10ba88301897858fed8366176c6bd770d282eddc6c6704a7727ff1210  FTB-Evolution-2-1.10.1-RU-1.6.0-Client.zip
+374ab8a3547dfecb41af2a70031683ecf9d24143f02e51a6f91e2f90545c84bc  FTB-Evolution-2-1.10.1-RU-1.6.0-Server.zip

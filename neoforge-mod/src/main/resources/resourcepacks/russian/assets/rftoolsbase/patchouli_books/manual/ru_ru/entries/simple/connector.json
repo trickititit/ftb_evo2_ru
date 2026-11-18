@@ -1,0 +1,45 @@
+{
+  "name": "Соединительы",
+  "icon": "xnet:connector_red",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:connector_red": 0,
+    "xnet:connector_green": 0,
+    "xnet:connector_blue": 0,
+    "xnet:connector_yellow": 0,
+    "xnet:connector_routing": 0,
+    "xnet:advanced_connector_red": 0,
+    "xnet:advanced_connector_green": 0,
+    "xnet:advanced_connector_blue": 0,
+    "xnet:advanced_connector_yellow": 0,
+    "xnet:advanced_connector_routing": 0,
+    "xnet:connector_upgrade": 0
+  },
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Используйте разъем для подключения кабельной сети к блоку или машине. Откройте соединитель, чтобы дать ему имя и проверить, включен ли он."
+    },
+    {
+      "type": "text",
+      "text": "Усовершенствованные соединители поддерживают более высокую внутреннюю энергетическую емкость и более требовательные настройки. Они настраиваются так же, как и обычные соединители."
+    },
+    {
+      "type": "text",
+      "text": "Соединители маршрутизации предназначены для сетей маршрутизации. Используйте их для прокладки кабелей при соединении сетей через маршрутизаторы или беспроводные маршрутизаторы."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:connector_red"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:advanced_connector_red"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:connector_upgrade"
+    }
+  ]
+}

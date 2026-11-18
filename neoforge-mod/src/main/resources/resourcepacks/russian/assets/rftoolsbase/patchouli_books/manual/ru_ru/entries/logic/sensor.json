@@ -1,0 +1,14 @@
+{
+  "name": "Датчик",
+  "icon": "rftoolsutility:sensor",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:sensor": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "Датчик может обнаруживать различные объекты непосредственно перед своим входом (1 блок, 3 блока или 5 блоков). Он может обнаруживать размещаемые блоки, уровень роста урожая, количество объектов и т. д."
+    }
+  ]
+}

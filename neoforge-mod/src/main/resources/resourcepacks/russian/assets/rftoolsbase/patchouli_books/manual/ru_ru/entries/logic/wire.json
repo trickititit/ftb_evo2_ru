@@ -1,0 +1,19 @@
+{
+  "name": "Проволока",
+  "icon": "rftoolsutility:wire",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:wire": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Провод$() просто передает $(thing)входной сигнал$() на $(thing)выход$(). Просто, понятно, без лагов. Однако он может идти только по прямой. $(br2)С другой стороны, как и все другие блоки, сделанные с использованием $(l:rftoolsbase:basics/machine_bases)Машинных оснований$(), его можно размещать на стенах или потолках."
+    },
+    {
+      "type": "crafting",
+      "heading": "Wire",
+      "recipe": "rftoolsutility:wire"
+    }
+  ]
+}

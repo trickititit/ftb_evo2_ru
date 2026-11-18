@@ -1,0 +1,15 @@
+{
+  "name": "Композитор",
+  "icon": "rftoolsbuilder:composer",
+  "category": "rftoolsbase:category_rftoolsbuilder_projector",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:composer": 0
+  },
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Composer объединяет несколько карточек фигур в одну.$(br2)Каждую входную фигуру можно добавлять, вычитать или пересекать, что позволяет создавать более сложные фигуры из более простых карточек."
+    }
+  ]
+}

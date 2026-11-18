@@ -26,5 +26,7 @@
   "ftbchunks.gui.edit": "Изменить",
   "ftbchunks.gui.edit_waypoint": "Изменить метку",
   "key.category.ftbchunks.keys": "ФТБ-куски",
-  "minimap.info.ftbchunks.fps.title": "ФПС"
+  "minimap.info.ftbchunks.fps.title": "ФПС",
+  "ftbchunks.config.client.minimap.entity_heads": "Головы существ",
+  "ftbchunks.config.client.minimap.info.info_labels": "Показать информационные метки на мини-карте"
 }

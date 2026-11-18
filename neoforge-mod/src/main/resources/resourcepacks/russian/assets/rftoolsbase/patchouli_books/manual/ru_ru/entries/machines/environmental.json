@@ -1,0 +1,166 @@
+{
+  "name": "Экологический контролер",
+  "icon": "rftoolsutility:environmental_controller",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:environmental_controller": 0,
+    "rftoolsutility:module_template": 0,
+    "rftoolsutility:moduleplus_template": 0,
+    "rftoolsutility:blindness_module": 0,
+    "rftoolsutility:featherfalling_module": 0,
+    "rftoolsutility:featherfallingplus_module": 0,
+    "rftoolsutility:haste_module": 0,
+    "rftoolsutility:hasteplus_module": 0,
+    "rftoolsutility:flight_module": 0,
+    "rftoolsutility:glowing_module": 0,
+    "rftoolsutility:luck_module": 0,
+    "rftoolsutility:nightvision_module": 0,
+    "rftoolsutility:noteleport_module": 0,
+    "rftoolsutility:peaceful_module": 0,
+    "rftoolsutility:poison_module": 0,
+    "rftoolsutility:regeneration_module": 0,
+    "rftoolsutility:regenerationplus_module": 0,
+    "rftoolsutility:saturation_module": 0,
+    "rftoolsutility:saturationplus_module": 0,
+    "rftoolsutility:slowness_module": 0,
+    "rftoolsutility:speed_module": 0,
+    "rftoolsutility:speedplus_module": 0,
+    "rftoolsutility:waterbreathing_module": 0,
+    "rftoolsutility:weakness_module": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Контроллер окружения$() можно использовать для «наполнения» области различными эффектами. $(thing)Одновременно может поддерживаться до семи эффектов$(), но это увеличивает энергопотребление."
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:environmental_controller"
+    },
+    {
+      "type": "image",
+      "images": [
+        "rftoolsutility:textures/manual/env_controller_gui.png"
+      ],
+      "text": "Графический интерфейс контроллера"
+    },
+    {
+      "type": "text",
+      "text": "Пользовательский интерфейс имеет несколько примечательных элементов. $(br2)Слева расположены семь $(item)Слотов для модулей$(), куда вставляются активные модули. $(br2)Вверху находится ползунок для указания радиуса работы машины, а ниже расположены поля для минимального и максимального уровней Y. "
+    },
+    {
+      "type": "text",
+      "text": "Ниже находится фильтр, в котором вы можете назвать игроков, которые либо получат эффекты модулей, либо будут невосприимчивы к ним. Фильтр имеет семь режимов: «Все мобы и игроки», «Игроки в черном списке», «Игры в белом списке», «Пассивные мобы», «Враждебные мобы» ​​или «Враждебные и пассивные мобы». $(br2)Наконец, у нас есть кнопка для управления красным камнем (Вкл. для активации, Выкл. для активации или Игнорируется) и измеритель мощности в левом нижнем углу."
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:module_template",
+      "recipe2": "rftoolsutility:moduleplus_template"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:speed_module",
+      "text": "Этот модуль дает Скорость I всем допустимым целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:regeneration_module",
+      "text": "Этот модуль дает Регенерацию I всем действительным целям в радиусе действия. $(br2)использует: 0,0015 RF/тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:featherfalling_module",
+      "text": "Этот модуль вдвое уменьшит любой урон от падения, нанесенный всем действующим целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:glowing_module",
+      "text": "Этот модуль придает эффект свечения всем допустимым целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:haste_module",
+      "text": "Этот модуль дает Ускорение I всем действующим целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:nightvision_module",
+      "text": "Этот модуль обеспечивает ночное видение всем действующим целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:saturation_module",
+      "text": "Этот модуль дает насыщение всем допустимым целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:luck_module",
+      "text": "Этот модуль дает удачу всем действующим целям в радиусе действия. $(br2)использует: 0,002 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:peaceful_module",
+      "text": "Этот модуль предотвращает появление враждебных мобов в пределах досягаемости. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:featherfallingplus_module",
+      "text": "Этот модуль сводит на нет весь урон от падения, полученный всеми действительными целями в радиусе действия. $(br2)использует: 0,003 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:hasteplus_module",
+      "text": "Этот модуль дает Haste III всем действующим целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:waterbreathing_module",
+      "text": "Этот модуль дает водное дыхание всем действующим целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:flight_module",
+      "text": "Этот модуль дает $(thing)Творческий полет$() всем допустимым целям в радиусе действия. $(br2)использует: 0,004 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:regenerationplus_module",
+      "text": "Этот модуль дает Регенерацию III всем действительным целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:speedplus_module",
+      "text": "Этот модуль дает Скорость III всем действительным целям в радиусе действия. $(br2)использует: 0,003 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:saturationplus_module",
+      "text": "Этот модуль дает SaturationIII всем допустимым целям в радиусе действия. $(br2)использует: 0,003 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:noteleport_module",
+      "text": "Этот модуль предотвращает телепортацию шалкеров и эндерменов в пределах досягаемости. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:blindness_module",
+      "text": "Этот модуль дает слепоту всем действительным целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:poison_module",
+      "text": "Этот модуль отравляет все допустимые цели в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:weakness_module",
+      "text": "Этот модуль придает слабость всем действительным целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:slowness_module",
+      "text": "Этот модуль придает Медлительность всем допустимым целям в радиусе действия. $(br2)использует: 0,001 RF / тик (за блок в диапазоне)"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Улучшение машин",
+  "icon": "rftoolsbase:machine_infuser",
+  "category": "rftoolsbase:category_machines",
+  "extra_recipe_mappings": {
+    "rftoolsbase:machine_infuser": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Улучшатель машин$() расходует $(l:rftoolsbase:basics/dimensional_shards)осколки измерений$(), чтобы $(thing)повышать эффективность$() многих машин. Обычно снижается энергопотребление; некоторые устройства получают и другие преимущества.$(br2)$(thing)Улучшение$() самого улучшателя также снижает его энергопотребление."
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbase:machine_infuser",
+      "text": "Далее перечислены преимущества улучшения для машин из других установленных модов."
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsutility",
+      "title": "RFTools Utility",
+      "text": "$(li)$(l:rftoolsutility:machines/environmental)Контроллер окружения$() $(li)$(l:rftoolsutility:machines/dialing_device)Устройство набора$() $(li)$(l:rftoolsutility:machines/matter_receiver)Приёмник материи$() $(li)$(l:rftoolsutility:machines/matter_transmitter)Передатчик материи$() (+Скорость) $(li)$(l:rftoolsutility:machines/spawner)Spawner$() $(li)$(l:rftoolsutility:machines/matter_beamer)Излучатель материи$() (+Скорость, -Необходимые предметы) $(li)$(l:rftoolsutility:machines/screen_controller)Контроллер экрана$() (+Дальность) $(li)$(l:rftoolsutility:machines/crafter)Автосборщик$()"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsstorage",
+      "title": "RFTools Storage",
+      "text": "$(li)$(l:rftoolsstorage:scanner/scanner)Сканер хранилища$()"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolspower",
+      "title": "RFTools Power",
+      "text": "$(li)$(l:rftoolspower:powergeneration/coalgenerator)Угольный генератор$() $(li)$(l:rftoolspower:powergeneration/endergenic)Эндергенный$() (+генерируемая мощность, меньше потерь энергии при удержании жемчуга) $(li)$(l:rftoolspower:powerstorage/dimensionalcell)Размерная ячейка$() (- Стоимость добычи RF большое расстояние, +  RF/t выход) $(li)$(l:rftoolspower:powergeneration/blazingagitator)Пылающий агитатор$() (+Качество «Пылающего стержня») $(li)$(l:rftoolspower:powergeneration/blazinggenerator)Пылающий генератор$() (+генерируемая мощность)"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsdim",
+      "title": "RFTools Dimensions",
+      "text": "$(li)$(l:rftoolsdim:dimlets/researcher)Исследователь$() (+Скорость) $(li)$(l:rftoolsdim:dimensions/dimension_builder)Строитель измерений$() (+Скорость)"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsbuilder",
+      "title": "RFTools Builder",
+      "text": "$(li)$(l:rftoolsbuilder:shield/shield_intro)Проектор Щита$() (+Урон) $(li)$(l:rftoolsbuilder:builder/builder_intro)Строитель$() (+Скорость)"
+    }
+  ]
+}

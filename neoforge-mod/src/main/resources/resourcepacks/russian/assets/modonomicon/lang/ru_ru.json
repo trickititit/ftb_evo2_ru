@@ -614,5 +614,7 @@
   "tooltip.modonomicon.fluid.amount": "%s mb",
   "tooltip.modonomicon.fluid.amount_and_capacity": "%s / %s mb",
   "tooltip.modonomicon.no_book_found_for_stack": "В базе данных книг modonomicon книга по данному товару не найдена! Примечание: %s",
-  "tooltip.modonomicon.recipe.crafting_shapeless": "Бесформенный"
+  "tooltip.modonomicon.recipe.crafting_shapeless": "Бесформенный",
+  "modonomicon.gui.book_build_failed": "Не удалось собрать содержимое книги, поэтому её нельзя открыть. Сообщите об этом автору мода, добавляющего книгу.",
+  "modonomicon.gui.book_not_found": "Книга «%s» не найдена или не удалось загрузить. Пожалуйста, проверьте журнал на наличие ошибок."
 }

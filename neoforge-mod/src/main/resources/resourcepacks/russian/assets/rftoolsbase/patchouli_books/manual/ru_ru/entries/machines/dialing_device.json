@@ -1,0 +1,20 @@
+{
+  "name": "Устройство набора",
+  "icon": "rftoolsutility:dialing_device",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:dialing_device": 0,
+    "rftoolsutility:simple_dialer": 0,
+    "rftoolsutility:destination_analyzer": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "Устройство набора связывает $(l:rftoolsbase:machines/matter_transmitter)передатчик материи$(/l) с $(l:rftoolsbase:machines/matter_receiver)приёмником материи$(/l). Передатчик должен быть поблизости, а приёмник может находиться где угодно, даже в другом измерении.$(br2)$(5)Улучшение$() этой машины снижает энергопотребление."
+    },
+    {
+      "type": "text",
+      "text": "Сначала выберите передатчик материи. Если рядом только один, он выбирается автоматически. Затем выберите приёмник в нижнем списке и нажмите «Соединить» или «Соединить один раз». Во втором случае связь разорвётся после первой телепортации."
+    }
+  ]
+}

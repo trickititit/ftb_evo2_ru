@@ -1,0 +1,28 @@
+{
+  "name": "Редстоун Прокси",
+  "icon": "xnet:redstone_proxy",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:redstone_proxy": 0,
+    "xnet:redstone_proxy_upd": 0
+  },
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Redstone Proxy — это вспомогательный блок для взаимодействия с Redstone. Используйте его там, где для установки XNet нужен простой блок с облицовкой из красного камня."
+    },
+    {
+      "type": "text",
+      "text": "Вариант обновления также отправляет обновления соседям. Используйте его, когда необходимо немедленно уведомить близлежащий красный камень."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:redstone_proxy"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:redstoneproxy_update"
+    }
+  ]
+}

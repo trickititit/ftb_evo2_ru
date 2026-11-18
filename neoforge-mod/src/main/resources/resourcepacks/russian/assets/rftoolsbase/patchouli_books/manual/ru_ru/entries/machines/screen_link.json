@@ -1,0 +1,29 @@
+{
+  "name": "Ссылка на экран",
+  "icon": "rftoolsutility:screen_link",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:screen_link": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "Screen Link сохраняет местоположение $(l:rftoolsbase:machines/screen)Экрана$(/l), поэтому $(l:rftoolsbase:tools/tablet)Планшет$(/l) может открыть этот экран удаленно."
+    },
+    {
+      "type": "crafting",
+      "heading": "Screen Link",
+      "recipe": "rftoolsutility:screen_link"
+    },
+    {
+      "type": "text",
+      "title": "Связывание",
+      "text": "Щелкните правой кнопкой мыши экран со ссылкой на экран, чтобы сохранить его. Щелчок правой кнопкой мыши по неэкранному блоку очищает сохраненную цель."
+    },
+    {
+      "type": "text",
+      "title": "Планшет",
+      "text": "Поместите ссылку в планшет. Использование планшета открывает удаленный экран, если загружен фрагмент экрана. Скрытое использование открывает интерфейс планшета."
+    }
+  ]
+}

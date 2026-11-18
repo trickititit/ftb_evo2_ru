@@ -53,6 +53,7 @@
   "config.jade.plugin_horsepowered.drying_rack": "Сушилка",
   "config.jade.plugin_horsepowered.granite_anvil": "Гранитная наковальня",
   "config.jade.plugin_horsepowered.animal_trap": "Ловушка для животных",
+  "config.jade.plugin_horsepowered.worker": "Статистика рабочих",
   "jade.horsepowered.input": "Ввод: %s x%s",
   "jade.horsepowered.output": "Выход: %s x%s",
   "jade.horsepowered.strikes_remaining": "Осталось страйков: %s",
@@ -65,6 +66,9 @@
   "jade.horsepowered.worker_attached": "Работник прикреплен (загрузка...)",
   "jade.horsepowered.no_worker": "Ни один работник не прикреплен",
   "jade.horsepowered.obstructed": "Территория заблокирована!",
+  "jade.horsepowered.jump_strength": "Сила прыжка: %s",
+  "jade.horsepowered.worker_speed": "Рабочая скорость: %sx",
+  "jade.horsepowered.path_speed": "Скорость пути: %sx",
   "jade.horsepowered.drying": "Сушка: %s %s%% (%s осталось)",
   "jade.horsepowered.drying_done": "Сушеный: %s",
   "jade.horsepowered.drying_empty": "Слот пуст",
@@ -79,9 +83,5 @@
   "biome.horsepowered.fish_habitat": "Реки и океаны",
   "dimension.minecraft.overworld": "Верхний мир",
   "dimension.minecraft.the_nether": "Пустота",
-  "dimension.minecraft.the_end": "Конец",
-  "config.jade.plugin_horsepowered.worker": "Статистика рабочих",
-  "jade.horsepowered.jump_strength": "Сила прыжка: %s",
-  "jade.horsepowered.worker_speed": "Рабочая скорость: %sx",
-  "jade.horsepowered.path_speed": "Скорость пути: %sx"
+  "dimension.minecraft.the_end": "Конец"
 }

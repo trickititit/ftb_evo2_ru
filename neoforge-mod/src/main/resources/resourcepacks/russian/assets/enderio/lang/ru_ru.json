@@ -17,5 +17,9 @@
   "tag.item.enderio.deny_lists.electromagnet": "Список запрещенных электромагнитов",
   "tooltip.enderio.conduit.slot.fluid_filter": "Слот для фильтра жидкости",
   "tooltip.enderio.conduit.slot.item_filter": "Слот для фильтра предметов",
-  "tooltip.enderio.conduit.slot.redstone_filter": "Слот для фильтра красного камня"
+  "tooltip.enderio.conduit.slot.redstone_filter": "Слот для фильтра красного камня",
+  "enderio.glass_collision.monster_block": "Непроходимо только для монстров",
+  "enderio.glass_collision.monster_pass": "Монстры проходят насквозь",
+  "resourcePack.enderio.athena": "Ender IO Соединённые текстуры Афины",
+  "block.enderio.vibrant_capacitor_bank": "Конденсаторная батарея из вибрирующего сплава"
 }

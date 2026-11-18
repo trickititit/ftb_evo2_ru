@@ -1,0 +1,7 @@
+{
+  "name": "Перевозчик",
+  "description": "Блоки для сборки и управления движущимися транспортными средствами.",
+  "parent": "rftoolsbase:category_rftoolsbuilder",
+  "icon": "rftoolsbuilder:mover_controller",
+  "sortnum": 50
+}

@@ -16,7 +16,7 @@ navigation:
 <ItemImage id="minecraft:air" scale="0.25"/>
 
 ### <Color id="aqua">Атрибут</Color>
-- Добавляет критический урон заклинаниям Ars Nouveau (в процентах)
+- Добавляет шанс критического удара (фиксированный)
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 

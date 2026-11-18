@@ -1,0 +1,19 @@
+{
+  "name": "Контроллер перемещения",
+  "icon": "rftoolsbuilder:mover_controller",
+  "category": "rftoolsbase:category_rftoolsbuilder_mover",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:mover_controller": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Контроллер Mover соединяет Movers вместе. Поместите его рядом с одним Движителем, а затем используйте его, чтобы найти других подключенных Движителей."
+    },
+    {
+      "type": "text",
+      "text": "Два Мовера соединяются, когда они находятся в пределах 128 блоков друг от друга в одном из сторон света."
+    }
+  ]
+}

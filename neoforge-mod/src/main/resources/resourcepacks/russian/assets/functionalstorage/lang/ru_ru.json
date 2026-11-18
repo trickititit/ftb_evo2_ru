@@ -6,5 +6,7 @@
   "gui.functionalstorage.fluid_drawer_hint.empty": "%s: Опустошить контейнер в ящик.",
   "gui.functionalstorage.fluid_drawer_hint.fill": "%s: Наполните контейнер из ящика.",
   "gui.functionalstorage.priority": "Приоритет",
-  "itemGroup.functionalstorage": "Функциональное хранилище"
+  "itemGroup.functionalstorage": "Функциональное хранилище",
+  "tooltip.functional_storage.creative_vending_incompatible_with_item": "Улучшение бесконечной выдачи несовместимо с %s и не может быть установлено в этот ящик.",
+  "tooltip.functional_storage.item_incompatible_with_creative_vending": "Предмет несовместим с улучшением бесконечной выдачи и не может быть помещён в этот ящик."
 }

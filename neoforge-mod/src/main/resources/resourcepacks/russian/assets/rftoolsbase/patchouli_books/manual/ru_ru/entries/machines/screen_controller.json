@@ -1,0 +1,29 @@
+{
+  "name": "Контроллер экрана",
+  "icon": "rftoolsutility:screen_controller",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:screen_controller": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "С помощью контроллера экрана вы можете включать близлежащие $(l:rftoolsbase:machines/screen)экраны$(/l). Используя кнопку «Сканировать» в графическом интерфейсе, вы можете подключиться ко всем экранам в радиусе 32x32x32.$(br2)$(5)Вливание$() этой машины увеличит этот диапазон."
+    },
+    {
+      "type": "crafting",
+      "heading": "Screen Controller",
+      "recipe": "rftoolsutility:screen_controller"
+    },
+    {
+      "type": "text",
+      "title": "Сканирование",
+      "text": "Поместите контроллер в пределах досягаемости, введите FE и нажмите «Сканировать». Повторное сканирование после добавления, удаления или перемещения экранов."
+    },
+    {
+      "type": "text",
+      "title": "Диапазон",
+      "text": "Область сканирования по умолчанию составляет 32x32x32 блока вокруг контроллера. $(5)Вливание$() контроллер увеличивает этот диапазон."
+    }
+  ]
+}

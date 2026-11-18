@@ -1,0 +1,19 @@
+{
+  "name": "Приемник материи",
+  "icon": "rftoolsutility:matter_receiver",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:matter_receiver": 0,
+    "rftoolsutility:matter_booster": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "Приёмник материи — это место, куда игрок может телепортироваться из $(l:rftoolsbase:machines/matter_transmitter)Передатчика материи$(/l). Используйте $(l:rftoolsbase:machines/dialing_device)Устройство набора номера$(/l), чтобы набрать передатчик материи на этот приемник.$(br2)$(5)Вливание$() в этот аппарат приводит к снижению энергопотребления."
+    },
+    {
+      "type": "text",
+      "text": "Обратите внимание, что очень важно, чтобы Приемник Материи имел достаточную мощность. В противном случае игрок рискует получить плохие последствия при телепортации."
+    }
+  ]
+}

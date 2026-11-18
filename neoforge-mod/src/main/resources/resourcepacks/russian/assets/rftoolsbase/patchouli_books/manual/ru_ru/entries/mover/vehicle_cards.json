@@ -1,0 +1,23 @@
+{
+  "name": "Карты транспортных средств",
+  "icon": "rftoolsbuilder:vehicle_card",
+  "category": "rftoolsbase:category_rftoolsbuilder_mover",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:vehicle_card": 1
+  },
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Карта транспортного средства хранит блоки, из которых состоит транспортное средство. Производитель транспортных средств заполняет карту из действительной камеры."
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:vehicle_card"
+    },
+    {
+      "type": "text",
+      "text": "Вставьте карту в Mover, чтобы разместить транспортное средство в этом узле. Затем контроллер Mover может перемещать транспортное средство между подключенными Movers."
+    }
+  ]
+}

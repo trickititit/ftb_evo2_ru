@@ -18,5 +18,21 @@
   "sophisticatedinventoryinteractions.configuration.include.screenClasses": "Разрешенные экраны",
   "sophisticatedinventoryinteractions.configuration.slotExclusions.screenSlotOverrides": "Исключения слотов экрана",
   "sophisticatedinventoryinteractions.configuration.defaultPolicy.deny_by_default": "Запретить по умолчанию",
-  "sophisticatedinventoryinteractions.configuration.defaultPolicy.allow_by_default": "Разрешить по умолчанию"
+  "sophisticatedinventoryinteractions.configuration.defaultPolicy.allow_by_default": "Разрешить по умолчанию",
+  "gui.sophisticatedinventoryinteractions.layout.instructions": "Перетаскивайте группы для перемещения. Закройте/Esc для сохранения.",
+  "gui.sophisticatedinventoryinteractions.layout.reset_container": "Сбросить контейнер",
+  "gui.sophisticatedinventoryinteractions.layout.reset_player": "Сбросить элементы игрока",
+  "gui.sophisticatedinventoryinteractions.layout.cancel": "Отменить изменения",
+  "gui.sophisticatedinventoryinteractions.layout.container": "Элементы управления контейнером",
+  "gui.sophisticatedinventoryinteractions.layout.player": "Элементы управления игрока",
+  "sophisticatedinventoryinteractions.configuration.layout.playerOffsetOverrides": "Смещения групп игроков",
+  "sophisticatedinventoryinteractions.configuration.container": "Элементы управления контейнером",
+  "sophisticatedinventoryinteractions.configuration.transfers": "Перенос предметов",
+  "sophisticatedinventoryinteractions.configuration.playerSort": "Сортировка инвентаря игрока",
+  "sophisticatedinventoryinteractions.configuration.container.include.screenClasses": "Разрешенные элементы управления контейнером",
+  "sophisticatedinventoryinteractions.configuration.container.exclude.screenClasses": "Элементы управления заблокированным контейнером",
+  "sophisticatedinventoryinteractions.configuration.transfers.include.screenClasses": "Разрешённые переносы предметов",
+  "sophisticatedinventoryinteractions.configuration.transfers.exclude.screenClasses": "Запрещённые переносы предметов",
+  "sophisticatedinventoryinteractions.configuration.playerSort.include.screenClasses": "Разрешённая сортировка инвентаря игрока",
+  "sophisticatedinventoryinteractions.configuration.playerSort.exclude.screenClasses": "Запрещённая сортировка инвентаря игрока"
 }

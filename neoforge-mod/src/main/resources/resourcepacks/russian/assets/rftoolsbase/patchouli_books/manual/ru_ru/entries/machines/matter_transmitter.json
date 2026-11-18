@@ -1,0 +1,14 @@
+{
+  "name": "Передатчик материи",
+  "icon": "rftoolsutility:matter_transmitter",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:matter_transmitter": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "Передатчик Материи — это устройство, которое может телепортировать игроков к любому другому $(l:rftoolsbase:machines/matter_receiver)Приемнику Материи$(/l). Используйте $(l:rftoolsbase:machines/dialing_device)Устройство набора$(/l), чтобы набрать передатчик материи на приемник.$(br2)$(5)Вливание$() этой машины приводит к снижению энергопотребления и увеличению скорости телепортации."
+    }
+  ]
+}

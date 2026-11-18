@@ -1,0 +1,2284 @@
+{
+  "status": "PASS",
+  "date": "2026-11-19",
+  "pack_version": "1.10.1",
+  "mod_version": "1.6.0",
+  "jar_sha256": "6f26f87857d078cfd0cf70dbb3caf0882e3ce27d1a16d1f18966e8ce4a223dc4",
+  "static": {
+    "status": "PASS",
+    "checks": 96396,
+    "jar_sha256": "6f26f87857d078cfd0cf70dbb3caf0882e3ce27d1a16d1f18966e8ce4a223dc4",
+    "quest_entries": 4461,
+    "language_entries": 48638,
+    "unchanged_technical_or_proper_names": 1080,
+    "guide_counts": {
+      "guideme": 766,
+      "patchouli": 973,
+      "meta": 25,
+      "oracle": 197,
+      "stellaris": 61
+    },
+    "client_rendering_tested": false
+  },
+  "quest_overlay": {
+    "status": "PASS",
+    "entries": 4461,
+    "real_ftb_classes": true,
+    "source_guard": true,
+    "user_override": true,
+    "cache_invalidation": true
+  },
+  "translation_update": {
+    "status": "PASS",
+    "stats": {
+      "language_added_or_updated": 1017,
+      "literal_added": 13,
+      "guideme_retained": 739,
+      "guideme_added_or_updated": 27,
+      "patchouli_retained": 894,
+      "meta_retained": 25,
+      "oracle_retained": 186,
+      "oracle_added_or_updated": 11,
+      "patchouli_added_or_updated": 79,
+      "stellaris_retained": 58,
+      "stellaris_added_or_updated": 3
+    },
+    "quest_entries": 4461,
+    "quest_added": 70,
+    "quest_updated": 1,
+    "language_entries": 48638,
+    "source_counts": {
+      "guideme": 766,
+      "patchouli": 973,
+      "meta": 25,
+      "oracle": 197,
+      "stellaris": 61
+    },
+    "game_rendering_tested": false
+  },
+  "new_text_review": {
+    "status": "PASS",
+    "new_or_changed_english_keys": 1024,
+    "missing_translations": [],
+    "technical_identifier_issues": [],
+    "formatting_issues": [],
+    "intentional_unchanged_values": [
+      [
+        "logisticsnetworks",
+        "gui.logisticsnetworks.node.value.batch.energy",
+        "%s RF"
+      ],
+      [
+        "mcjtylib",
+        "key.categories.mcjtylib",
+        "McJtyLib"
+      ],
+      [
+        "rftoolsbase",
+        "itemGroup.rftoolsbase",
+        "RFTools Base"
+      ],
+      [
+        "rftoolsbase",
+        "key.categories.rftools",
+        "RFTools"
+      ],
+      [
+        "rftoolsutility",
+        "itemGroup.rftoolsutility",
+        "RFTools Utility"
+      ],
+      [
+        "sophisticatedcore",
+        "item.sophisticatedcore.storage.tooltip.fluid_with_capacity",
+        "%s / %s mB %s"
+      ],
+      [
+        "sophisticatedstorage",
+        "gui.sophisticatedstorage.tank.amount",
+        "%s / %s mB"
+      ],
+      [
+        "twilightforest",
+        "jukebox_song.twilightforest.wayfarer",
+        "MrCompost - Wayfarer"
+      ],
+      [
+        "twilightforest",
+        "twilightforest.music.wayfarer",
+        "MrCompost - Wayfarer"
+      ],
+      [
+        "xnet",
+        "itemGroup.xnet",
+        "XNet"
+      ]
+    ],
+    "rich_json_components_checked": 0,
+    "manual_review": {
+      "language_entries_edited": 280,
+      "entries": [
+        [
+          "cakesticklib",
+          "cakesticklib.gui.tip.scroll.down"
+        ],
+        [
+          "cakesticklib",
+          "cakesticklib.gui.tip.scroll.up"
+        ],
+        [
+          "enderio",
+          "block.enderio.vibrant_capacitor_bank"
+        ],
+        [
+          "enderio",
+          "enderio.glass_collision.monster_block"
+        ],
+        [
+          "enderio",
+          "enderio.glass_collision.monster_pass"
+        ],
+        [
+          "ftbchunks",
+          "ftbchunks.config.client.minimap.entity_heads"
+        ],
+        [
+          "functionalstorage",
+          "tooltip.functional_storage.creative_vending_incompatible_with_item"
+        ],
+        [
+          "functionalstorage",
+          "tooltip.functional_storage.item_incompatible_with_creative_vending"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.block_damage_multiplier"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.breaks_blocks"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.character_blowback"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.gravity"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.in_air_penalty"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.piercing"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.ricochet"
+        ],
+        [
+          "irons_artifice",
+          "attribute.irons_artifice.seeking"
+        ],
+        [
+          "justdynathings",
+          "justdynathings.ae2.linkable.info"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.filter.detail.side.tooltip"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.node.resources.locked.mod.chemical"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.node.resources.locked.mod.source"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.node.resources.locked.upgrade.chemical"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.node.resources.locked.upgrade.source"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.node.tip.side.none"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.recipe_card.pattern"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.recipe_card.pattern.tooltip"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.recipe_card.side.tooltip"
+        ],
+        [
+          "logisticsnetworks",
+          "gui.logisticsnetworks.recipe_card.split"
+        ],
+        [
+          "logisticsnetworks",
+          "item.logisticsnetworks.recipe_card.named"
+        ],
+        [
+          "modonomicon",
+          "modonomicon.gui.book_build_failed"
+        ],
+        [
+          "nautec",
+          "nautec.augmentation_station.augment.none.desc"
+        ],
+        [
+          "nautec",
+          "nautec.augmentation_station.status.empty.desc"
+        ],
+        [
+          "nautec",
+          "nautec.augmentation_station.status.removed.desc"
+        ],
+        [
+          "nautec",
+          "nautec.enrichment_catalyst.colony_slot.desc"
+        ],
+        [
+          "nautec",
+          "nautec.enrichment_catalyst.readout.chance.desc"
+        ],
+        [
+          "nautec",
+          "nautec.jei.bacterial_enrichment_catalyst"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.empty"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.extracted"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.five_minutes"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.inserted"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.minute"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.resume"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.stored"
+        ],
+        [
+          "oritech",
+          "title.oritech.energy.history.thirty_minutes"
+        ],
+        [
+          "pipe_connector",
+          "item.pipe_connector.message.topNodeBlockReached"
+        ],
+        [
+          "rftoolsbase",
+          "block.rftoolsbase.dimensionalshard_end"
+        ],
+        [
+          "rftoolsbase",
+          "block.rftoolsbase.dimensionalshard_nether"
+        ],
+        [
+          "rftoolsbase",
+          "block.rftoolsbase.dimensionalshard_overworld"
+        ],
+        [
+          "rftoolsbase",
+          "block.rftoolsbase.machine_infuser"
+        ],
+        [
+          "rftoolsbase",
+          "block.rftoolsbase.security_manager"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.crafting_card"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.dimensionalshard"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.infused_diamond"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.infused_enderpearl"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.machine_base"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.machine_frame"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.network_monitor"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.orphaning_card"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.shard_wand"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.smartwrench_select"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.tablet_filled"
+        ],
+        [
+          "rftoolsbase",
+          "item.rftoolsbase.teleport_probe"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.filter_module.gold"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.filter_module.header"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.machine_infuser.header"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.shiftmessage"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.smartwrench.gold"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.smartwrench.header"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.smartwrench_select.gold"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.smartwrench_select.header"
+        ],
+        [
+          "rftoolsbase",
+          "message.rftoolsbase.tablet_filled.gold"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.blue_shield_template_block"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.composer"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.green_shield_template_block"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.invisible_mover"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.mover"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.mover_control"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.mover_control2"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.mover_control3"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.mover_control4"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.mover_controller"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.mover_status"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.red_shield_template_block"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.shield_block1"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.shield_block2"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.shield_block3"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.shield_block4"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.space_chamber"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.space_chamber_controller"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.support_block"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.vehicle_builder"
+        ],
+        [
+          "rftoolsbuilder",
+          "block.rftoolsbuilder.yellow_shield_template_block"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_def"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_liquid"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_pump"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_pump_clear"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_quarry"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_quarry_clear"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_quarry_clear_fortune"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_quarry_clear_silk"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_quarry_fortune"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_quarry_silk"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.shape_card_void"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.space_chamber_card"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.vehicle_card"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.vehicle_control_module"
+        ],
+        [
+          "rftoolsbuilder",
+          "item.rftoolsbuilder.vehicle_status_module"
+        ],
+        [
+          "rftoolsbuilder",
+          "message.rftoolsbuilder.shiftmessage"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.analog"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.counter"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.crafter1"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.crafter2"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.crafter3"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.dialing_device"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.digit"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.environmental_controller"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.invchecker"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.logic"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.matter_beamer"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.matter_receiver"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.redstone_receiver"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.redstone_transmitter"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.simple_dialer"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.spawner"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.tank"
+        ],
+        [
+          "rftoolsutility",
+          "block.rftoolsutility.wire"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.advanced_charged_porter"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.button_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.charged_porter"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.clock_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.computer_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.counter_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.counterplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.energy_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.energyplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.featherfalling_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.featherfallingplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.flight_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.fluid_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.fluidplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.glowing_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.haste_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.hasteplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.inventory_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.inventoryplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.luck_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.machineinformation_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.moduleplus_template"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.nightvision_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.noteleport_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.peaceful_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.poison_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.redstone_information"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.redstone_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.regenerationplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.saturationplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.screen_link"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.slowness_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.speedplus_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.tablet_redstone"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.text_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.waterbreathing_module"
+        ],
+        [
+          "rftoolsutility",
+          "item.rftoolsutility.weakness_module"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.analog.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.button_module.gold"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.button_module.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.counter.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.digit.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.invchecker.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.redstone_information.gold"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.redstone_module.gold"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.redstone_transmitter.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.sensor.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.sequencer.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.shiftmessage"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.simple_dialer.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.tablet_redstone.gold"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.timer.header"
+        ],
+        [
+          "rftoolsutility",
+          "message.rftoolsutility.wire.header"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "gui.sophisticatedinventoryinteractions.layout.player"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "gui.sophisticatedinventoryinteractions.layout.reset_player"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "sophisticatedinventoryinteractions.configuration.playerSort"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "sophisticatedinventoryinteractions.configuration.playerSort.exclude.screenClasses"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "sophisticatedinventoryinteractions.configuration.playerSort.include.screenClasses"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "sophisticatedinventoryinteractions.configuration.transfers"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "sophisticatedinventoryinteractions.configuration.transfers.exclude.screenClasses"
+        ],
+        [
+          "sophisticatedinventoryinteractions",
+          "sophisticatedinventoryinteractions.configuration.transfers.include.screenClasses"
+        ],
+        [
+          "sophisticatedstorage",
+          "block.sophisticatedstorage.copper_tank"
+        ],
+        [
+          "sophisticatedstorage",
+          "block.sophisticatedstorage.diamond_tank"
+        ],
+        [
+          "sophisticatedstorage",
+          "block.sophisticatedstorage.gold_tank"
+        ],
+        [
+          "sophisticatedstorage",
+          "block.sophisticatedstorage.iron_tank"
+        ],
+        [
+          "sophisticatedstorage",
+          "block.sophisticatedstorage.netherite_tank"
+        ],
+        [
+          "sophisticatedstorage",
+          "block.sophisticatedstorage.tank"
+        ],
+        [
+          "sophisticatedstorage",
+          "item.sophisticatedstorage.tank.mode.dispense_fluid"
+        ],
+        [
+          "sophisticatedstorage",
+          "item.sophisticatedstorage.tank.mode.place_tank"
+        ],
+        [
+          "twilightforest",
+          "jukebox_song.twilightforest.wayfarer"
+        ],
+        [
+          "twilightforest",
+          "twilightforest.music.wayfarer"
+        ],
+        [
+          "xnet",
+          "block.xnet.advanced_connector"
+        ],
+        [
+          "xnet",
+          "block.xnet.antenna_base"
+        ],
+        [
+          "xnet",
+          "block.xnet.antenna_dish"
+        ],
+        [
+          "xnet",
+          "block.xnet.connector"
+        ],
+        [
+          "xnet",
+          "block.xnet.redstone_proxy"
+        ],
+        [
+          "xnet",
+          "block.xnet.redstone_proxy_upd"
+        ],
+        [
+          "xnet",
+          "item.xnet.advanced_connector_blue"
+        ],
+        [
+          "xnet",
+          "item.xnet.advanced_connector_green"
+        ],
+        [
+          "xnet",
+          "item.xnet.advanced_connector_red"
+        ],
+        [
+          "xnet",
+          "item.xnet.advanced_connector_routing"
+        ],
+        [
+          "xnet",
+          "item.xnet.advanced_connector_yellow"
+        ],
+        [
+          "xnet",
+          "item.xnet.connector_blue"
+        ],
+        [
+          "xnet",
+          "item.xnet.connector_green"
+        ],
+        [
+          "xnet",
+          "item.xnet.connector_red"
+        ],
+        [
+          "xnet",
+          "item.xnet.connector_routing"
+        ],
+        [
+          "xnet",
+          "item.xnet.connector_upgrade"
+        ],
+        [
+          "xnet",
+          "item.xnet.connector_yellow"
+        ],
+        [
+          "xnet",
+          "item.xnet.facade_blue"
+        ],
+        [
+          "xnet",
+          "item.xnet.facade_green"
+        ],
+        [
+          "xnet",
+          "item.xnet.facade_red"
+        ],
+        [
+          "xnet",
+          "item.xnet.facade_routing"
+        ],
+        [
+          "xnet",
+          "item.xnet.facade_yellow"
+        ],
+        [
+          "xnet",
+          "item.xnet.netcable_green"
+        ],
+        [
+          "xnet",
+          "item.xnet.netcable_routing"
+        ],
+        [
+          "xnet",
+          "item.xnet.netcable_yellow"
+        ],
+        [
+          "xnet",
+          "item.xnet.xnet_manual"
+        ],
+        [
+          "xnet",
+          "message.xnet.advanced_connector.header"
+        ],
+        [
+          "xnet",
+          "message.xnet.connector.header"
+        ],
+        [
+          "xnet",
+          "message.xnet.facade.gold"
+        ],
+        [
+          "xnet",
+          "message.xnet.redstone_proxy.header"
+        ],
+        [
+          "xnet",
+          "message.xnet.redstone_proxy_upd.header"
+        ],
+        [
+          "xnet",
+          "message.xnet.shiftmessage"
+        ],
+        [
+          "xnet",
+          "xnet.channel.copy.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.channel.edit.tooltip.exist"
+        ],
+        [
+          "xnet",
+          "xnet.channel.logic"
+        ],
+        [
+          "xnet",
+          "xnet.connector.already.advanced"
+        ],
+        [
+          "xnet",
+          "xnet.connector.label"
+        ],
+        [
+          "xnet",
+          "xnet.connector.paste.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.connector.remove.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.connector.upgrade"
+        ],
+        [
+          "xnet",
+          "xnet.connector.use.it.to.upgrade"
+        ],
+        [
+          "xnet",
+          "xnet.connector.was.upgraded"
+        ],
+        [
+          "xnet",
+          "xnet.energy.minmax.tooltip.formatted"
+        ],
+        [
+          "xnet",
+          "xnet.energy.rate.tooltip.formatted"
+        ],
+        [
+          "xnet",
+          "xnet.enum.channelmode.roundrobin"
+        ],
+        [
+          "xnet",
+          "xnet.enum.channelmode.roundrobin.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.insextmode.ext"
+        ],
+        [
+          "xnet",
+          "xnet.enum.insextmode.ext.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.insextmode.ins"
+        ],
+        [
+          "xnet",
+          "xnet.enum.insextmode.ins.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.extractmode.first.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.extractmode.order"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.extractmode.order.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.extractmode.rnd"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.stackmode.count"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.stackmode.count.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.stackmode.single"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.stackmode.single.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.stackmode.stack"
+        ],
+        [
+          "xnet",
+          "xnet.enum.items.stackmode.stack.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.and.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.counter.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.inverted.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.latch.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.nand.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.nor.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.or.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.timer.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.xnor.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicfilter.xor.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicmode.output.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.logicmode.sensor.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.sensormode.energy.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.sensormode.fluid.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.sensormode.item"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.sensormode.item.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.sensormode.rs"
+        ],
+        [
+          "xnet",
+          "xnet.enum.logic.sensormode.rs.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.fluid.minmax.tooltip.formatted"
+        ],
+        [
+          "xnet",
+          "xnet.item.count.tooltip.formatted"
+        ],
+        [
+          "xnet",
+          "xnet.item.filter.off"
+        ],
+        [
+          "xnet",
+          "xnet.logic.impulseMode.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.logic.rs.tooltip"
+        ],
+        [
+          "xnet",
+          "xnet.positon.label"
+        ]
+      ],
+      "new_quest_entries_hand_translated": 70,
+      "changed_quest_entries_hand_updated": 1,
+      "ui_separator_repair": true,
+      "patchouli_pages_hand_edited": 4,
+      "stellaris_pages_hand_translated": 3,
+      "guideme_pages_hand_edited": 3
+    }
+  },
+  "new_language_numeric_check": "PASS",
+  "installer": {
+    "status": "PASS",
+    "checks": 160,
+    "cases": [
+      {
+        "target": "fresh-client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "wrong-version",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "custom-russian",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "modified-dependency",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "traversal",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "corrupt-payload",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Rollback",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "wrong-prism-loader",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "wrong-prism-minecraft",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      }
+    ],
+    "payload_sha256": "6f26f87857d078cfd0cf70dbb3caf0882e3ce27d1a16d1f18966e8ce4a223dc4",
+    "world_sentinel_preserved": true,
+    "legacy_files_restored_byte_identically": true,
+    "direct_upgrade_versions": [
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.4.0",
+      "1.5.0"
+    ],
+    "full_nested_rollback_chain": true,
+    "windows_powershell": "5.1",
+    "real_game_directories_modified": false
+  },
+  "server": {
+    "install": {
+      "mode": "install",
+      "ready": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 151,
+      "integration_pass": true,
+      "quest_config_byte_unchanged": false,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": "6f26f87857d078cfd0cf70dbb3caf0882e3ce27d1a16d1f18966e8ce4a223dc4",
+      "builtin_client_pack_api_tested": true
+    },
+    "uninstall": {
+      "mode": "uninstall",
+      "ready": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 135,
+      "integration_pass": true,
+      "quest_config_byte_unchanged": false,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": null,
+      "builtin_client_pack_api_tested": false
+    },
+    "incompatible": {
+      "mode": "incompatible",
+      "ready": false,
+      "exit_code": 1,
+      "timed_out": false,
+      "seconds": 70,
+      "integration_pass": false,
+      "quest_config_byte_unchanged": true,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": "6f26f87857d078cfd0cf70dbb3caf0882e3ce27d1a16d1f18966e8ce4a223dc4",
+      "builtin_client_pack_api_tested": false,
+      "compatibility_rejected": true
+    }
+  },
+  "client_rendering_tested": false,
+  "production_game_folders_modified": false
+}

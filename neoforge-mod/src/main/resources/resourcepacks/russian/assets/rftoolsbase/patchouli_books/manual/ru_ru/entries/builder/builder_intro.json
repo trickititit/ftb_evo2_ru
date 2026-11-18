@@ -1,0 +1,15 @@
+{
+  "name": "Введение",
+  "icon": "minecraft:experience_bottle",
+  "category": "rftoolsbase:category_rftoolsbuilder_builder",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:builder": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Строитель — это универсальный блок, который может добывать, строить, прокачивать, собирать XP, предметы и многое другое. Используйте одну из карточек фигур, чтобы контролировать, что нужно сделать."
+    }
+  ]
+}

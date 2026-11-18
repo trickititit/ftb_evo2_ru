@@ -1,0 +1,15 @@
+{
+  "name": "Информация о Редстоуне",
+  "icon": "rftoolsutility:redstone_information",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:redstone_information": 0,
+    "rftoolsutility:tablet_redstone": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот предмет может хранить несколько каналов красного камня ($(5)щелкните правой кнопкой мыши$() на $(l:rftoolsbase:logic/redstone_transmitter)Передатчике красного камня$(/l) или $(l:rftoolsbase:logic/redstone_receiver)Приёмнике красного камня$(/l), чтобы добавить канал). Затем вы можете поместить его в $(l:rftoolsbase:tools/tablet)Планшет$(/l), который позволит вам просматривать и изменять сигналы красного камня из любого места."
+    }
+  ]
+}

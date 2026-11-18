@@ -1,6 +1,6 @@
 # Third-party notices
 
-Original modpack and quest text: FTB Team, FTB Evolution 2 1.9.0. Original mods, documentation, schemas and language content remain the work of their respective authors. This is an unofficial Russian localization.
+Original modpack and quest text: FTB Team, FTB Evolution 2 1.10.1. Original mods, documentation, schemas and language content remain the work of their respective authors. This is an unofficial Russian localization.
 
 The MIT grant in LICENSE-CODE.txt covers only the original integration code and build scripts. It does not grant rights to third-party text or change upstream licenses. License metadata below is reproduced for attribution; it is not evidence of permission to redistribute a particular translation. Check applicable terms and any required permissions before publication.
 
@@ -13,6 +13,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Advanced AE — Pedroksl**. Declared license: LGPL-3.0. Namespaces: advanced_ae, ae2.
 - **AdvancedCoreInfo — Yanny**. Declared license: MIT. Namespaces: aci.
 - **AdvancedLootInfo — Yanny**. Declared license: MIT. Namespaces: ali.
+- **ae2helpers — rearth**. Declared license: MIT License. Namespaces: ae2helpers.
 - **AE2 Import Export Card — Ultramega**. Declared license: MIT. Namespaces: ae2, ae2importexportcard.
 - **AE2NetworkAnalyzer — GlodBlock**. Declared license: LGPL-3.0. Namespaces: ae2, ae2netanalyser.
 - **AE2WTLib — mari_023, Ridanisaurus**. Declared license: MIT. Namespaces: ae2, ae2wtlib.
@@ -206,6 +207,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Malisis Doors (Reborn) — Mostly Harmless**. Declared license: ARR. Namespaces: malisisdoorsreborn.
 - **Malisis Switches (Reborn) — MostlyHarmless**. Declared license: ARR. Namespaces: malisisswitchesreborn.
 - **Mystical Agriculture Tiered Crystals — Electrolyte**. Declared license: MIT. Namespaces: matc.
+- **McJtyLib — McJty**. Declared license: MIT. Namespaces: mcjtylib.
 - **Macaw's Bridges — Sketch Macaw & Peachy Macaw**. Declared license: All Rights Reserved. Namespaces: mcwbridges.
 - **Macaw's Doors — Sketch Macaw & Sketch Peachy**. Declared license: MIT. Namespaces: mcwdoors.
 - **Macaw's Lights and Lamps — Sketch Macaw & Peachy Macaw**. Declared license: All Rights Reserved. Namespaces: mcwlights.
@@ -279,6 +281,9 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Resettable Trial Vaults & Spawners — LitQA**. Declared license: MIT License. Namespaces: resettable_trial_chambers.
 - **Resonance — Comfy**. Declared license: All Rights Reserved. Namespaces: resonance.
 - **Retro Factory Manager — Saereth**. Declared license: MIT. Namespaces: retrofactorymanager.
+- **RFToolsBase — Not declared**. Declared license: MIT License https://github.com/McJtyMods/RFToolsBase/blob/1.16/LICENCE. Namespaces: rftoolsbase.
+- **RFToolsBuilder — Not declared**. Declared license: MIT. Namespaces: rftoolsbase, rftoolsbuilder.
+- **RFToolsUtility — Not declared**. Declared license: MIT License https://github.com/McJtyMods/RFToolsUtility/blob/1.21_neo/LICENCE. Namespaces: rftoolsbase, rftoolsutility.
 - **Rocket Game Platform Client — Rocket Platform**. Declared license: MIT. Namespaces: rgp_client.
 - **Roots Classic — Elucent, Lothrazar, Mrbysco**. Declared license: MIT. Namespaces: rootsclassic.
 - **RSRRequestify: Reforged — Gotlicked**. Declared license: MIT. Namespaces: rsrreforged.
@@ -328,6 +333,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Weather Gate — UnRealDinnerbone**. Declared license: All Rights Reserved unless stated otherwise. Distribution permission is given to FeedTheBeast and CurseForge for use in modpacks. Namespaces: weathergate.
 - **Witchery — mrsterner**. Declared license: ARR. Namespaces: witchery.
 - **Witchery: Forbidden Magic — mrsterner**. Declared license: ARR. Namespaces: witchery_forbidden_magic.
+- **XNet — Not declared**. Declared license: MIT License https://github.com/McJtyMods/XNet/blob/1.21_neo/LICENCE. Namespaces: rftoolsbase, xnet.
 - **XyCraft: Core — Soaryn**. Declared license: All Rights Reserved. Namespaces: xycraft_core.
 - **XyCraft: Machines — Soaryn**. Declared license: All Rights Reserved. Namespaces: xycraft_machines.
 - **XyCraft: World — Soaryn**. Declared license: All Rights Reserved. Namespaces: xycraft_world.

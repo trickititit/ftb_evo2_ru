@@ -1,0 +1,62 @@
+{
+  "name": "Пространственные осколки",
+  "icon": "rftoolsbase:dimensionalshard",
+  "category": "rftoolsbase:category_basics",
+  "extra_recipe_mappings": {
+    "rftoolsbase:dimensionalshard": 0,
+    "rftoolsbase:dimensionalshard_overworld": 0,
+    "rftoolsbase:dimensionalshard_nether": 0,
+    "rftoolsbase:dimensionalshard_end": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Пространственная осколочная руда$() можно найти под землей небольшими скоплениями в различных измерениях. На него влияет $(thing)Фортуна$(), и при разрушении из него выпадают $(item)Осколки измерений$(). $(br2)Они используются в нескольких более сложных рецептах, а также могут использоваться для $(l:rftoolsbase:machines/infusing)заваривания машин$()."
+    },
+    {
+      "type": "image",
+      "images": [
+        "rftoolsbase:textures/manual/image_ore.png"
+      ],
+      "text": "Немного размерной осколочной руды под землей в Верхнем мире."
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbase:infused_diamond",
+      "recipe2": "rftoolsbase:infused_enderpearl"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsdim",
+      "text": "$(item)Пространственные осколки$() также можно использовать для создания различных $(item)Декоративных блоков$()."
+    },
+    {
+      "type": "text",
+      "flag": "!mod:rftoolsdim",
+      "text": "Если бы у вас были RFTools Dimensions, вы могли бы сделать несколько крутых декоративных блоков, но не можете, ну да ладно :("
+    },
+    {
+      "type": "crafting",
+      "flag": "mod:rftoolsdim",
+      "recipe": "rftoolsdim:dimensional_blank_block",
+      "recipe2": "rftoolsdim:dimensional_block"
+    },
+    {
+      "type": "crafting",
+      "flag": "mod:rftoolsdim",
+      "recipe": "rftoolsdim:dimensional_small_blocks",
+      "recipe2": "rftoolsdim:dimensional_cross_block"
+    },
+    {
+      "type": "crafting",
+      "flag": "mod:rftoolsdim",
+      "recipe": "rftoolsdim:dimensional_pattern1_block",
+      "recipe2": "rftoolsdim:dimensional_pattern2_block"
+    },
+    {
+      "type": "crafting",
+      "flag": "mod:rftoolsdim",
+      "recipe": "rftoolsdim:dimensional_cross2_block"
+    }
+  ]
+}

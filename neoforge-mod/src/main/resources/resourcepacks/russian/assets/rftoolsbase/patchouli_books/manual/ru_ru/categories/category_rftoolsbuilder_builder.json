@@ -1,0 +1,7 @@
+{
+  "name": "Строитель",
+  "description": "Строитель — очень универсальный блок для строительства, добычи или сбора.",
+  "parent": "rftoolsbase:category_rftoolsbuilder",
+  "icon": "rftoolsbuilder:builder",
+  "sortnum": 20
+}

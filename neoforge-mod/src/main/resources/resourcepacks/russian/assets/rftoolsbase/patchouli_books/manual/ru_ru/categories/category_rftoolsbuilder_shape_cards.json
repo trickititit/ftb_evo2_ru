@@ -1,0 +1,7 @@
+{
+  "name": "Карты формы",
+  "description": "Карты фигур — это предметы, которые представляют определенную фигуру. Их могут использовать Строитель и Проектор Щита.",
+  "parent": "rftoolsbase:category_rftoolsbuilder",
+  "icon": "rftoolsbuilder:shape_card_def",
+  "sortnum": 10
+}

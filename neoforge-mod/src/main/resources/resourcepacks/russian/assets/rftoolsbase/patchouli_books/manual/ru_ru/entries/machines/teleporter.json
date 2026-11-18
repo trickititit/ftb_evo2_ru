@@ -1,0 +1,37 @@
+{
+  "name": "Заряженный Портер",
+  "icon": "rftoolsutility:charged_porter",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:charged_porter": 0,
+    "rftoolsutility:advanced_charged_porter": 0,
+    "rftoolsutility:teleport_probe": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "Заряженные переносчики — это портативные инструменты телепортации, которые используют $(l:rftoolsbase:machines/matter_receiver)Приемники материи$(/l) в качестве пунктов назначения. Перед использованием их необходимо зарядить на FE."
+    },
+    {
+      "type": "crafting",
+      "heading": "Porters",
+      "recipe": "rftoolsutility:charged_porter",
+      "recipe2": "rftoolsutility:advanced_charged_porter"
+    },
+    {
+      "type": "text",
+      "title": "Цели",
+      "text": "Щелкните правой кнопкой мыши носильщик на приемнике материи, чтобы сохранить это место назначения. Базовый портер хранит одну цель; продвинутый портировщик может хранить несколько целей и переключаться между ними."
+    },
+    {
+      "type": "text",
+      "title": "Использование",
+      "text": "Используйте заряженного носильщика, чтобы начать телепортацию. Приемник должен все еще существовать и быть пригодным к использованию. Продвинутый носильщик лучше подойдет игрокам, которые путешествуют между несколькими базами."
+    },
+    {
+      "type": "text",
+      "title": "Телепортационный зонд",
+      "text": "Teleport Probe помогает проверять информацию о приемнике и целях портера, что полезно при отладке более крупной сети телепортов."
+    }
+  ]
+}

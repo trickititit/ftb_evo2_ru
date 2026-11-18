@@ -1,0 +1,33 @@
+{
+  "name": "Антенны",
+  "icon": "xnet:antenna",
+  "category": "rftoolsbase:category_xnet_wireless",
+  "extra_recipe_mappings": {
+    "xnet:antenna": 0,
+    "xnet:antenna_base": 0,
+    "xnet:antenna_dish": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Беспроводному маршрутизатору нужна антенна сверху. Обычная антенна обеспечивает малую дальность действия, основание антенны улучшает ее, а антенная антенна обеспечивает неограниченную дальность действия."
+    },
+    {
+      "type": "text",
+      "text": "Более высокие уровни антенн стоят дороже RF за канал. Проверьте подсказку к элементу, чтобы узнать настроенный диапазон и стоимость RF/t."
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna_base"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna_dish"
+    }
+  ]
+}

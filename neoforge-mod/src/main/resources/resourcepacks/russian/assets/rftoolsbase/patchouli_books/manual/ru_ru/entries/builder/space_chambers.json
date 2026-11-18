@@ -1,0 +1,37 @@
+{
+  "name": "Космические палаты",
+  "icon": "rftoolsbuilder:space_chamber_card",
+  "category": "rftoolsbase:category_rftoolsbuilder_builder",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:space_chamber": 1,
+    "rftoolsbuilder:space_chamber_controller": 2,
+    "rftoolsbuilder:space_chamber_card": 3
+  },
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Пространственная камера отмечает объем, который Строитель или Разработчик транспортных средств может скопировать или переместить. Используйте блоки камер и один контроллер для определения камеры."
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:space_chamber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:space_chamber_controller"
+    },
+    {
+      "type": "text",
+      "text": "Нажмите правой кнопкой мыши на контроллер с космической картой, чтобы сохранить его канал. Щелкните правой кнопкой мыши карту в воздухе, чтобы осмотреть содержимое камеры."
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:space_chamber_card"
+    },
+    {
+      "type": "text",
+      "text": "Блоки поддержки — это временные вспомогательные блоки, используемые при сканировании и сборке. Они намеренно легкие и могут быть удалены, когда они больше не нужны."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Сканер",
+  "icon": "rftoolsbuilder:scanner",
+  "category": "rftoolsbase:category_rftoolsbuilder_projector",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:scanner": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Сканер сканирует часть мира и сохраняет результат в карте формы."
+    },
+    {
+      "type": "text",
+      "text": "Поместите входную карту формы в верхний левый слот. Он контролирует размер и смещение области сканирования.$(br2)Нажмите $(thing)Сканирование$(), чтобы записать результат на карту формы в левом нижнем слоте."
+    }
+  ]
+}

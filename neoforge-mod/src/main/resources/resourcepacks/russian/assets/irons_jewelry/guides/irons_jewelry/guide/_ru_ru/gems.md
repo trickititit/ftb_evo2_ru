@@ -37,7 +37,7 @@ navigation:
 | <ItemImage id="irons_jewelry:onyx"/> [Оникс](components/gems/onyx.md) | 2 | Добавляет критический урон (в процентах) | Нет | Слепота | Исцеление при атаке |
 | <ItemImage id="irons_jewelry:peridot"/> [Перидот](components/gems/peridot.md) | 2 | Добавляет скорость майнинга (в процентах) | Спешка | Яд | Отбрасывание при атаке |
 | <ItemImage id="minecraft:prismarine_shard"/> [Призмариновый самоцвет](components/gems/prismarine_gem.md) | 2 | Добавляет скорость движения воды (плоская) | Проводник питания | Нет | Нет |
-| <ItemImage id="enderio:pulsating_crystal"/> [Пульсирующий кристалл](components/gems/pulsating_crystal.md) | 2 | Добавляет критический урон заклинаниям Ars Nouveau (в процентах) | Нет | Нет | Отбрасывает при атаке |
+| <ItemImage id="enderio:pulsating_crystal"/> [Пульсирующий кристалл](components/gems/pulsating_crystal.md) | 2 | Добавляет шанс критического удара (фиксированный) | Нет | Нет | Отбрасывает при атаке |
 | <ItemImage id="ftbmaterials:ruby_gem"/> [Рубиновый драгоценный камень](components/gems/ruby_gem.md) | 2 | Добавляет максимальное здоровье+ (плоское) | Нет | Голод | Применяет зажигание |
 | <ItemImage id="ftbmaterials:sapphire_gem"/> [Сапфировый драгоценный камень](components/gems/sapphire_gem.md) | 2 | Добавляет шанс уклонения (плоский) | Нет | Медлительность | Применяет заморозку |
 | <ItemImage id="justdirethings:time_crystal"/> [Кристалл времени](components/gems/time_crystal.md) | 2 | Добавляет шанс уклонения (в процентах) | Нет | Нет | Замедляется при атаке |

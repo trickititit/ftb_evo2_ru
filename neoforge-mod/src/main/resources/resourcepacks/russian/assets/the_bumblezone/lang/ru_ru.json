@@ -115,6 +115,8 @@
   "container.the_bumblezone.crystalline_flower.too_many_enchants_marker": "!",
   "container.the_bumblezone.crystalline_flower.search": "Искать...",
   "advancements.the_bumblezone.wiki.description": "www.github.com/TelepathicGrunt/Bumblezone/wiki",
+  "advancements.the_bumblezone.the_queens_desire.smackdowns.title": "С небес на землю",
+  "advancements.the_bumblezone.the_queens_desire.smackdowns.description": "Убейте 4 летающих мобов земляными шариками!",
   "the_bumblezone.recipe_viewers.queen_trade_chance_text": "%s%%",
   "the_bumblezone.recipe_viewers.queen_trade_xp": "%s опыта",
   "the_bumblezone.music_disc_hive_speed_beepop.description": "Если прислушаться, то все равно можно услышать жужжание роя разъяренных пчел... Этот редкий музыкальный диск можно получить у Странствующих Торговцев или определенных структур Bumblezone! Песня — Hive-Speed ​​Beepop группы Punpudle.",
@@ -124,6 +126,5 @@
   "the_bumblezone.configuration.forestrycompat": "Совместимость с Forestry",
   "the_bumblezone.configuration.allowforestrycompat": "Пакет данных Forestry Compat",
   "the_bumblezone.configuration.beehemothfriendlyfire": "Включить дружественный огонь",
-  "advancements.the_bumblezone.the_queens_desire.smackdowns.title": "С небес на землю",
-  "advancements.the_bumblezone.the_queens_desire.smackdowns.description": "Убейте 4 летающих мобов земляными шариками!"
+  "command.the_bumblezone.queens_desired_dirt_pellet_flying_mob_kills": "%s убито %s летающих мобов с помощью грязевых гранул для продвижения Queens Desire"
 }

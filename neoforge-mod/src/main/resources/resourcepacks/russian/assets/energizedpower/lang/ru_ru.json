@@ -452,5 +452,6 @@
   "tooltip.energizedpower.upgrade_module_modifier.xp_yield": "XP Доходность",
   "tooltip.energizedpower.xp_drain.txt.shift": "Чтобы этот блок функционировал, под ним должен быть размещен резервуар с жидкостью или хранилище XP.",
   "tooltip.energizedpower.xp_storage.amount": "%d / %d уровни",
-  "tooltip.energizedpower.xp_storage_capacity.txt": "XP Емкость хранилища: %d уровень"
+  "tooltip.energizedpower.xp_storage_capacity.txt": "XP Емкость хранилища: %d уровень",
+  "tooltip.energizedpower.fluid_pump.txt.shift": "Для бесконечного источника воды вам следует использовать слив вместо жидкостного насоса."
 }

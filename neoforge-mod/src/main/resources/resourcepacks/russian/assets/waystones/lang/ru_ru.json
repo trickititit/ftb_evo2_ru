@@ -88,5 +88,8 @@
   "waystones.configuration.title": "Путевые камни",
   "waystones.configuration.rules.warpSettings": "Настройки деформации",
   "waystones.configuration.rules.warpSettings.tooltip": "Список переменных, используемых в конфигурации warpRequirements.",
-  "config.jade.plugin_waystones.waystone": "Путевые камни"
+  "config.jade.plugin_waystones.waystone": "Путевые камни",
+  "gui.waystones.manage_groups.limit_reached": "Достигнут лимит группы",
+  "gui.waystones.waystone_selection.modifier_cost": "Стоимость модификатора путевого камня: %d %s",
+  "gui.waystones.waystone_selection.modifier_requirement": "Требуется модификатор путевого камня: %d %s"
 }

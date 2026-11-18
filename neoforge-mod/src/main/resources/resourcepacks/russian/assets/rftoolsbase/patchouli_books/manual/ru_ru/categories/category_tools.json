@@ -1,0 +1,7 @@
+{
+  "name": "Инструменты",
+  "description": "Существуют различные инструменты, которые облегчают вашу жизнь при управлении и настройке различных технических машин.",
+  "parent": "rftoolsbase:category_rftoolsbase",
+  "icon": "rftoolsbase:smartwrench",
+  "sortnum": 20
+}

@@ -599,5 +599,7 @@
   "tag.item.forcecraft.valid_items.time": "Предметы для улучшения «Время»",
   "tag.item.forcecraft.valid_items.touch": "Предметы для улучшения «Шёлковое касание»",
   "tag.item.forcecraft.valid_items.treasure": "Предметы для улучшения «Сокровища»",
-  "tag.item.forcecraft.valid_items.wing": "Предметы для улучшения «Крыло»"
+  "tag.item.forcecraft.valid_items.wing": "Предметы для улучшения «Крыло»",
+  "forcecraft.configuration.defaultTimeMode": "Временной режим по умолчанию",
+  "forcecraft.configuration.defaultTimeMode.tooltip": "Режим времени по умолчанию для Факела времени [Default: STOP]"
 }

@@ -1,4 +1,6 @@
 {
+  "itemGroup.hephaestus.tab": "Кузница Hephaestus",
+  "itemGroup.hephaestus": "Кузница Hephaestus",
   "block.hephaestus.seared_stone": "Обожженный камень",
   "block.hephaestus.seared_stone_slab": "Обожженная каменная плита",
   "block.hephaestus.seared_stone_stairs": "Лестница из обожженного камня",
@@ -507,8 +509,6 @@
   "fluid_type.hephaestus.molten_replica": "Расплавленная копия",
   "item.hephaestus.molten_replica_bucket": "Ведро с расплавленной копией",
   "block.hephaestus.molten_replica_block": "Расплавленная копия",
-  "itemGroup.hephaestus.tab": "Кузница Hephaestus",
-  "itemGroup.hephaestus": "Кузница Hephaestus",
   "block.hephaestus.seared_battery": "Обожженная батарея",
   "item.hephaestus.seared_battery": "Обожженная батарея",
   "block.hephaestus.seared_energy_port": "Обожжённый энергетический порт",
