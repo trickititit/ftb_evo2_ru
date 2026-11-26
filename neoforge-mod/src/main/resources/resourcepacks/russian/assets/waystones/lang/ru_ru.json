@@ -15,6 +15,7 @@
   "gui.waystones.manage_waystones.show_waystone": "Показать Путевой камень",
   "gui.waystones.manage_groups.no_groups": "Нет доступных групп.",
   "gui.waystones.manage_groups.create": "Создать группу",
+  "gui.waystones.manage_groups.limit_reached": "Достигнут лимит группы",
   "gui.waystones.manage_groups.hide_group": "Скрыть встроенную группу",
   "gui.waystones.manage_groups.show_group": "Показать встроенную группу",
   "gui.waystones.manage_groups.save": "Сохранить",
@@ -57,6 +58,8 @@
   "gui.waystones.waystone_selection.sort.name": "По имени",
   "gui.waystones.waystone_selection.sort.distance": "По расстоянию",
   "gui.waystones.waystone_selection.no_sharestones_available": "Нет подходящих камней Sharestone, к которым можно телепортироваться.",
+  "gui.waystones.waystone_selection.modifier_cost": "Стоимость модификатора путевого камня: %d %s",
+  "gui.waystones.waystone_selection.modifier_requirement": "Требуется модификатор путевого камня: %d %s",
   "gui.waystones.waystone_selection.epitaph_requirement": "%s",
   "gui.waystones.waystone_selection.twinbound_feather_requirement": "%s",
   "gui.waystones.waystone_selection.twinbound_feather": "%s",
@@ -88,8 +91,5 @@
   "waystones.configuration.title": "Путевые камни",
   "waystones.configuration.rules.warpSettings": "Настройки деформации",
   "waystones.configuration.rules.warpSettings.tooltip": "Список переменных, используемых в конфигурации warpRequirements.",
-  "config.jade.plugin_waystones.waystone": "Путевые камни",
-  "gui.waystones.manage_groups.limit_reached": "Достигнут лимит группы",
-  "gui.waystones.waystone_selection.modifier_cost": "Стоимость модификатора путевого камня: %d %s",
-  "gui.waystones.waystone_selection.modifier_requirement": "Требуется модификатор путевого камня: %d %s"
+  "config.jade.plugin_waystones.waystone": "Путевые камни"
 }

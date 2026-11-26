@@ -158,5 +158,6 @@
   "tooltip.auroral.snow_angel.fades": "Тускнеет через 5 минут; варенье с замороженными лепестками",
   "tooltip.auroral.snow_angel.imprint": "Отпечатывается щелчком правой кнопкой мыши по снегу.",
   "trim_material.auroral.shimmersteel": "Материал мерцающей стали",
-  "upgrade.auroral.shimmersteel_upgrade": "Улучшение Мерцающей стали"
+  "upgrade.auroral.shimmersteel_upgrade": "Улучшение Мерцающей стали",
+  "auroral.jei.basin_infusion.aura_cost": "Стоимость ауры: %s"
 }

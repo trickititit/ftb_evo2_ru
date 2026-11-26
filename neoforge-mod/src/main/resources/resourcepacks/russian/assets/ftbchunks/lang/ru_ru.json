@@ -8,8 +8,10 @@
   "ftbchunks.config.client.appearance.claim_mode": "Способ выделения чанков",
   "ftbchunks.config.client": "Настройки клиента",
   "ftbchunks.config.client.minimap.blur_mode.tooltip": "Когда применять эффект размытия к мини-карте\nАвто = размытие только при полном уменьшении масштаба",
+  "ftbchunks.config.client.minimap.entity_heads": "Головы существ",
   "ftbchunks.config.client.minimap.icons.entities.tooltip": "Иконки для неигровых живых существ",
   "ftbchunks.config.client.minimap.icons": "Значки",
+  "ftbchunks.config.client.minimap.info.info_labels": "Показать информационные метки на мини-карте",
   "ftbchunks.config.client.minimap.info": "Текст на мини-карте",
   "ftbchunks.config.client.minimap.info.text_above_minimap": "Показывать текст над мини-картой",
   "ftbchunks.config.client.minimap.reticle": "Линии прицела",
@@ -26,7 +28,5 @@
   "ftbchunks.gui.edit": "Изменить",
   "ftbchunks.gui.edit_waypoint": "Изменить метку",
   "key.category.ftbchunks.keys": "ФТБ-куски",
-  "minimap.info.ftbchunks.fps.title": "ФПС",
-  "ftbchunks.config.client.minimap.entity_heads": "Головы существ",
-  "ftbchunks.config.client.minimap.info.info_labels": "Показать информационные метки на мини-карте"
+  "minimap.info.ftbchunks.fps.title": "ФПС"
 }

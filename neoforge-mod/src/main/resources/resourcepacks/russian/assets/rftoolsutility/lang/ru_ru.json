@@ -242,5 +242,6 @@
   "message.rftoolsutility.crafter3.contents": "Содержание: ",
   "message.rftoolsutility.crafter3.recipes": "Рецепты: ",
   "message.rftoolsutility.tank.header": "Резервуар для жидкостей с опорой для фильтрации",
-  "message.rftoolsutility.tank.contents": "Содержание: "
+  "message.rftoolsutility.tank.contents": "Содержание: ",
+  "gui.rftoolsutility.spawner.no_recipe": "Нет рецепта"
 }

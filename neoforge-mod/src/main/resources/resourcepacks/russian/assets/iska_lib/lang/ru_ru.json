@@ -64,5 +64,7 @@
   "ftbquests.reward.iska_lib.iska_currency.amount": "Сумма",
   "ftbquests.reward.iska_lib.iska_currency.notify": "Обновлен баланс команды на %s %s.",
   "ftbquests.reward.iska_lib.iska_currency.failed": "Не удалось обновить баланс команды на %s %s.",
-  "commands.iska_lib.stage.edit.unavailable": "Генератор стадий недоступен (установите Another Stages)."
+  "commands.iska_lib.stage.edit.unavailable": "Генератор стадий недоступен (установите Another Stages).",
+  "gui.iska_lib.encoding_arrow.up": "Предыдущие режимы кодирования",
+  "gui.iska_lib.encoding_arrow.down": "Дополнительные режимы кодирования"
 }

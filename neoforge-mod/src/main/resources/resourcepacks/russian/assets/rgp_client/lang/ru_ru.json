@@ -130,5 +130,17 @@
   "rgp_client.gui.worlds_list.more_info": "О мирах FTB",
   "rgp_client.requests.error.other": "При обработке вашего запроса произошла ошибка. Пожалуйста, повторите попытку позже.",
   "rgp_client.requests.error.no_world_slots": "Нет доступных мировых слотов.",
-  "rgp_client.early_access_no_access": "FTB Worlds сейчас находится в раннем доступе. Пожалуйста, используйте следующий веб-сайт для регистрации, если вы хотите принять участие в раннем доступе."
+  "rgp_client.early_access_no_access": "FTB Worlds сейчас находится в раннем доступе. Пожалуйста, используйте следующий веб-сайт для регистрации, если вы хотите принять участие в раннем доступе.",
+  "rgp_client.gui.worlds_creation.other_loadouts": "Другие тарифы",
+  "rgp_client.gui.worlds_creation.change_loadout": "Изменить тариф",
+  "rgp_client.gui.worlds_creation.change_cycle": "Изменить период",
+  "rgp_client.gui.worlds_creation.select": "Выбрать",
+  "rgp_client.gui.worlds_creation.other_savings": "Экономия %s%%!",
+  "rgp_client.gui.worlds_creation.please_wait": "Пожалуйста, подождите...",
+  "rgp_client.gui.worlds_creation.reopen_checkout": "Повторно открыть кассу",
+  "rgp_client.gui.worlds_creation.cycle.annually": "Ежегодный",
+  "rgp_client.gui.worlds_creation.cycle.biannually": "6 месяцев",
+  "rgp_client.gui.worlds_creation.cycle.monthly": "Ежемесячно",
+  "rgp_client.gui.worlds_creation.cycle.quarterly": "3 месяца",
+  "rgp_client.gui.worlds_creation.cycle.weekly": "Еженедельно"
 }

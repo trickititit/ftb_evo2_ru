@@ -1,10 +1,5 @@
 {
   "itemGroup.irons_artifice": "Iron's Arms 'n Artifice",
-  "irons_artifice.value_modifier.plus": "+%s %s",
-  "irons_artifice.value_modifier.minus": "-%s %s",
-  "irons_artifice.value_modifier.plus_percent": "%s%% %s",
-  "irons_artifice.value_modifier.minus_percent": "%s%% %s",
-  "advancements.irons_artifice.root.title": "Iron's Arms 'n Artifice",
   "attribute.irons_artifice.damage": "Урон от пули",
   "attribute.irons_artifice.projectile_count": "Количество пуль",
   "attribute.irons_artifice.spread": "Разброс пули",
@@ -26,5 +21,10 @@
   "attribute.irons_artifice.camera_recoil_multiplier": "Отдача",
   "attribute.irons_artifice.character_blowback": "Отбрасывание стрелка",
   "attribute.irons_artifice.force_auto_fire": "Автоматический огонь",
-  "attribute.irons_artifice.breaks_blocks": "Разрушение блоков пулями"
+  "attribute.irons_artifice.breaks_blocks": "Разрушение блоков пулями",
+  "irons_artifice.value_modifier.plus": "+%s %s",
+  "irons_artifice.value_modifier.minus": "-%s %s",
+  "irons_artifice.value_modifier.plus_percent": "%s%% %s",
+  "irons_artifice.value_modifier.minus_percent": "%s%% %s",
+  "advancements.irons_artifice.root.title": "Iron's Arms 'n Artifice"
 }

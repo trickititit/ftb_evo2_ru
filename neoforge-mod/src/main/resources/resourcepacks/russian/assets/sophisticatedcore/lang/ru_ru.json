@@ -19,6 +19,9 @@
   "item.sophisticatedcore.stack_upgrade_conversion.tooltip": "Щелкните правой кнопкой мыши установленное обновление стека, чтобы преобразовать его.",
   "item.sophisticatedcore.storage.tooltip.energy": "%s FE",
   "item.sophisticatedcore.storage.tooltip.fluid": "%s mB %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s уровней опыта %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s уровни опыта %s",
   "gui.sophisticatedcore.upgrades.sawmill": "Лесопилка",
   "gui.sophisticatedcore.upgrades.sawmill.tooltip": "Лесопилка",
   "gui.sophisticatedcore.buttons.browse_results": "Открыть расширенный список вывода с помощью поиска",
@@ -33,8 +36,5 @@
   "sophisticatedcore.configuration.sortButtonsPosition.title_line_right": "Строка заголовка справа",
   "sophisticatedcore.configuration.sortButtonsPosition.below_upgrades": "Ниже обновлений",
   "sophisticatedcore.configuration.sortButtonsPosition.below_upgrade_tabs": "Ниже вкладок обновления",
-  "sophisticatedcore.configuration.sortButtonsPosition.hidden": "Скрытый",
-  "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s уровней опыта %s",
-  "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
-  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s уровни опыта %s"
+  "sophisticatedcore.configuration.sortButtonsPosition.hidden": "Скрытый"
 }

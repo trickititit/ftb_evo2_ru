@@ -53,6 +53,8 @@
   "justdynathings.advanced_time_wand.tip.normal": "Режим установлен на §aНормальный.",
   "justdynathings.advanced_time_wand.tip.x2": "Режим установлен на §a2x.",
   "justdynathings.advanced_time_wand.tip.x4": "Режим установлен на §a4x.",
+  "justdynathings.ae2.linkable.desc": "Может быть привязан к точке доступа AE2.",
+  "justdynathings.ae2.linkable.info": "§bПривязано §8<Нажмите Ctrl>",
   "justdynathings.blazegold_anvil": "§7Ремонт предметов с помощью горячих жидкостей",
   "justdynathings.celestigem_anvil": "§7Ремонтируйте предметы, используя Forge Энергию.",
   "justdynathings.clear_pos": "Позиция очищена",
@@ -239,6 +241,8 @@
   "justdynathings.wand.dimension": "§7Размер: ",
   "justdynathings.wand.pos": "§7БлокПос: ",
   "justdynathingsticker.locked": "Тиковая ставка заблокирована",
-  "justdynathings.ae2.linkable.desc": "Может быть привязан к точке доступа AE2.",
-  "justdynathings.ae2.linkable.info": "§bПривязано §8<Нажмите Ctrl>"
+  "justdynathings.configuration.disable_chisel_compat": "Отключить совместимость с Chisel",
+  "justdynathings.configuration.disable_wand_bound": "Отключить привязку жезлов к AE2",
+  "justdynathings.configuration.jdt_wands_timespan": "Интервал зарядки жезлов JDT",
+  "justdynathings.configuration.startup_ae2": "Совместимость с Applied Energistics 2 (при запуске)"
 }

@@ -1,0 +1,8 @@
+{
+  "key.category.ftbfiltersystem.gui": "Система фильтров FTB (графический интерфейс инвентаря)",
+  "key.ftbfiltersystem.gui.get_or_filter_hotbar": "Создать фильтр «Любой из» (элементы панели быстрого доступа)",
+  "key.ftbfiltersystem.gui.get_or_filter_inv": "Создать фильтр «Любой из» (все элементы)",
+  "ftbfiltersystem.message.gave_or_filter": "Создан фильтр «Любой из» с %s уникальными элементами.",
+  "ftbfiltersystem.message.or_filter": "Любой из этих %s предметов",
+  "ftbfiltersystem.message.hold_shift": "Удерживайте Shift для получения дополнительной информации."
+}

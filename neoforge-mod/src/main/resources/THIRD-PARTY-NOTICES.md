@@ -1,6 +1,6 @@
 # Third-party notices
 
-Original modpack and quest text: FTB Team, FTB Evolution 2 1.10.1. Original mods, documentation, schemas and language content remain the work of their respective authors. This is an unofficial Russian localization.
+Original modpack and quest text: FTB Team, FTB Evolution 2 1.11.0. Original mods, documentation, schemas and language content remain the work of their respective authors. This is an unofficial Russian localization.
 
 The MIT grant in LICENSE-CODE.txt covers only the original integration code and build scripts. It does not grant rights to third-party text or change upstream licenses. License metadata below is reproduced for attribution; it is not evidence of permission to redistribute a particular translation. Check applicable terms and any required permissions before publication.
 
@@ -134,6 +134,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **FTB Echoes — FTB Team**. Declared license: All Rights Reserved. Namespaces: ftbechoes.
 - **FTB Essentials — FTB Team**. Declared license: All Rights Reserved. Namespaces: ftbessentials.
 - **FTB Evolution 2 Companion — FTB Team**. Declared license: All Rights Reserved. Namespaces: ftb, ftbevolutioncompanion.
+- **FTB Filter System — FTB Team**. Declared license: All Rights Reserved. Namespaces: ftbfiltersystem.
 - **FTB Industrial Contraptions — FTB Team**. Declared license: All Rights Reserved. Namespaces: ftbic.
 - **FTB Library — FTB Team**. Declared license: All Rights Reserved. Namespaces: ftblibrary.
 - **FTB Materials — FTB Team**. Declared license: All Rights Reserved. Namespaces: ftbmaterials.

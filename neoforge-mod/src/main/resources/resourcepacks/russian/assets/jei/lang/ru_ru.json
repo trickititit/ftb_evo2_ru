@@ -476,5 +476,17 @@
   "jei.key.modifier.shift": "СДВИГ",
   "jei.key.modifier.control": "CTRL",
   "jei.key.modifier.command": "КМД",
-  "jei.key.modifier.alt": "ALT"
+  "jei.key.modifier.alt": "ALT",
+  "jei.tooltip.config.open.quick": "Нажмите, чтобы открыть меню быстрой настройки JEI.",
+  "jei.tooltip.config.open.full": "Нажмите еще раз, чтобы открыть экран конфигурации.",
+  "jei.tooltip.config.open.full.direct": "Нажмите, чтобы открыть экран конфигурации.",
+  "jei.config.client.quickMenu": "Быстрое меню JEI",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode": "Предварительный просмотр закладок рецептов",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.description": "Выберите, когда показывать предпросмотр рецептов и подробности в закладках. В режиме Shift используется настроенная клавиша подробностей закладки.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED": "Отключено",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED.description": "Скрыть предварительный просмотр рецептов в закладках рецептов.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT": "Видно с Shift",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT.description": "Покажите предварительный просмотр рецептов и дополнительную информацию, удерживая клавишу сведений о закладке (Shift по умолчанию).",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS": "Всегда видимый",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS.description": "Покажите предварительный просмотр рецептов и дополнительную информацию, не удерживая клавишу."
 }

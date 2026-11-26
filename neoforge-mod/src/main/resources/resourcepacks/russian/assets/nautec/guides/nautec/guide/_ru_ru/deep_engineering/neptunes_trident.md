@@ -62,6 +62,6 @@ item_ids:
 
 ## <Color id="gold">Получаю один</Color>
 
-В рецепте используются материалы из [Resonance Палата](resonance_chamber.md) и [Давление Бездны Forge](pressure_forge.md), поэтому сначала запустите оба. См. [Глубокие материалы](materials.md).
+В рецепте используются материалы из [Resonance Палата](resonance_chamber.md) и [Кузня глубинного давления](pressure_forge.md), поэтому сначала запустите оба. См. [Глубокие материалы](materials.md).
 
 <Recipe id="nautec:neptunes_trident"/>

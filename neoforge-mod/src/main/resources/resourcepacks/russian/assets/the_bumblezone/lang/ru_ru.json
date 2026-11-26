@@ -114,6 +114,7 @@
   "container.the_bumblezone.crystalline_flower.tier_cost_arrow": "↓%s",
   "container.the_bumblezone.crystalline_flower.too_many_enchants_marker": "!",
   "container.the_bumblezone.crystalline_flower.search": "Искать...",
+  "command.the_bumblezone.queens_desired_dirt_pellet_flying_mob_kills": "%s убито %s летающих мобов с помощью грязевых гранул для продвижения Queens Desire",
   "advancements.the_bumblezone.wiki.description": "www.github.com/TelepathicGrunt/Bumblezone/wiki",
   "advancements.the_bumblezone.the_queens_desire.smackdowns.title": "С небес на землю",
   "advancements.the_bumblezone.the_queens_desire.smackdowns.description": "Убейте 4 летающих мобов земляными шариками!",
@@ -125,6 +126,5 @@
   "the_bumblezone.midnightconfig.allowForestryCompat": "Разрешить загрузку внутреннего пакета данных Forestry Compat.",
   "the_bumblezone.configuration.forestrycompat": "Совместимость с Forestry",
   "the_bumblezone.configuration.allowforestrycompat": "Пакет данных Forestry Compat",
-  "the_bumblezone.configuration.beehemothfriendlyfire": "Включить дружественный огонь",
-  "command.the_bumblezone.queens_desired_dirt_pellet_flying_mob_kills": "%s убито %s летающих мобов с помощью грязевых гранул для продвижения Queens Desire"
+  "the_bumblezone.configuration.beehemothfriendlyfire": "Включить дружественный огонь"
 }

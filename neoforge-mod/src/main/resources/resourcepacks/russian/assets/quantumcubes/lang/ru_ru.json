@@ -11,5 +11,21 @@
   "tooltip.quantumcubes.desc": "Личное измерение, содержащееся в этом блоке",
   "tooltip.quantumcubes.bound": "Привязан к кубу %s",
   "tooltip.quantumcubes.enter": "Используйте %s, чтобы войти и выйти.",
-  "gui.quantumcubes.dim_missing": "Квантовое измерение не загружено."
+  "gui.quantumcubes.dim_missing": "Квантовое измерение не загружено.",
+  "message.quantumcubes.too_deep": "Потусторонняя сила не дает вам идти глубже.",
+  "message.quantumcubes.spawn_set": "Точка входа в этот куб установлена",
+  "message.quantumcubes.spawn_outside": "Встаньте внутри куба, чтобы установить точку входа.",
+  "message.quantumcubes.spawn_unknown": "Выйдите и войдите в этот куб через его блок один раз, чтобы установить точку входа.",
+  "message.quantumcubes.rescued": "Тебя вытащили из пустоты",
+  "message.quantumcubes.teleport_blocked": "Квантовая сила удерживает вас внутри куба",
+  "message.quantumcubes.wall_shift": "Удерживайте Shift, чтобы сломать стены куба.",
+  "command.quantumcubes.eject.done": "Изгнано %s игроков из квантового измерения.",
+  "command.quantumcubes.eject.none": "Ни один игрок не был внутри квантового куба",
+  "command.quantumcubes.list.header": "Зарегистрированные кубы: %s (всего создано %s)",
+  "command.quantumcubes.list.entry": "#%s Уровень %s %s %s владелец: %s в %s %s %s",
+  "command.quantumcubes.list.legacy": "(старый формат)",
+  "command.quantumcubes.list.chunk": "(по границам чанка)",
+  "command.quantumcubes.tp.unknown": "Куб #%s ещё не зарегистрирован (кто-то должен один раз войти в него через блок)",
+  "command.quantumcubes.spawn.reset": "Ваша точка входа для этого куба была сброшена.",
+  "command.quantumcubes.spawn.none": "У вас не установлена точка входа в кубе, в котором вы находитесь."
 }

@@ -13,7 +13,6 @@
   "fancymenu.decoration_overlays.glsl.compile_mode.shadertoy": "Шадертой",
   "fancymenu.editor.shortcuts.a": "A",
   "fancymenu.editor.shortcuts.copy": "Ctrl + C",
-  "fancymenu.editor.shortcuts.cut": "Ctrl + U",
   "fancymenu.editor.shortcuts.delete": "Дель",
   "fancymenu.editor.shortcuts.enter": "Войти",
   "fancymenu.editor.shortcuts.g": "G",
@@ -47,5 +46,19 @@
   "fancymenu.elements.browser.rinku_failed.line_1": "Инициализация браузера не удалась!",
   "fancymenu.elements.browser.rinku_failed.line_2": "Подробности смотрите в журнале игры.",
   "fancymenu.profiles.version": "v%s",
-  "fancymenu.profiles.edit.url.hint": "https://…"
+  "fancymenu.profiles.edit.url.hint": "https://…",
+  "fancymenu.actions.blocks.for_each": "ЗА КАЖДУЮ ВХОД В (%s)",
+  "fancymenu.decoration_overlay.size.value": "%sx",
+  "fancymenu.editor.shortcuts.align_center": "Ctrl + E",
+  "fancymenu.editor.shortcuts.align_left": "Ctrl + L",
+  "fancymenu.editor.shortcuts.align_right": "Ctrl + R",
+  "fancymenu.editor.shortcuts.bold": "Ctrl + B",
+  "fancymenu.editor.shortcuts.cut": "Ctrl + X",
+  "fancymenu.editor.shortcuts.italic": "Ctrl + I",
+  "fancymenu.editor.shortcuts.underline": "Ctrl + U",
+  "fancymenu.overlay.menu_bar.variables.manage.edit_list.shortcuts.duplicate": "Ctrl + D",
+  "fancymenu.overlay.menu_bar.variables.manage.edit_list.shortcuts.shift_enter": "Shift + Ввод",
+  "fancymenu.actions.variables.add_to_list.summary": "%1$s → %2$s",
+  "fancymenu.actions.variables.set_list.summary.json_array": "%1$s ← %2$s",
+  "fancymenu.actions.variables.arrange_list.summary": "%1$s: %2$s"
 }

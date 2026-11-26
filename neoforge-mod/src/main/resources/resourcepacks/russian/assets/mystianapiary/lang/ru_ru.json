@@ -13,6 +13,10 @@
   "tooltip.mystianapiary.upgrade.time_multiplier": "Множитель времени: x%1$s",
   "tooltip.mystianapiary.upgrade.output_multiplier": "Выходной множитель: x%1$s",
   "tooltip.mystianapiary.upgrade.installed": "Установлено: %1$s",
+  "tooltip.mystianapiary.upgrade.stability_bonus": "Бонус к шансу центрифуги: +%1$s%%",
+  "tooltip.mystianapiary.upgrade.centrifuge_chance": "Шансовые результаты: +%1$s%%",
+  "tooltip.mystianapiary.upgrade.block_slot": "Требуется улучшение блока или до 4 улучшений стабильности.",
+  "tooltip.mystianapiary.upgrade.omega_blocks": "Omega Productivity уже производит гребенчатые блоки",
   "tooltip.mystianapiary.upgrade.gene_sampler": "Генный сэмплер",
   "tooltip.mystianapiary.upgrade.sampler_chance": "Шанс гена: %1$s%%",
   "word.mystianapiary.yes": "Да",
@@ -80,9 +84,5 @@
   "message.mystianapiary.me_interface.unpowered": "Сеть ME обесточена",
   "message.mystianapiary.me_interface.no_channel": "В интерфейсе ME Storage отсутствует канал",
   "message.mystianapiary.me_interface.rejected": "Вывод ME отклонен: хранилище заполнено, отфильтровано или заблокировано службой безопасности.",
-  "message.mystianapiary.me_interface.online": "Интерфейс Интерфейс хранения данных ME подключен и принимает выходные данные (%s)",
-  "tooltip.mystianapiary.upgrade.stability_bonus": "Бонус к шансу центрифуги: +%1$s%%",
-  "tooltip.mystianapiary.upgrade.centrifuge_chance": "Шансовые результаты: +%1$s%%",
-  "tooltip.mystianapiary.upgrade.block_slot": "Требуется улучшение блока или до 4 улучшений стабильности.",
-  "tooltip.mystianapiary.upgrade.omega_blocks": "Omega Productivity уже производит гребенчатые блоки"
+  "message.mystianapiary.me_interface.online": "Интерфейс Интерфейс хранения данных ME подключен и принимает выходные данные (%s)"
 }

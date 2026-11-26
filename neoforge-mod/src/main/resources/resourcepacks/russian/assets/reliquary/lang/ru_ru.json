@@ -217,8 +217,6 @@
   "reliquary.configuration.canPushProjectiles": "Может толкать снаряды",
   "reliquary.configuration.pedestalFlightRange": "Дальность полета пьедестала",
   "reliquary.configuration.pedestalCostPerSecond": "Стоимость пьедестала в секунду",
-  "reliquary.configuration.pushableEntitiesBlacklist": "Заблокированные push-объекты",
-  "reliquary.configuration.pushableProjectilesBlacklist": "Заблокированные толкающие снаряды",
   "reliquary.configuration.useLeveledFailureRate": "Используйте уровень отказов",
   "reliquary.configuration.levelCapForLeveledFormula": "Максимальный уровень",
   "reliquary.configuration.flatStealFailurePercentRate": "Процент неудачных попыток кражи (%)",
@@ -226,7 +224,6 @@
   "reliquary.configuration.failStealFromVacantSlots": "Пустой слот считается сбоем",
   "reliquary.configuration.angerOnStealFailure": "Гнев из-за неудачной кражи",
   "reliquary.configuration.stealFromPlayers": "Воруйте у игроков",
-  "reliquary.configuration.huntableEntitiesBlacklist": "Заблокированные отслеживаемые объекты",
   "reliquary.configuration.maxCapacityPerItemType": "Максимальная емкость на предмет",
   "reliquary.configuration.maxRange": "Макс. дальность",
   "reliquary.configuration.tilePerCostMultiplier": "Дополнительная стоимость расстояния",
@@ -251,5 +248,11 @@
   "reliquary.configuration.shearsWrapperCooldown": "Перезарядка ножниц",
   "reliquary.configuration.redstoneWrapperRange": "Диапазон активации красного камня",
   "reliquary.configuration.fishingWrapperSuccessRate": "Вероятность успеха рыбалки (%)",
-  "reliquary.configuration.fishingWrapperRetractDelay": "Задержка втягивания ловли рыбы"
+  "reliquary.configuration.fishingWrapperRetractDelay": "Задержка втягивания ловли рыбы",
+  "reliquary.configuration.pushableEntitiesBlacklist": "Существа, которых нельзя отталкивать (устарело)",
+  "reliquary.configuration.pushableProjectilesBlacklist": "Снаряды, которые нельзя отталкивать (устарело)",
+  "reliquary.configuration.pushableEntitiesBlockList": "Существа, которых нельзя отталкивать",
+  "reliquary.configuration.pushableProjectilesBlockList": "Снаряды, которые нельзя отталкивать",
+  "reliquary.configuration.huntableEntitiesBlacklist": "Существа, которых нельзя отслеживать (устарело)",
+  "reliquary.configuration.huntableEntitiesBlockList": "Существа, которых нельзя отслеживать"
 }

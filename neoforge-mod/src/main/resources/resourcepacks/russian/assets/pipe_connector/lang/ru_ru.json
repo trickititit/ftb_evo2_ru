@@ -15,6 +15,7 @@
   "item.pipe_connector.gui.button.tooltip.disabledNotEnoughPipes": "Недостаточно труб в инвентаре, не хватает %s труб.",
   "item.pipe_connector.message.reachedPipeLimit": "Невозможно разместить более %s труб одновременно.",
   "item.pipe_connector.message.unbreakableBlockReached": "Трубы не могут заменить блоки %s.",
+  "item.pipe_connector.message.topNodeBlockReached": "Трубы не могут проходить через %s: над ним расположена точка маршрута.",
   "item.pipe_connector.gui.button.tooltip.disabledInventoryInPath": "Невозможно разбить блоки инвентаря, на пути находится %s.",
   "item.pipe_connector.gui.button.ResetPipePos": "Сбросить позиции",
   "item.pipe_connector.gui.button.PlacePipes": "Разместите трубы",
@@ -96,6 +97,5 @@
   "item.pipe_connector.message.replaceSeedChanged": "Выбранная труба изменилась или была удалена – выберите ее еще раз",
   "item.pipe_connector.message.replaceWrongFamily": "%s не может заменить %s - трубы должны быть из одного мода",
   "item.pipe_connector.message.replaceSameAsTarget": "Выбранный путь уже состоит из этой трубы",
-  "item.pipe_connector.message.replaceEioDowngrade": "Ender IO каналы можно менять только при обновлении — понижение версии не поддерживается.",
-  "item.pipe_connector.message.topNodeBlockReached": "Трубы не могут проходить через %s: над ним расположена точка маршрута."
+  "item.pipe_connector.message.replaceEioDowngrade": "Ender IO каналы можно менять только при обновлении — понижение версии не поддерживается."
 }

@@ -79,5 +79,6 @@
   "text.easy_npc.preset.spawn_rate_limited": "Достигнут лимит появления %1$s NPC в минуту, подождите немного.",
   "text.easy_npc.preset.export_rate_limited": "Достигнут лимит экспорта в %1$s пресетов в минуту, подождите немного.",
   "tooltip.easy_npc.spawner.world_spawner": "World Spawner — это групповой генератор, который подсчитывает заданную численность населения по всему миру (во всех измерениях).",
-  "item.easy_npc.bullet": "Пуля"
+  "item.easy_npc.bullet": "Пуля",
+  "text.easy_npc.preset.sanitize.inventory_action_removed": "Инвентарные действия были удалены."
 }

@@ -250,6 +250,8 @@
   "forcecraft.configuration.blockSpeedDuration.tooltip": "Длительность эффекта скорости для блоков в тиках (20 тиков = 1 секунда) [Default: 200]",
   "forcecraft.configuration.buffRadius": "Увеличение радиуса",
   "forcecraft.configuration.buffRadius.tooltip": "Радиус эффекта баффа вокруг активированной позиции [Default: 5]",
+  "forcecraft.configuration.defaultTimeMode": "Временной режим по умолчанию",
+  "forcecraft.configuration.defaultTimeMode.tooltip": "Режим времени по умолчанию для Факела времени [Default: STOP]",
   "forcecraft.configuration.enderSwordCooldown": "Время восстановления меча Эндера",
   "forcecraft.configuration.enderSwordCooldown.tooltip": "Время восстановления Меча Края в тиках [Default: 30]",
   "forcecraft.configuration.entitySpeedDuration": "Продолжительность скорости сущности",
@@ -600,6 +602,7 @@
   "tag.item.forcecraft.valid_items.touch": "Предметы для улучшения «Шёлковое касание»",
   "tag.item.forcecraft.valid_items.treasure": "Предметы для улучшения «Сокровища»",
   "tag.item.forcecraft.valid_items.wing": "Предметы для улучшения «Крыло»",
-  "forcecraft.configuration.defaultTimeMode": "Временной режим по умолчанию",
-  "forcecraft.configuration.defaultTimeMode.tooltip": "Режим времени по умолчанию для Факела времени [Default: STOP]"
+  "forcecraft.configuration.timeMaxStacks": "Максимум уровней ускорения времени",
+  "forcecraft.configuration.timeMaxStacks.tooltip": "Максимальное количество временных стеков [Default: 3]",
+  "forcecraft.infuser.done2.subtitle": "Наполнитель завершил работу"
 }
