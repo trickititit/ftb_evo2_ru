@@ -27,5 +27,17 @@
   "command.quantumcubes.list.chunk": "(по границам чанка)",
   "command.quantumcubes.tp.unknown": "Куб #%s ещё не зарегистрирован (кто-то должен один раз войти в него через блок)",
   "command.quantumcubes.spawn.reset": "Ваша точка входа для этого куба была сброшена.",
-  "command.quantumcubes.spawn.none": "У вас не установлена точка входа в кубе, в котором вы находитесь."
+  "command.quantumcubes.spawn.none": "У вас не установлена точка входа в кубе, в котором вы находитесь.",
+  "message.quantumcubes.building": "Материализация куба... %s%%",
+  "message.quantumcubes.cube_ready": "Куб готов. Используйте на нём пульт, чтобы войти.",
+  "command.quantumcubes.spawn.default_set": "Здесь установлена точка входа по умолчанию для этого куба (сюда будут приходить игроки без собственной точки входа)",
+  "command.quantumcubes.spawn.default_reset": "Точка входа по умолчанию для этого куба удалена.",
+  "command.quantumcubes.spawn.default_none": "У этого куба нет точки входа по умолчанию.",
+  "command.quantumcubes.spawn.default_outside": "Встаньте внутри куба, чтобы использовать эту команду.",
+  "command.quantumcubes.spawn.not_owner": "Только владелец этого куба может изменить его точку входа по умолчанию.",
+  "jade.quantumcubes.index": "Куб %s",
+  "jade.quantumcubes.owner": "Владелец: %s",
+  "jade.quantumcubes.unbound": "Ещё не материализован",
+  "jade.quantumcubes.default_spawn": "Точка входа задана владельцем",
+  "config.jade.plugin_quantumcubes.cube": "Квантовый куб"
 }

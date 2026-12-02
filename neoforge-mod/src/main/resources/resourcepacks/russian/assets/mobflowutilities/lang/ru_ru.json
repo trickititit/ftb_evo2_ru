@@ -31,7 +31,6 @@
   "item.mobflowutilities.gigatank": "Гига Танк",
   "item.mobflowutilities.gigatank.subtitle": "Вмещает 1024 ведра.",
   "item.mobflowutilities.fan": "Вентилятор",
-  "item.mobflowutilities.fan.subtitle_line1": "Толкает мобов в направлении лицом",
   "item.mobflowutilities.fan.subtitle_line2": "Может быть модернизирован с помощью вентиляторов.",
   "item.mobflowutilities.genesis_chamber": "Палата Бытия",
   "item.mobflowutilities.genesis_infuser": "Генезис Инфузер",
@@ -181,5 +180,12 @@
   "item.mobflowutilities.pad_wrench.error.controller_missing": "Выбранный контроллер больше не существует",
   "item.mobflowutilities.pad_wrench.error.invalid": "Неверная цель ссылки",
   "item.mobflowutilities.pad_wrench.multi.skipped_far": "%s контактные площадки пропущены: слишком далеко (максимум %s блоков)",
-  "item.mobflowutilities.pad_wrench.multi.skipped_full": "%s пэд(ы) пропущены: контроллер заполнен"
+  "item.mobflowutilities.pad_wrench.multi.skipped_full": "%s пэд(ы) пропущены: контроллер заполнен",
+  "item.mobflowutilities.fan.subtitle_line1": "Отталкивает или притягивает мобов вдоль направления вентилятора",
+  "tooltip.mobflowutilities.fan.reverse_hint": "Shift + ПКМ пустой рукой — переключить отталкивание и притягивание",
+  "item.mobflowutilities.pad_wrench.multi.too_large": "Область слишком велика (не более %s блоков по каждой стороне)",
+  "item.mobflowutilities.mob_catcher.not_owner": "Нельзя ловить чужого питомца!",
+  "tooltip.mobflowutilities.requires_redstone": "Для работы нужен сигнал редстоуна",
+  "message.mobflowutilities.fan.pushing": "Вентилятор переключён на отталкивание",
+  "message.mobflowutilities.fan.pulling": "Вентилятор переключён на притягивание"
 }

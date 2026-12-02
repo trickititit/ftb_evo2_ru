@@ -68,5 +68,6 @@
   "aci.util.missing": "Не реализовано: %s",
   "aci.util.removed": "УДАЛЕНО",
   "aci.util.tag": "Тег: %s",
-  "aci.util.true": "Правда"
+  "aci.util.true": "Правда",
+  "aci.util.class": "Класс: %s"
 }

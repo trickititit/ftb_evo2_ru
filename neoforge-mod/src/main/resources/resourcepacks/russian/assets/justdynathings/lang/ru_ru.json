@@ -122,7 +122,9 @@
   "justdynathings.configuration.creative_goo_sound_on_change_state": "Звук Креативная жижа при изменении состояния",
   "justdynathings.configuration.creative_goo_sound_on_execution_recipe": "Звук Креативная жижа в рецепте приготовления",
   "justdynathings.configuration.creative_goo_tier": "Уровень Креативная жижа",
+  "justdynathings.configuration.disable_chisel_compat": "Отключить совместимость с Chisel",
   "justdynathings.configuration.disable_jei_fuels": "Отключить категории топлива JEI, если установлены Just Tiered Generators.",
+  "justdynathings.configuration.disable_wand_bound": "Отключить привязку жезлов к AE2",
   "justdynathings.configuration.eclipse_alloy_anvil_emit_sound": "EclipseAlloyAnvil издает звуки",
   "justdynathings.configuration.eclipse_alloy_anvil_ignore_delay": "EclipseAlloyAnvil игнорирует задержку ремонта",
   "justdynathings.configuration.eclipse_alloy_anvil_max_fluid_storage": "Максимальное хранилище жидкости EclipseAlloyAnvil",
@@ -160,6 +162,7 @@
   "justdynathings.configuration.generic_energy_goo_tier_multiply_energy_cost": "Общий уровень энергии умножает стоимость энергии",
   "justdynathings.configuration.goo_particles": "Количество частиц, которые произведет любая слизь при успешном преобразовании.",
   "justdynathings.configuration.include_any_jei_fuels": "Включить любое топливо в категорию топлива JEI",
+  "justdynathings.configuration.jdt_wands_timespan": "Интервал зарядки жезлов JDT",
   "justdynathings.configuration.light_wand_allow_fakeplayer": "Световая палочка позволяет Fakeplayers",
   "justdynathings.configuration.light_wand_block_particles": "Блок световой палочки испускает частицы",
   "justdynathings.configuration.light_wand_energy_every_tick": "Световая палочка FE стоимость",
@@ -183,6 +186,7 @@
   "justdynathings.configuration.stabilizer_fluid_every_tick": "Стабилизирующая жидкость каждый тик",
   "justdynathings.configuration.stabilizer_max_energy_storage": "Максимальный запас энергии стабилизатора",
   "justdynathings.configuration.stabilizer_max_fluid_storage": "Стабилизатор максимального запаса жидкости",
+  "justdynathings.configuration.startup_ae2": "Совместимость с Applied Energistics 2 (при запуске)",
   "justdynathings.configuration.startup_chisels": "Chisel 3 Compat (Запуск)",
   "justdynathings.configuration.swapper_wand_allow_fakeplayer": "Палочка Swapper позволяет использовать Fakeplayers",
   "justdynathings.configuration.void_crystal_tooltips": "Все возможные строки отображаются под Кристалл Пустоты.",
@@ -240,9 +244,5 @@
   "justdynathings.wand.blockstate": "§7БлокСостояние: ",
   "justdynathings.wand.dimension": "§7Размер: ",
   "justdynathings.wand.pos": "§7БлокПос: ",
-  "justdynathingsticker.locked": "Тиковая ставка заблокирована",
-  "justdynathings.configuration.disable_chisel_compat": "Отключить совместимость с Chisel",
-  "justdynathings.configuration.disable_wand_bound": "Отключить привязку жезлов к AE2",
-  "justdynathings.configuration.jdt_wands_timespan": "Интервал зарядки жезлов JDT",
-  "justdynathings.configuration.startup_ae2": "Совместимость с Applied Energistics 2 (при запуске)"
+  "justdynathingsticker.locked": "Тиковая ставка заблокирована"
 }

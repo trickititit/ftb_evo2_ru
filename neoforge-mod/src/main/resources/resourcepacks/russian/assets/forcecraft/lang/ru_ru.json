@@ -286,6 +286,8 @@
   "forcecraft.configuration.time.tooltip": "Настройки времени",
   "forcecraft.configuration.timeCooldown": "Время восстановления",
   "forcecraft.configuration.timeCooldown.tooltip": "Время восстановления Жезла Времени в тиках [Default: 100]",
+  "forcecraft.configuration.timeMaxStacks": "Максимум уровней ускорения времени",
+  "forcecraft.configuration.timeMaxStacks.tooltip": "Максимальное количество временных стеков [Default: 3]",
   "forcecraft.configuration.timeRadius": "Временной радиус",
   "forcecraft.configuration.timeRadius.tooltip": "Радиус временного эффекта вокруг активированной позиции [Default: 5]",
   "forcecraft.configuration.timeRodEnabled": "Временной стержень включен",
@@ -325,6 +327,7 @@
   "forcecraft.gui.jei.category.infuser.tier": "Уровень: %s",
   "forcecraft.heart.pickup.subtitle": "Пикап в форме сердца",
   "forcecraft.infuser.done.subtitle": "Заварочный узел завершен",
+  "forcecraft.infuser.done2.subtitle": "Наполнитель завершил работу",
   "forcecraft.infuser.special.beep.subtitle": "Инфузор подает звуковой сигнал",
   "forcecraft.infuser.special.done.subtitle": "Заварочный узел завершен",
   "forcecraft.infuser.special.subtitle": "Инфузор гудит",
@@ -601,8 +604,5 @@
   "tag.item.forcecraft.valid_items.time": "Предметы для улучшения «Время»",
   "tag.item.forcecraft.valid_items.touch": "Предметы для улучшения «Шёлковое касание»",
   "tag.item.forcecraft.valid_items.treasure": "Предметы для улучшения «Сокровища»",
-  "tag.item.forcecraft.valid_items.wing": "Предметы для улучшения «Крыло»",
-  "forcecraft.configuration.timeMaxStacks": "Максимум уровней ускорения времени",
-  "forcecraft.configuration.timeMaxStacks.tooltip": "Максимальное количество временных стеков [Default: 3]",
-  "forcecraft.infuser.done2.subtitle": "Наполнитель завершил работу"
+  "tag.item.forcecraft.valid_items.wing": "Предметы для улучшения «Крыло»"
 }

@@ -35,6 +35,7 @@
   "auroral.configuration.play_aurora_ambient_sound.tooltip": "Включите музыку полярного сияния и звуки, объявляющие о начале и окончании полярного сияния.",
   "auroral.configuration.show_aurora_effect": "Эффект неба Авроры",
   "auroral.configuration.show_aurora_effect.tooltip": "Покажите ленточки полярного неба. Этот параметр влияет только на ваши визуальные эффекты.",
+  "auroral.jei.basin_infusion.aura_cost": "Стоимость ауры: %s",
   "auroral.jei.basin_infusion.tooltip": "Требуется Liquid Aura (собирается во время Aurora)",
   "auroral.jei.category.basin_infusion": "Настой бассейна",
   "block.auroral.aurora_bloom": "Аврора Блум",
@@ -158,6 +159,5 @@
   "tooltip.auroral.snow_angel.fades": "Тускнеет через 5 минут; варенье с замороженными лепестками",
   "tooltip.auroral.snow_angel.imprint": "Отпечатывается щелчком правой кнопкой мыши по снегу.",
   "trim_material.auroral.shimmersteel": "Материал мерцающей стали",
-  "upgrade.auroral.shimmersteel_upgrade": "Улучшение Мерцающей стали",
-  "auroral.jei.basin_infusion.aura_cost": "Стоимость ауры: %s"
+  "upgrade.auroral.shimmersteel_upgrade": "Улучшение Мерцающей стали"
 }

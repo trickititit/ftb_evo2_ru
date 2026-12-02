@@ -40,7 +40,7 @@
     ]
   },
   {
-    "jar": "AdvancedCoreInfo-neoforge-26.1.2-1.5.0.jar",
+    "jar": "AdvancedCoreInfo-neoforge-26.1.2-1.6.0.jar",
     "namespaces": [
       "aci"
     ],
@@ -53,7 +53,7 @@
     ]
   },
   {
-    "jar": "AdvancedLootInfo-neoforge-26.1.2-2.5.0.jar",
+    "jar": "AdvancedLootInfo-neoforge-26.1.2-2.6.0.jar",
     "namespaces": [
       "ali"
     ],
@@ -225,7 +225,7 @@
     ]
   },
   {
-    "jar": "another_config_manager-1.0.0.0.0-neoforge-26.1.2.jar",
+    "jar": "another_config_manager-1.1.0.0.1-neoforge-26.1.2.jar",
     "namespaces": [
       "another_config_manager"
     ],
@@ -317,7 +317,7 @@
     ]
   },
   {
-    "jar": "Applied-Replicatics-26.1-1.0.1.jar",
+    "jar": "Applied-Replicatics-26.1-1.0.2.jar",
     "namespaces": [
       "ae2",
       "apprep"
@@ -331,7 +331,7 @@
     ]
   },
   {
-    "jar": "applied_oritech-1.0.7fix-26.1.2.jar",
+    "jar": "applied_oritech-1.0.9-26.1.2.jar",
     "namespaces": [
       "applied_oritech"
     ],
@@ -410,7 +410,7 @@
     ]
   },
   {
-    "jar": "armor_cosmetic-26.1.2-neoforge-26.1.2.78-1.1.6.jar",
+    "jar": "armor_cosmetic-26.1.2-neoforge-26.1.2.78-1.1.8.jar",
     "namespaces": [
       "armor_cosmetic"
     ],
@@ -631,7 +631,7 @@
     ]
   },
   {
-    "jar": "buildinggadgets2-26.1.2.3.jar",
+    "jar": "buildinggadgets2-26.1.2.4.jar",
     "namespaces": [
       "buildinggadgets2"
     ],
@@ -1218,7 +1218,7 @@
     ]
   },
   {
-    "jar": "Emojiful-Neoforge-26.1.2-5.3.2.jar",
+    "jar": "Emojiful-Neoforge-26.1.2-5.3.3.jar",
     "namespaces": [
       "emojiful"
     ],
@@ -1270,7 +1270,7 @@
     ]
   },
   {
-    "jar": "enderio_evolution-4.1.0-NeoForge-26.1.2.jar",
+    "jar": "enderio_evolution-4.1.1-NeoForge-26.1.2.jar",
     "namespaces": [
       "enderio_evolution"
     ],
@@ -1645,7 +1645,7 @@
     ]
   },
   {
-    "jar": "ftb-evolution-companion-26.1.2.32.jar",
+    "jar": "ftb-evolution-companion-26.1.2.33.jar",
     "namespaces": [
       "ftb",
       "ftbevolutioncompanion"
@@ -1945,7 +1945,7 @@
     ]
   },
   {
-    "jar": "hephaestus-neoforge-26.1.2-1.0.21.jar",
+    "jar": "hephaestus-neoforge-26.1.2-1.0.22.jar",
     "namespaces": [
       "hephaestus"
     ],
@@ -1958,7 +1958,7 @@
     ]
   },
   {
-    "jar": "hephaestus_tools-neoforge-26.1.2-1.0.12.jar",
+    "jar": "hephaestus_tools-neoforge-26.1.2-1.0.14.jar",
     "namespaces": [
       "hephaestus_tools"
     ],
@@ -2010,7 +2010,7 @@
     ]
   },
   {
-    "jar": "HostileNeuralNetworks-26.1.2-7.0.0.jar",
+    "jar": "HostileNeuralNetworks-26.1.2-7.1.0.jar",
     "namespaces": [
       "hostilenetworks"
     ],
@@ -2508,7 +2508,7 @@
     ]
   },
   {
-    "jar": "little-big-redstone-1.9.12-26.1.2.jar",
+    "jar": "little-big-redstone-1.9.13-26.1.2.jar",
     "namespaces": [
       "little_big_redstone"
     ],
@@ -2599,7 +2599,7 @@
     ]
   },
   {
-    "jar": "malisisdoorsreborn-neoforge-26.1.2-1.0.19.jar",
+    "jar": "malisisdoorsreborn-neoforge-26.1.2-1.0.20.jar",
     "namespaces": [
       "malisisdoorsreborn"
     ],
@@ -2612,7 +2612,7 @@
     ]
   },
   {
-    "jar": "malisisswitchesreborn-neoforge-26.1.2-1.0.11.jar",
+    "jar": "malisisswitchesreborn-neoforge-26.1.2-1.0.12.jar",
     "namespaces": [
       "malisisswitchesreborn"
     ],
@@ -2742,7 +2742,7 @@
     ]
   },
   {
-    "jar": "meinfinitycell-26.1-1.1.0.jar",
+    "jar": "meinfinitycell-26.1-1.0.0.jar",
     "namespaces": [
       "meinfinitycell"
     ],
@@ -2808,7 +2808,7 @@
     ]
   },
   {
-    "jar": "mobflowutilities-3.2.1.11-mc-26.1.2.jar",
+    "jar": "mobflowutilities-3.2.1.12-mc-26.1.2.jar",
     "namespaces": [
       "mobflowutilities"
     ],
@@ -3161,7 +3161,7 @@
     ]
   },
   {
-    "jar": "oritech-2.0.0-exp14.jar",
+    "jar": "oritech-2.0.0-exp16.jar",
     "namespaces": [
       "oracle_index",
       "oritech"
@@ -3188,7 +3188,7 @@
     ]
   },
   {
-    "jar": "Paraglider-neoforge-26.1.2.jar",
+    "jar": "Paraglider-neoforge-26.1.4.jar",
     "namespaces": [
       "paraglider"
     ],
@@ -3319,7 +3319,7 @@
     ]
   },
   {
-    "jar": "productivebees-26.1.2-15.5.0.jar",
+    "jar": "productivebees-26.1.2-15.6.0.jar",
     "namespaces": [
       "productivebees"
     ],
@@ -3384,7 +3384,7 @@
     ]
   },
   {
-    "jar": "quantumcubes-neoforge-26.1.2-1.0.4.jar",
+    "jar": "quantumcubes-neoforge-26.1.2-1.0.5.jar",
     "namespaces": [
       "quantumcubes"
     ],
@@ -3528,7 +3528,7 @@
     ]
   },
   {
-    "jar": "refinedwirelessupgrades-neoforge-26.1.2-3.0.1.jar",
+    "jar": "refinedwirelessupgrades-neoforge-26.1.2-3.0.2.jar",
     "namespaces": [
       "rsinsertexportupgrade"
     ],
@@ -3619,7 +3619,7 @@
     ]
   },
   {
-    "jar": "rftoolsbuilder-26.1.2-8.0.1.jar",
+    "jar": "rftoolsbuilder-26.1.2-8.0.3.jar",
     "namespaces": [
       "rftoolsbase",
       "rftoolsbuilder"
@@ -3633,7 +3633,7 @@
     ]
   },
   {
-    "jar": "rftoolsutility-26.1.2-8.0.1.jar",
+    "jar": "rftoolsutility-26.1.2-8.0.2.jar",
     "namespaces": [
       "rftoolsbase",
       "rftoolsutility"
@@ -3842,7 +3842,7 @@
     ]
   },
   {
-    "jar": "sophisticatedcore-26.1.2-1.5.42.2494.jar",
+    "jar": "sophisticatedcore-26.1.2-1.5.44.2510.jar",
     "namespaces": [
       "sophisticatedcore"
     ],
@@ -3881,7 +3881,7 @@
     ]
   },
   {
-    "jar": "sophisticatedstorage-26.1.2-1.5.133.2240.jar",
+    "jar": "sophisticatedstorage-26.1.2-1.5.136.2255.jar",
     "namespaces": [
       "sophisticatedstorage"
     ],
@@ -3894,7 +3894,7 @@
     ]
   },
   {
-    "jar": "sophisticatedstorageinmotion-26.1.2-0.10.39.388.jar",
+    "jar": "sophisticatedstorageinmotion-26.1.2-0.10.40.399.jar",
     "namespaces": [
       "sophisticatedstorageinmotion"
     ],
@@ -3946,7 +3946,7 @@
     ]
   },
   {
-    "jar": "stepcrafter-neoforge-26.1.2-1.0.5.jar",
+    "jar": "stepcrafter-neoforge-26.1.2-1.0.6.jar",
     "namespaces": [
       "stepcrafter"
     ],
@@ -4037,7 +4037,7 @@
     ]
   },
   {
-    "jar": "tesseract-api-neoforge-1.13.6-26.1.2.jar",
+    "jar": "tesseract-api-neoforge-1.13.7-26.1.2.jar",
     "namespaces": [
       "tesseract_api"
     ],
@@ -4050,7 +4050,7 @@
     ]
   },
   {
-    "jar": "the_bumblezone-7.19.8-26.1.2-neoforge.jar",
+    "jar": "the_bumblezone-7.19.9-26.1.2-neoforge.jar",
     "namespaces": [
       "the_bumblezone"
     ],
@@ -4076,7 +4076,7 @@
     ]
   },
   {
-    "jar": "titanium-26.1.2-4.0.17.jar",
+    "jar": "titanium-26.1.2-4.0.18.jar",
     "namespaces": [
       "titanium"
     ],
@@ -4206,7 +4206,7 @@
     ]
   },
   {
-    "jar": "utilitarian-26.1.2-0.22.0.jar",
+    "jar": "utilitarian-26.1.2-0.24.1.jar",
     "namespaces": [
       "utilitarian"
     ],
@@ -4258,7 +4258,7 @@
     ]
   },
   {
-    "jar": "witchery-0.5.40-mc26.1.2.jar",
+    "jar": "witchery-0.5.42-mc26.1.2.jar",
     "namespaces": [
       "witchery"
     ],

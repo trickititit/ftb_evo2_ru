@@ -162,6 +162,8 @@
   "book.mysticalagriculture.entry.haste_augment.page.1": "Улучшение скорости — это улучшение нагрудника, которое увеличивает скорость добычи полезных ископаемых владельца, пока он носит броню.",
   "book.mysticalagriculture.entry.slow_falling_augment": "Улучшение медленного падения",
   "book.mysticalagriculture.entry.slow_falling_augment.page.1": "Улучшение медленного падения — это улучшение поножей, которое не позволяет владельцу получить эффект медлительности, пока на нем надета броня. $(br2)Этот эффект можно отменить, удерживая клавишу Shift.",
+  "item.mysticalagriculture.boron_essence": "Эссенция бора",
+  "item.mysticalagriculture.boron_seeds": "Семена бора",
   "item.mysticalagriculture.chromium_essence": "Хромовая эссенция",
   "item.mysticalagriculture.chromium_seeds": "Семена хрома",
   "item.mysticalagriculture.cinnabar_essence": "Эссенция киновари",
@@ -192,6 +194,8 @@
   "item.mysticalagriculture.vitae_seeds": "Семена витэ",
   "item.mysticalagriculture.xychorium_essence": "ксикориевая эссенция",
   "item.mysticalagriculture.xychorium_seeds": "Семена ксикория",
-  "item.mysticalagriculture.boron_essence": "Эссенция бора",
-  "item.mysticalagriculture.boron_seeds": "Семена бора"
+  "item.mysticalagriculture.sunstone_essence": "Эссенция солнечного камня",
+  "item.mysticalagriculture.sunstone_seeds": "Семена солнечного камня",
+  "item.mysticalagriculture.vinteum_essence": "Эссенция винтеума",
+  "item.mysticalagriculture.vinteum_seeds": "Семена винтеума"
 }

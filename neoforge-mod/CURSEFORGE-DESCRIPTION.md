@@ -1,10 +1,10 @@
 # FTB Evolution 2 - Russian Localization
 
-Unofficial Russian localization for **FTB Evolution 2 1.11.0**, **Minecraft 26.1.2 / NeoForge 26.1.2.129**, Java 25. Install the original modpack first. Other pack versions are not supported.
+Unofficial Russian localization for **FTB Evolution 2 1.12.0**, **Minecraft 26.1.2 / NeoForge 26.1.2.130**, Java 25. Install the original modpack first. Other pack versions are not supported.
 
-Includes all **4,461 FTB Quests language entries**, mod names, tooltips and interfaces, **973 Patchouli files**, **766 GuideME pages**, **197 Oracle Index pages** and **61 Stellaris wiki pages**. Chisel is excluded.
+Includes all **4,461 FTB Quests language entries**, mod names, tooltips and interfaces, **973 Patchouli files**, **767 GuideME pages**, **197 Oracle Index pages** and **61 Stellaris wiki pages**. Chisel is excluded.
 
-Version 1.7.0 updates 505 language strings, six RFTools/XNet Patchouli sections and three Nautec GuideME pages. Quests are unchanged from 1.10.1; their existing translations are preserved. NeoVitae ritual descriptions, fuel production and selected interface wording were manually corrected.
+Version 1.8.0 updates 339 language strings, one RFTools Patchouli section and two Applied Oritech GuideME pages. Quests are unchanged from 1.11.0; their existing translations are preserved. New text and selected interface wording were manually corrected.
 
 Place the main JAR in the client's `mods` folder and select Russian (Russia). Bundled resources activate automatically. Install the same JAR on the dedicated server for the server-synchronized Stellaris wiki: its text will be Russian for all players. In single-player the client installation is sufficient.
 
@@ -18,11 +18,11 @@ Original modpack: FTB Team. Mods and documentation: their respective authors. Lo
 
 # FTB Evolution 2 — Русификатор
 
-Неофициальный перевод **FTB Evolution 2 1.11.0** для **Minecraft 26.1.2 / NeoForge 26.1.2.129**, Java 25. Сначала установите оригинальную сборку.
+Неофициальный перевод **FTB Evolution 2 1.12.0** для **Minecraft 26.1.2 / NeoForge 26.1.2.130**, Java 25. Сначала установите оригинальную сборку.
 
-Все **4 461 запись FTB Quests**, названия, подсказки и интерфейсы модов, **973 файла Patchouli**, **766 страниц GuideME**, **197 страниц Oracle Index** и **61 страница Stellaris**. Chisel исключён.
+Все **4 461 запись FTB Quests**, названия, подсказки и интерфейсы модов, **973 файла Patchouli**, **767 страниц GuideME**, **197 страниц Oracle Index** и **61 страница Stellaris**. Chisel исключён.
 
-Выпуск 1.7.0 обновляет 505 языковых строк, шесть разделов Patchouli RFTools/XNet и три страницы GuideME Nautec. Исходные задания не изменились: прежние переводы сохранены. Выборочно исправлены описания ритуалов NeoVitae, производство топлива и тексты интерфейсов.
+Выпуск 1.8.0 обновляет 339 языковых строк, один раздел Patchouli RFTools и две страницы GuideME Applied Oritech. Исходные задания не изменились: прежние переводы сохранены. Выборочно исправлены новые тексты и терминология интерфейсов.
 
 Поместите JAR в `mods` клиента и выберите русский язык. Встроенный ресурс-пак включается автоматически. Для вики Stellaris нужен тот же JAR на выделенном сервере: её текст передаётся сервером и будет русским у всех игроков. Для одиночной игры достаточно клиента.
 

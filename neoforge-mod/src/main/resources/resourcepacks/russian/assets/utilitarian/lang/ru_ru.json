@@ -89,5 +89,19 @@
   "utilitarian.drit.description": "Это больно. На этом месте может вырасти трава.",
   "utilitarian.grrass.description": "Это также больно. Не позволяйте ему ударить молнией!",
   "utilitarian.no_raider.description": "Разместите на аванпосте, чтобы не дать рейдерам вернуться.",
-  "utilitarian.sound_muffler.tooltip": "Отключает звуки в радиусе блока %s."
+  "utilitarian.sound_muffler.tooltip": "Отключает звуки в радиусе блока %s.",
+  "block.utilitarian.critter_curfew": "Ограничитель появления мирных существ",
+  "block.utilitarian.thicc_torch": "Массивный факел",
+  "utilitarian.configuration.critterCurfewEntityOverrides": "Исключения для существ: ограничитель мирных существ",
+  "utilitarian.configuration.critterCurfewRadius": "Радиус ограничителя мирных существ",
+  "utilitarian.configuration.magnetRange": "Радиус магнита",
+  "utilitarian.configuration.spawnBlockerAggressiveChecks": "Усиленные проверки появления",
+  "utilitarian.configuration.spawnBlockerEnabled": "Включить ограничители появления",
+  "utilitarian.configuration.spawnBlockerOnlyNaturalSpawns": "Блокировать только естественное появление",
+  "utilitarian.configuration.thiccTorchBlocksPhantoms": "Массивный факел блокирует фантомов",
+  "utilitarian.configuration.thiccTorchBlocksVillageSieges": "Массивный факел блокирует осады деревень",
+  "utilitarian.configuration.thiccTorchEntityOverrides": "Исключения для существ: массивный факел",
+  "utilitarian.configuration.thiccTorchRadius": "Радиус массивного факела",
+  "utilitarian.critter_curfew.tooltip": "Блокирует появление животных, летучих мышей, спрутов и других мирных мобов в радиусе %s блоков. Радиус задаётся в настройках.",
+  "utilitarian.thicc_torch.tooltip": "Блокирует появление враждебных мобов в радиусе %s блоков. Радиус задаётся в настройках."
 }

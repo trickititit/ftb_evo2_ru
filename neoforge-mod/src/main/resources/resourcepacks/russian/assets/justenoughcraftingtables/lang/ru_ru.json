@@ -8,6 +8,9 @@
   "justenoughcraftingtables.button.order.connected": "Заполнить из: сначала подключенные запасы",
   "justenoughcraftingtables.button.repeat.off": "Повторить поделку из хранилища: выкл.\nShift — щелкните результат, чтобы повторить его, когда он включен.",
   "justenoughcraftingtables.button.repeat.on": "Повторить поделку из хранилища: вкл.\nShift — нажмите на результат, чтобы сохранить поделку из хранилища.",
+  "justenoughcraftingtables.button.view.scroll": "Вид панели: прокрутка",
+  "justenoughcraftingtables.button.view.pages": "Вид панели: страницы",
+  "justenoughcraftingtables.button.view.both": "Панельный вид: страницы и прокрутка",
   "justenoughcraftingtables.store.nowhere": "%s предметам некуда было деваться",
   "justenoughcraftingtables.fill.not_enough": "Недостаточно ингредиентов",
   "justenoughcraftingtables.fill.no_room": "Нет места для элементов в сетке",
@@ -72,6 +75,8 @@
   "justenoughcraftingtables.configuration.panelSide.tooltip": "На какой стороне экрана крафта находится подключенная панель инвентаря.",
   "justenoughcraftingtables.configuration.wheelScrollWholePanel": "Колесо прокручивает всю панель",
   "justenoughcraftingtables.configuration.wheelScrollWholePanel.tooltip": "Когда этот параметр включен, колесо мыши прокручивает панель в любом месте. Когда выключено, только над полосой полосы прокрутки.",
+  "justenoughcraftingtables.configuration.viewMode": "Вид панели",
+  "justenoughcraftingtables.configuration.viewMode.tooltip": "Способ просмотра инвентарей, в которых больше 54 ячеек. SCROLL — одна полоса прокрутки на весь инвентарь. PAGES — страницы по 54 ячейки. BOTH — страницы заданного сервером размера с полосой прокрутки внутри каждой. Кнопка в правом верхнем углу панели переключает режимы.",
   "justenoughcraftingtables.configuration.buttonsX": "Кнопки Х",
   "justenoughcraftingtables.configuration.buttonsX.tooltip": "Горизонтальное положение первой кнопки в пикселях от левого края экрана крафта. Отрицательные значения и значения за правым краем помещают кнопки за его пределы.",
   "justenoughcraftingtables.configuration.buttonsY": "Кнопки Y",
@@ -109,10 +114,5 @@
   "justenoughcraftingtables.configuration.fillSourceOrder": "Заполнить исходный заказ",
   "justenoughcraftingtables.configuration.fillSourceOrder.tooltip": "Там, где рецепт заполняется и повторяется, возьмите ингредиенты сначала. Также устанавливается кнопкой рядом со слотом результата.",
   "justenoughcraftingtables.configuration.repeatCraft": "Повторить ремесло",
-  "justenoughcraftingtables.configuration.repeatCraft.tooltip": "Когда эта функция включена, щелчок по результату с нажатой клавишей Shift пополняет сетку из вашего инвентаря и подключенных инвентарей и продолжает создавать. Также устанавливается кнопкой рядом со слотом результата.",
-  "justenoughcraftingtables.button.view.scroll": "Вид панели: прокрутка",
-  "justenoughcraftingtables.button.view.pages": "Вид панели: страницы",
-  "justenoughcraftingtables.button.view.both": "Панельный вид: страницы и прокрутка",
-  "justenoughcraftingtables.configuration.viewMode": "Вид панели",
-  "justenoughcraftingtables.configuration.viewMode.tooltip": "Способ просмотра инвентарей, в которых больше 54 ячеек. SCROLL — одна полоса прокрутки на весь инвентарь. PAGES — страницы по 54 ячейки. BOTH — страницы заданного сервером размера с полосой прокрутки внутри каждой. Кнопка в правом верхнем углу панели переключает режимы."
+  "justenoughcraftingtables.configuration.repeatCraft.tooltip": "Когда эта функция включена, щелчок по результату с нажатой клавишей Shift пополняет сетку из вашего инвентаря и подключенных инвентарей и продолжает создавать. Также устанавливается кнопкой рядом со слотом результата."
 }

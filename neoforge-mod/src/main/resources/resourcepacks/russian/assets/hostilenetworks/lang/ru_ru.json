@@ -66,5 +66,11 @@
   "hostilenetworks.trivia.xychorium_ore_dark": "Темные кристаллы ксикория хранят энергию в своей решетке, которая является основой машин XyCraft.",
   "hostilenetworks.trivia.xychorium_ore_green": "Зеленые кристаллы ксикория хранят энергию в своей решетке, которая является основой машин XyCraft.",
   "hostilenetworks.trivia.xychorium_ore_light": "Легкие кристаллы ксикория хранят энергию в своей решетке, которая является основой машин XyCraft.",
-  "hostilenetworks.trivia.xychorium_ore_red": "Кристаллы красного ксикория хранят энергию в своей решетке, которая является основой машин XyCraft."
+  "hostilenetworks.trivia.xychorium_ore_red": "Кристаллы красного ксикория хранят энергию в своей решетке, которая является основой машин XyCraft.",
+  "block.hostilenetworks.data_center_io_port.desc3": "Shift + ПКМ — заблокировать режим",
+  "hostilenetworks.jei.io_port.lock": "Нажмите Shift + ПКМ пустой рукой, чтобы заблокировать или разблокировать порт. Режим заблокированного порта нельзя изменить.",
+  "hostilenetworks.io_port.mode_locked": "Режим: %s (заблокирован)",
+  "hostilenetworks.io_port.locked": "Заблокировано",
+  "hostilenetworks.io_port.unlocked": "Разблокировано",
+  "hostilenetworks.trivia.maze_slime": "Кубическая угроза, \nобречённая блуждать по лабиринту.\nОставлена здесь Хранителем."
 }

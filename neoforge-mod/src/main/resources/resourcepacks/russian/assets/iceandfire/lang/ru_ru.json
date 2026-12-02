@@ -241,6 +241,7 @@
   "config.iceandfire.worldgen.generateGorgonTempleChance": "Создать шанс храма Горгоны",
   "config.iceandfire.worldgen.generateGraveYardChance": "Создать шанс могильного двора",
   "config.iceandfire.worldgen.generateHydraCaveChance": "Создать шанс пещеры Гидры",
+  "config.iceandfire.worldgen.preventIceDragonStructuresInEnd": "Запретить гнёзда и пещеры ледяных драконов в Крае",
   "config.iceandfire.worldgen.generateIceDragonCaveChance": "Создать шанс пещеры Ледяного Дракона",
   "config.iceandfire.worldgen.generateIceDragonRoostChance": "Создать шанс поселения ледяного дракона",
   "config.iceandfire.worldgen.generateLightningDragonCaveChance": "Создать шанс пещеры молниеносного дракона",
@@ -757,6 +758,5 @@
   "item.iceandfire.dragonarmor_dragon_steel_lightning_head": "Голова доспехов дракона из молний из драконьей стали",
   "item.iceandfire.dragonarmor_dragon_steel_lightning_neck": "Молния Драконья сталь Доспех Дракона Шея",
   "item.iceandfire.dragonarmor_dragon_steel_lightning_body": "Броня дракона из молниевой драконьей стали",
-  "item.iceandfire.dragonarmor_dragon_steel_lightning_tail": "Молния Драконья сталь Драконья броня Хвост",
-  "config.iceandfire.worldgen.preventIceDragonStructuresInEnd": "Запретить гнёзда и пещеры ледяных драконов в Крае"
+  "item.iceandfire.dragonarmor_dragon_steel_lightning_tail": "Молния Драконья сталь Драконья броня Хвост"
 }

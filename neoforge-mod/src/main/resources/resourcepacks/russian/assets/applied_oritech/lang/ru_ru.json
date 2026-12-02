@@ -21,5 +21,11 @@
   "tooltip.applied_oritech.me_interface_addon": "ME-интерфейс в виде модуля для механизмов Oritech.",
   "config.jade.plugin_applied_oritech.grid_node_state": "Применено Oritech Состояние сети.",
   "config.jade.plugin_applied_oritech.pattern_provider": "Применен поставщик шаблонов Oritech",
-  "config.jade.plugin_applied_oritech.auto_return": "Автоматический возврат продукции Applied Oritech"
+  "config.jade.plugin_applied_oritech.auto_return": "Автоматический возврат продукции Applied Oritech",
+  "message.applied_oritech.core_machine": "Машина: %s (%s, %s, %s)",
+  "block.applied_oritech.me_pattern_core": "МЭ-ядро поставщика шаблонов",
+  "block.applied_oritech.me_interface_core": "МЭ-ядро интерфейса",
+  "block.applied_oritech.me_extended_pattern_core": "Расширенное МЭ-ядро поставщика шаблонов",
+  "block.applied_oritech.me_extended_interface_core": "Расширенное МЭ-ядро интерфейса",
+  "tooltip.applied_oritech.me_core": "Работает как ядро машины с подключением к сети AE."
 }

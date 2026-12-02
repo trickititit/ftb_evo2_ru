@@ -7,7 +7,6 @@
   "commands.another_config_manager.config.browser_opened": "Открыт браузер конфигурации мода.",
   "commands.another_config_manager.config.browser_failed": "Не удалось открыть браузер конфигурации мода.",
   "screen.another_config_manager.config.browser.title": "Конфигурации модов",
-  "screen.another_config_manager.config.browser.empty": "Никаких модов с прописанными конфигами.",
   "screen.another_config_manager.config.title": "Конфиги: %s",
   "screen.another_config_manager.config.return_to_list": "Вернуться к списку",
   "screen.another_config_manager.config.back": "Назад",
@@ -112,5 +111,11 @@
   "screen.another_config_manager.config.csv.move_column_short": "МВ кол.",
   "screen.another_config_manager.config.csv.delete_column": "Удалить столбец",
   "screen.another_config_manager.config.csv.delete_column_short": "Дель Кол",
-  "screen.another_config_manager.config.csv.pick_color_short": "Цвет"
+  "screen.another_config_manager.config.csv.pick_color_short": "Цвет",
+  "screen.another_config_manager.config.browser.empty": "Моды не загружены.",
+  "screen.another_config_manager.config.browser.no_config.line": "Нет настроек TOML",
+  "screen.another_config_manager.config.restart.title": "Требуется перезапуск",
+  "screen.another_config_manager.config.restart.message": "Для применения этих категорий настроек требуется перезапуск сборки или игры:",
+  "screen.another_config_manager.config.restart.continue": "Продолжить",
+  "screen.another_config_manager.config.restart.cancel": "Отмена"
 }

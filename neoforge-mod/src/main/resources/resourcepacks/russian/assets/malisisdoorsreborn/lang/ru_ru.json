@@ -109,10 +109,8 @@
   "tooltip.malisisdoorsreborn.iron_sliding_door": "Стеклянная раздвижная дверь в железной раме. Работает только с красным камнем.",
   "block.malisisdoorsreborn.jail_door": "Тюремная дверь",
   "item.malisisdoorsreborn.jail_door": "Тюремная дверь",
-  "tooltip.malisisdoorsreborn.jail_door": "Усиленная металлическая раздвижная дверь. Работает только с красным камнем. Используйте звуковую отвертку, чтобы отрегулировать расположение.",
   "block.malisisdoorsreborn.jail_swing_door": "Тюремная дверь",
   "item.malisisdoorsreborn.jail_swing_door": "Тюремная дверь",
-  "tooltip.malisisdoorsreborn.jail_swing_door": "Усиленная металлическая распашная дверь. Работает только с красным камнем. Используйте звуковую отвертку, чтобы отрегулировать расположение.",
   "message.malisisdoorsreborn.door_placement.centred": "Размещение двери: по центру",
   "message.malisisdoorsreborn.door_placement.standard": "Размещение двери: Стандартное",
   "block.malisisdoorsreborn.shoji_door": "Дверь Сёдзи",
@@ -542,5 +540,13 @@
   "tooltip.malisisdoorsreborn.blue_security_door": "Усиленная металлическая бронированная дверь.",
   "block.malisisdoorsreborn.red_security_door": "Красная дверь безопасности",
   "item.malisisdoorsreborn.red_security_door": "Красная дверь безопасности",
-  "tooltip.malisisdoorsreborn.red_security_door": "Усиленная металлическая бронированная дверь."
+  "tooltip.malisisdoorsreborn.red_security_door": "Усиленная металлическая бронированная дверь.",
+  "tooltip.malisisdoorsreborn.jail_door": "Усиленная металлическая раздвижная дверь. Управляется только сигналом редстоуна.",
+  "tooltip.malisisdoorsreborn.jail_swing_door": "Усиленная металлическая распашная дверь. Управляется только сигналом редстоуна.",
+  "block.malisisdoorsreborn.dungeon_door": "Дверь подземелья",
+  "item.malisisdoorsreborn.dungeon_door": "Дверь подземелья",
+  "tooltip.malisisdoorsreborn.dungeon_door": "Украшенная металлическая распашная дверь. Управляется только сигналом редстоуна.",
+  "block.malisisdoorsreborn.dungeon_trapdoor": "Люк подземелья",
+  "item.malisisdoorsreborn.dungeon_trapdoor": "Люк подземелья",
+  "tooltip.malisisdoorsreborn.dungeon_trapdoor": "Украшенный металлический откидной люк. Управляется только сигналом редстоуна."
 }
