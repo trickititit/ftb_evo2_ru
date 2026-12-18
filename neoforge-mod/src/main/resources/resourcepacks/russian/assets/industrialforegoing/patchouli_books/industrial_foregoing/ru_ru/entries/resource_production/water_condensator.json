@@ -1,0 +1,17 @@
+{
+  "name": "Водяной конденсатор",
+  "icon": "industrialforegoing:water_condensator",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 11,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Машина, которая генерирует $(6)воду$() из окружающих блоков источника.$(br2)При соседстве как минимум с $(6)2 блоками источника воды$() она начнет работать.$(br)Добавление дополнительных блоков источника и подача $(6)1000()RF за каждую операцию сделает машину значительно быстрее."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:water_condensator"
+    }
+  ]
+}

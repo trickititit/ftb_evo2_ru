@@ -1,0 +1,20 @@
+{
+  "name": "Моб Дубликатор",
+  "icon": "industrialforegoing:mob_duplicator",
+  "category": "industrialforegoing:agriculture_husbandry",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Машина, используемая для создания мобов. При наличии силы $(l:agr_hus/essence)Сущность$() и любой сущности в $(l:tools/mib)Инструменте для заключения в тюрьму$() они будут порождать их вокруг себя. $(br2)Он подсчитает объекты поблизости и остановится, если их слишком много."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:mob_duplicator"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:mob_imprisonment_tool"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Станция ферментации",
+  "icon": "industrialforegoing:fermentation_station",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 20,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Используя сырое мясо, эта машина запечатывает его содержимое при достижении настроенного уровня и ферментирует это мясо, используя выбранный тип производства."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:fermentation_station"
+    }
+  ]
+}

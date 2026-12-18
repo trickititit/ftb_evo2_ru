@@ -1,0 +1,17 @@
+{
+  "name": "Очиститель осадка",
+  "icon": "industrialforegoing:sludge_refiner",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 10,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Машина, которая превращает $(6)ил$() во что-то полезное.$(br2)При поставке $(6)Ила$(), полученного от $(l:agriculture_n_husbandry/plant_gatherer)Собирателя растений$(), она будет генерировать $(6)что-то$().$(br)Для этого процесса требуется $(6)1000$()RF/t, поэтому обязательно сохраните немного энергии."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:sludge_refiner"
+    }
+  ]
+}

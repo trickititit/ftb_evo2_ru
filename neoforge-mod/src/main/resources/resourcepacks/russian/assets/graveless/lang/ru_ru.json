@@ -116,5 +116,16 @@
   "graveless.menu.owner_offline": "Этот игрок не в сети, поэтому его могилу сейчас невозможно восстановить.",
   "graveless.menu.deleted": "Запись о могиле удалена. %s предметов было отправлено в пустоту.",
   "item.graveless.spirit_compass": "Духовный компас",
-  "item.graveless.spirit_compass.tooltip": "Игла ищет ваш оставшийся дух. Держите его и следуйте за ним или используйте его, чтобы общаться со своими могилами."
+  "item.graveless.spirit_compass.tooltip": "Игла ищет ваш оставшийся дух. Держите его и следуйте за ним или используйте его, чтобы общаться со своими могилами.",
+  "graveless.configuration.grave_appearance": "Могильный вид",
+  "graveless.configuration.show_grave_appearance_hint": "Показать подсказку о серьезном внешнем виде",
+  "graveless.configuration.show_grave_appearance_hint.tooltip": "Покажите подсказку в чате о вашей следующей смерти без могилы. Выключается после появления подсказки.",
+  "graveless.appearance.hint": "Вы можете изменить внешний вид могил. Используйте %s и выберите дух, надгробие, книгу или крест.",
+  "graveless.configuration.grave_appearance.tooltip": "Выбирайте, как могилы будут выглядеть в мире и в браузере могил.",
+  "graveless.appearance.current": "Внешний вид могилы: %s",
+  "graveless.appearance.spirit": "Дух",
+  "graveless.appearance.headstone": "Резное надгробие",
+  "graveless.appearance.ledger": "Гробница с перьями",
+  "graveless.appearance.cross": "Известняковый крест",
+  "graveless.hud.grave_in_range": "Ваша могила состоит из %s блоков %s. Посмотрите на него и нажмите, чтобы вернуть свои вещи."
 }

@@ -1,0 +1,17 @@
+{
+  "name": "Кормушка для мяса",
+  "icon": "industrialforegoing:meat_feeder",
+  "category": "industrialforegoing:tools",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Когда мясокормушка окажется в вашем инвентаре, она будет кормить вас жидким мясом, хранящимся внутри инструмента."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:meat_feeder"
+    }
+  ]
+}

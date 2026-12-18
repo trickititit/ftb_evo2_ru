@@ -9,7 +9,7 @@ navigation:
 
 <ItemImage id="neovitae:ingot_hellforged" scale="3" />
 
-Этот предмет можно использовать в качестве <Color id="green">Материала</Color> для украшений Айрона.
+Используйте закаленный в аду слиток в качестве <Color id="green">band</Color> в ювелирном изделии.
 
 - <Color id="gray">Множитель качества</Color>: 3,5
 
@@ -21,4 +21,4 @@ navigation:
 <ItemImage id="minecraft:air" scale="0.25"/>
 
 ### <Color id="aqua">Эффект действия</Color>
-- Исцеляет вас при атаке
+- Исцеляет вас, когда вы атакуете

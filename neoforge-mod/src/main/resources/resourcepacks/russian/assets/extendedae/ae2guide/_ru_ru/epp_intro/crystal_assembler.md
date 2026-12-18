@@ -12,7 +12,7 @@ item_ids:
 # <a name="crystal-assembler" />Кристальный Ассемблер
 
 <Row>
-<BlockImage id="extendedae:crystal_assembler" scale="8"></BlockImage>
+<BlockImage id="extendedae:crystal_assembler" p:working="true" scale="8"></BlockImage>
 </Row>
 
 Большинство устройств ExtendedAE слишком сложны для их изготовления на верстаке, поэтому для их изготовления вам понадобится Crystal Assembler.

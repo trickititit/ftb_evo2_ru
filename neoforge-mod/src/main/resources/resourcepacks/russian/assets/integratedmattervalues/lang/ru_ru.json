@@ -1,0 +1,7 @@
+{
+  "integratedmattervalues.configuration.title": "Интегрированные материальные ценности",
+  "integratedmattervalues.configuration.require_shift": "Требуйте Shift",
+  "integratedmattervalues.configuration.require_shift.tooltip": "Показывайте значения материи во интегрированных терминалах только при удержании Shift, в противном случае — с линией подсказки.",
+  "integratedmattervalues.configuration.exact_values": "Точные значения",
+  "integratedmattervalues.configuration.exact_values.tooltip": "Значения материи ниже 1000 отображаются с точностью до двух десятичных знаков, например 0,25, вместо округления до целого числа. Применяется ко всем всплывающим подсказкам Replication, а не только к интегрированным терминалам."
+}

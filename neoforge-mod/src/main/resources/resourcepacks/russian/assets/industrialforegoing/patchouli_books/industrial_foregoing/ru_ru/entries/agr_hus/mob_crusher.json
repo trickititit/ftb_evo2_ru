@@ -1,0 +1,17 @@
+{
+  "name": "Моб Крушитель",
+  "icon": "industrialforegoing:mob_crusher",
+  "category": "industrialforegoing:agriculture_husbandry",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Машина, используемая для $(6)убийства$() мобов, как если бы игрок производил капли и эссенцию. Дроп создается непосредственно из пула мобов. $(br2)У этой машины есть альтернативный режим, в котором вместо генерации сущности она будет генерировать капли со случайным уровнем $(6)фортуны$()."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:mob_crusher"
+    }
+  ]
+}

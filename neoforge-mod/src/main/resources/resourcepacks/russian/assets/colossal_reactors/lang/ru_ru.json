@@ -542,5 +542,15 @@
   "gui.colossal_reactors.builder.tooltip.center": "Размер по центру слева/справа",
   "message.colossal_reactors.turbine_invalid.rod_controller_no_column": "Недействительно: контроллер штанги должен находиться на палубе над колонной штанги.",
   "message.colossal_reactors.turbine_invalid.rod_controller_axis_mismatch": "Неверно: контроллеры стержней должны иметь одну и ту же ось вращения.",
-  "item.colossal_reactors.getting_started": "Первые шаги"
+  "item.colossal_reactors.getting_started": "Первые шаги",
+  "block.colossal_reactors.californium_block": "Блок Калифорнии",
+  "block.colossal_reactors.red_cake_block": "Блок красного торта",
+  "gui.colossal_reactors.resource_port.medium.gas_requires_mekanism": "Газовый режим требует Mekanism.",
+  "gui.colossal_reactors.reactor_controller.status.idle": "холостой ход",
+  "gui.colossal_reactors.reactor_controller.status.gated_by_redstone": "(жду редстоуна)",
+  "gui.colossal_reactors.builder.build.busy": "Другой строитель %s уже строит (%s%%, размер %s×%s×%s).\nОдновременно может строить только один строитель. Ожидающие строители делают паузу и освобождают замок.",
+  "gui.colossal_reactors.builder.build.busy.type.reactor": "реактор",
+  "gui.colossal_reactors.builder.build.busy.type.turbine": "турбина",
+  "gui.colossal_reactors.turbine_controller.status.idle": "холостой ход",
+  "gui.colossal_reactors.turbine_controller.status.gated_by_redstone": "(жду редстоуна)"
 }

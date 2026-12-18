@@ -1,0 +1,17 @@
+{
+  "name": "Бесконечная пусковая установка",
+  "icon": "industrialforegoing:infinity_launcher",
+  "category": "industrialforegoing:tools",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Infinity Launcher — это инструмент, который позволяет вам захватывать или освобождать объекты из инструмента Mob Imprisonment Tool на расстоянии. Выбрав режим в графическом интерфейсе и запустив пусковую установку, вы сможете выпускать или захватывать мобов, используя MIT в своем инвентаре."
+    },
+    {
+      "type": "industrialforegoing:dissolution",
+      "recipe": "industrialforegoing:dissolution_chamber/infinity_launcher"
+    }
+  ]
+}

@@ -7,7 +7,6 @@ navigation:
 item_ids:
     - empty_upgrade_module
     - upgrade_module
-    - upgrade_station
 ---
 
 # <a name="ltxi-upgrade-system" />Система обновления LTXI

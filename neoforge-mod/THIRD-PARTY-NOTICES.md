@@ -63,7 +63,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Carry On — Tschipp, PurpliciousCow**. Declared license: GNU LGPLv3. Namespaces: carryon.
 - **CarryOnExtend — LirxOwO**. Declared license: GNU GPL 3.0. Namespaces: carryonextend.
 - **CC: Tweaked — Daniel Ratcliffe, Aaron Mills, SquidDev**. Declared license: ComputerCraft Public License (https://raw.githubusercontent.com/dan200/ComputerCraft/master/LICENSE). Namespaces: computercraft.
-- **Cloth Config v26.1 API — Not declared**. Declared license: GNU LGPLv3. Namespaces: cloth-config2.
+- **Cloth Config v26.1 API — shedaniel**. Declared license: GNU LGPLv3. Namespaces: cloth-config2.
 - **Collapsible Groups — StarskyXIII**. Declared license: MIT. Namespaces: collapsible_groups.
 - **Collective — Serilum**. Declared license: All Rights Reserved. Namespaces: collective.
 - **Color Blindness — Cech12**. Declared license: The MIT License (MIT). Namespaces: colorblindness.
@@ -162,11 +162,15 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Horse Powered — BreakInBlocks**. Declared license: MIT. Namespaces: horsepowered.
 - **Horsing Around — Mrbysco, ShyNieke**. Declared license: MIT. Namespaces: horsingaround.
 - **Hostile Neural Networks — Shadows_of_Fire**. Declared license: MIT License. Namespaces: hostilenetworks.
+- **HPSlib — hp**. Declared license: All Rights Reserved. Namespaces: hpslib.
 - **Huge Structure Blocks — SamB440**. Declared license: LGPL-3.0. Namespaces: hugestructureblocks.
 - **Ice And Fire Community Edition — IAFEnvoy, xiaowu, uoay, aelux**. Declared license: LGPL-3.0. Namespaces: iceandfire.
 - **imfast — Bielhiss**. Declared license: GNU LGPL 3.0. Namespaces: imfast.
+- **Industrial Foregoing Souls — Buuz135, Rid**. Declared license: MIT. Namespaces: industrialforegoingsouls.
+- **Industrial Foregoing — Buuz135**. Declared license: MIT. Namespaces: industrialforegoing, titanium.
 - **Infinity Storage — benbenlaw**. Declared license: MIT. Namespaces: infinitystorage.
 - **IntegratedDynamics — Not declared; IntegratedDynamics-Compat — Not declared**. Declared license: MIT. Namespaces: integrateddynamics, integrateddynamicscompat.
+- **Integrated Matter Values — Rylex**. Declared license: MIT. Namespaces: integratedmattervalues.
 - **IntegratedTerminals — Not declared; IntegratedTerminals-Compat — Not declared**. Declared license: MIT. Namespaces: cyclopscore, integratedterminals, integratedterminalscompat.
 - **IntegratedTunnels — Not declared; IntegratedTunnels-Compat — Not declared**. Declared license: MIT. Namespaces: integratedtunnels.
 - **Interdimensional Wireless Transmitter — Ultramega**. Declared license: MIT. Namespaces: interdimensionalwirelesstransmitter.
@@ -186,6 +190,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Just Enough Items — mezz**. Declared license: The MIT License (MIT). Namespaces: jei.
 - **Jupiter — IAFEnvoy**. Declared license: LGPL-3.0. Namespaces: jupiter.
 - **Just Hammers — ErrorMikey**. Declared license: GPL3. Namespaces: justhammers.
+- **Just Enough Oritech — NiceClown**. Declared license: MIT. Namespaces: just_enough_oritech.
 - **Just Dire Fuels — Saereth**. Declared license: MIT. Namespaces: justdirefuels.
 - **Just Dire Things — Direwolf20**. Declared license: MIT. Namespaces: justdirethings.
 - **Just Dyna Things — Not declared**. Declared license: Ora Et Labora License. Namespaces: justdirethings, justdynathings.
@@ -196,7 +201,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Kindred Spirits — Saereth, AlfredGG**. Declared license: All Rights Reserved. Namespaces: kindredspirits, oracle_index.
 - **Laser Bridges — Mars**. Declared license: MIT. Namespaces: laserbridges.
 - **LaserIO — Direwolf20, ErrorMikey**. Declared license: MIT (https://github.com/Direwolf20-MC/LaserIO/blob/main/LICENSE.txt). Namespaces: laserio.
-- **wd's Tooltips Library — wdiscute**. Declared license: wd's license of Doom and Despair. Namespaces: libtooltips.
+- **wd's Tooltips Library — wdiscute, externalhost0**. Declared license: wd's License of Doom and Despair v2. Namespaces: libtooltips.
 - **LimaCore — liedge**. Declared license: LGPL-3.0-or-later. Namespaces: limacore.
 - **Little Big Redstone — Swedz**. Declared license: MIT. Namespaces: little_big_redstone.
 - **Little Joys — BlayTheNinth**. Declared license: All Rights Reserved. Namespaces: littlejoys.
@@ -205,6 +210,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Lootr — Noobanidus**. Declared license: https://github.com/noobanidus/Lootr/blob/1.16/LICENSE. Namespaces: lootr.
 - **LTX Industries — liedge**. Declared license: Source Code: LGPLv3 / Assets: All Rights Reserved. Namespaces: ltxi.
 - **Magnum Torch — Fuzs**. Declared license: MPL-2.0. Namespaces: magnumtorch.
+- **Mahou Tsukai — stepsword**. Declared license: All Rights Reserved. Namespaces: mahoutsukai.
 - **Malisis Doors (Reborn) — Mostly Harmless**. Declared license: ARR. Namespaces: malisisdoorsreborn.
 - **Malisis Switches (Reborn) — MostlyHarmless**. Declared license: ARR. Namespaces: malisisswitchesreborn.
 - **Mystical Agriculture Tiered Crystals — Electrolyte**. Declared license: MIT. Namespaces: matc.
@@ -290,7 +296,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **RSRRequestify: Reforged — Gotlicked**. Declared license: MIT. Namespaces: rsrreforged.
 - **Scannable Reforged — Sangar (original author), txmmytwostraps (NeoForge 26.1.2 port)**. Declared license: MIT. Namespaces: scannable.
 - **Searchables — Jaredlll08**. Declared license: MIT. Namespaces: searchables.
-- **wd's Selling Bin — Not declared**. Declared license: MIT. Namespaces: selling_bin.
+- **wd's Selling Bin — Not declared**. Declared license: wd's License of Doom and Despair v2. Namespaces: selling_bin.
 - **SG Economy API — SirGrantd**. Declared license: SirGrantd License. Namespaces: sg_economy.
 - **Shogi — BlayTheNinth**. Declared license: MIT. Namespaces: shogi.
 - **Shrink — Gigabit101**. Declared license: LGPL-3.0. Namespaces: shrink.
@@ -306,7 +312,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Sophisticated Storage — P3pp3rF1y, Ridanisaurus**. Declared license: All Rights Reserved. Namespaces: sophisticatedstorage.
 - **Sophisticated Storage In Motion — P3pp3rF1y**. Declared license: All Rights Reserved. Namespaces: sophisticatedstorageinmotion.
 - **Squat Grow — Gaz**. Declared license: All rights reserved. Namespaces: squatgrow.
-- **Starcatcher — Not declared**. Declared license: wd's license of doom and despair. Namespaces: starcatcher.
+- **Starcatcher — Not declared**. Declared license: wd's License of Doom and Despair. Namespaces: starcatcher.
 - **Stellaris — Exodus Studio**. Declared license: MIT. Namespaces: stellaris.
 - **Step Crafter — Ultramega**. Declared license: MIT. Namespaces: stepcrafter.
 - **Structurify — Faboslav**. Declared license: CC-BY-NC-ND-4.0. Namespaces: structurify.
@@ -318,6 +324,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Tesseract API — Swedz**. Declared license: MIT. Namespaces: tesseract_api.
 - **The Bumblezone — TelepathicGrunt**. Declared license: MIT. Namespaces: the_bumblezone.
 - **Time In A Bottle — RealMangoRage, MangoRage**. Declared license: MIT. Namespaces: tiab.
+- **Titam Lib — titammods**. Declared license: All rights reserved. Namespaces: titamlib.
 - **Titanium — Not declared**. Declared license: GNU LESSER GENERAL PUBLIC LICENSE. Namespaces: titanium.
 - **Tool Belt — gigaherz**. Declared license: BSD (3 clause). Namespaces: toolbelt.
 - **Training Dummy — Not declared**. Declared license: All Rights Reserved. Namespaces: trainingdummy.
@@ -338,7 +345,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **XyCraft: Core — Soaryn**. Declared license: All Rights Reserved. Namespaces: xycraft_core.
 - **XyCraft: Machines — Soaryn**. Declared license: All Rights Reserved. Namespaces: xycraft_machines.
 - **XyCraft: World — Soaryn**. Declared license: All Rights Reserved. Namespaces: xycraft_world.
-- **YUNG's API — YUNGNICKYOUNG**. Declared license: LGPLv3. Namespaces: yungsapi.
 - **YUNG's Better Caves — YUNGNICKYOUNG**. Declared license: LGPLv3. Namespaces: bettercaves.
+- **YUNG's API — YUNGNICKYOUNG**. Declared license: LGPLv3. Namespaces: yungsapi.
 - **YUNG's Cave Biomes — YUNGNICKYOUNG, HellionGames, Sully, LudoCrypt, Jasmine, K.jpg, Neko, Frenderman, Refresh Studios**. Declared license: ARR. Namespaces: yungscavebiomes.
 - **Z-Core — riciJak**. Declared license: All Rights Reserved. Namespaces: z_core.

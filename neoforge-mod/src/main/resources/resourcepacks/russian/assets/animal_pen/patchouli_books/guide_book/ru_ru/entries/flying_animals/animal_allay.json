@@ -6,13 +6,12 @@
     {
       "type": "patchouli:entity",
       "entity": "minecraft:allay",
-      "scale": 1,
-      "text": "Аллеи просто декоративны."
+      "scale": 1
     },
     {
       "type": "patchouli:spotlight",
       "item": "minecraft:amethyst_shard",
-      "text": "Накормите сплав осколком аметиста, и он дублирует сплав."
+      "text": "Корм собирает осколки аметиста, чтобы дублировать их."
     }
   ]
 }

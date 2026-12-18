@@ -55,5 +55,8 @@
   "message.rftoolsbase.smartwrench_select.info2": "Блок: ",
   "message.rftoolsbase.security_manager": "@aContents: %s стопок\n@fЭтот блок управляет вашими картами безопасности",
   "Technology Guide": "Технологическое руководство",
-  "This manual is your guide to all things McJty, from the RFTools Suite to xNet, Deep Resonance, and (probably) beyond! $(br)If you find a bug, please report it $(l:rftoolsbase:basics/bugs)here.$()": "Это руководство — ваш путеводитель по всему McJty, от RFTools Suite до xNet, Deep Resonance и (вероятно) за его пределами! $(br)Если вы обнаружили ошибку, сообщите об этом $(l:rftoolsbase:basics/bugs)здесь.$()"
+  "This manual is your guide to all things McJty, from the RFTools Suite to xNet, Deep Resonance, and (probably) beyond! $(br)If you find a bug, please report it $(l:rftoolsbase:basics/bugs)here.$()": "Это руководство — ваш путеводитель по всему McJty, от RFTools Suite до xNet, Deep Resonance и (вероятно) за его пределами! $(br)Если вы обнаружили ошибку, сообщите об этом $(l:rftoolsbase:basics/bugs)здесь.$()",
+  "command.rftoolsbase.infuse.creative_required": "Чтобы использовать эту команду, вы должны находиться в творческом режиме.",
+  "command.rftoolsbase.infuse.no_target": "Посмотрите на инфузионный аппарат, который находится в пределах досягаемости.",
+  "command.rftoolsbase.infuse.success": "%s теперь полностью настоялся."
 }

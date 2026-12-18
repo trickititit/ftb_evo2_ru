@@ -29,7 +29,7 @@ navigation:
 | <ItemImage id="oritech:duratium_ingot"/> [Duratium Слиток](components/metals/duratium_ingot.md) | 3 | Добавляет прочность брони+ (в процентах) | Нет | Слабость | Нет |
 | <ItemImage id="justdirethings:eclipsealloy_ingot"/> [Слиток сплава Затмения](components/metals/eclipsealloy_ingot.md) | 3 | Добавляет кражу жизни (в процентах) | Нет | Нет | Блайнды в атаке |
 | <ItemImage id="minecraft:gold_ingot"/> [Золотой слиток](components/metals/gold_ingot.md) | 1,5 | Добавляет скорость майнинга+ (в процентах) | Сопротивление | Яд | Зажигает |
-| <ItemImage id="neovitae:ingot_hellforged"/> [Адский слиток](components/metals/hellforged_ingot.md) | 3,5 | Добавляет бонусное кровавое жертвоприношение (плоское) | Нет | Нет | Исцеляет вас при атаке |
+| <ItemImage id="neovitae:ingot_hellforged"/> [Адский слиток](components/metals/hellforged_ingot.md) | 3,5 | Добавляет бонусное кровавое жертвоприношение (плоское) | Нет | Нет | Исцеляет вас, когда вы атакуете |
 | <ItemImage id="minecraft:iron_ingot"/> [Железный слиток](components/metals/iron_ingot.md) | 0,75 | Добавляет броню (плоскую) | Сопротивление | Медлительность | Отбрасывает при атаке |
 | <ItemImage id="ftbmaterials:lead_ingot"/> [Свинцовый слиток](components/metals/lead_ingot.md) | 0,75 | Добавляет скорость атаки (в процентах) | Нет | Нет | Яды в атаке |
 | <ItemImage id="minecraft:netherite_ingot"/> [Незеритовый слиток](components/metals/netherite_ingot.md) | 2,5 | Добавляет урон от атаки (в процентах) | Сила | Увядание | Дает силу |

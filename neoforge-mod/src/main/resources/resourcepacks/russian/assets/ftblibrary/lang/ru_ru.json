@@ -9,5 +9,6 @@
   "ftblibrary.read_only": "только чтение",
   "ftblibrary.client_settings.tooltips.entity_modname": "Показывать название мода при выборе изображения сущности",
   "ftblibrary.server_settings": "Настройки сервера",
-  "itemGroup.ftbsuite.creative_tab": "ФТБ Люкс"
+  "itemGroup.ftbsuite.creative_tab": "ФТБ Люкс",
+  "ftblibrary.gui.loading": "Загрузка..."
 }

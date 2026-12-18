@@ -1,0 +1,17 @@
+{
+  "name": "краситель смеситель",
+  "icon": "industrialforegoing:dye_mixer",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 12,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Эта машина смешивает основные цвета красителей для создания цветов радуги.$(br2)Например: если запрошенный $(6)краситель$() белый, потребуется 1 из $(4)Красный$(0), $(2)Зеленый$(0) и $(1)Синий$(0).$(br)Это израсходует $(6)30$()RF/t"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:dye_mixer"
+    }
+  ]
+}

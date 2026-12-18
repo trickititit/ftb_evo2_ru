@@ -1,0 +1,17 @@
+{
+  "name": "Бесконечная дрель",
+  "icon": "industrialforegoing:infinity_drill",
+  "category": "industrialforegoing:tools",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Infinity Drill — это инструмент, который позволяет вам минировать большие территории: чем больше уровень, тем больше площадь."
+    },
+    {
+      "type": "industrialforegoing:dissolution",
+      "recipe": "industrialforegoing:dissolution_chamber/infinity_drill"
+    }
+  ]
+}

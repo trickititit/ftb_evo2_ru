@@ -5,5 +5,22 @@
   "mtr.releases": "GitHub Релизы",
   "mtr.kofi": "Ко-фи",
   "mtr.curseforge": "CurseForge",
-  "mtr.modrinth": "Модринт"
+  "mtr.modrinth": "Модринт",
+  "filled_map.mtr.badlands_temple_map": "Карта храма Бесплодных земель",
+  "filled_map.mtr.jungle_temple_map": "Карта храма в джунглях",
+  "filled_map.mtr.desert_temple_map": "Карта храма в пустыне",
+  "advancements.mtr.root.title": "Обновление храмов Муга",
+  "advancements.mtr.root.description": "Откройте для себя один из храмов Муга.",
+  "advancements.mtr.desert_temple.title": "фараон достаточно",
+  "advancements.mtr.desert_temple.description": "Откройте для себя Храм в пустыне, если фараон позволит вам войти",
+  "advancements.mtr.jungle_temple.title": "Вайн и денди",
+  "advancements.mtr.jungle_temple.description": "Откройте для себя Храм в джунглях",
+  "advancements.mtr.jungle_puzzle.title": "Озадачь меня этим",
+  "advancements.mtr.jungle_puzzle.description": "Решите свой путь к сокровищам-головоломкам Храма в джунглях.",
+  "advancements.mtr.nether_temple.title": "Некоторым нравится погорячее",
+  "advancements.mtr.nether_temple.description": "Откройте для себя Храм Пустоты, самый редкий храм из всех.",
+  "advancements.mtr.stronghold.title": "Мы идем вниз...",
+  "advancements.mtr.stronghold.description": "Найдите свой путь в обновленную Крепость",
+  "advancements.mtr.all_temples.title": "Прогресс паломника",
+  "advancements.mtr.all_temples.description": "Откройте для себя все пять храмов, включая Крепость."
 }

@@ -1,12 +1,12 @@
 {
   "pack": "FTB Evolution 2",
   "pack_id": 135,
-  "pack_version": "1.12.0",
-  "ftb_version_id": 100663,
+  "pack_version": "1.13.1",
+  "ftb_version_id": 100686,
   "minecraft": "26.1.2",
   "neoforge": "26.1.2.130",
   "ftbquests": "26.1.2.10",
   "stellaris": "2.0.11",
-  "mod_version": "1.8.0",
-  "quest_entries": 4461
+  "mod_version": "1.9.0",
+  "quest_entries": 4642
 }

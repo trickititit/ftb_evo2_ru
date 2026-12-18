@@ -29,6 +29,9 @@
   "paraglider.configuration.recoveryDelay": "восстановлениеDelay",
   "paraglider.configuration.running": "бег",
   "paraglider.configuration.runningAndSwimmingConsumesStamina": "БегИПлаваниеПотребляетВыносливость",
+  "paraglider.configuration.section.paraglider.common.toml": "Включение функций",
+  "paraglider.configuration.section.paraglider.player.states.toml": "Состояния игрока",
+  "paraglider.configuration.section.paraglider.server.toml": "Основные настройки",
   "paraglider.configuration.spawnerSpiritOrbDrops": "спаунерДухСфераКапли",
   "paraglider.configuration.spiritOrbGens": "духСфераГенс",
   "paraglider.configuration.spiritOrbLoots": "духСфераДобыча",
@@ -47,12 +50,9 @@
   "paraglider.configuration.trialSpiritOrbDrops": "испытаниеДухСфераКапли",
   "paraglider.configuration.underwater": "под водой",
   "paraglider.configuration.updraft": "восходящий поток",
+  "paraglider.configuration.verbosePlayerStateLoading": "Подробный журнал загрузки состояний игрока",
   "paraglider.configuration.verboseWindSourceLoading": "многословная загрузка WindSource",
   "paraglider.configuration.vessels": "сосуды",
   "paraglider.configuration.villageStructures": "деревняСтруктуры",
-  "paraglider.configuration.witherDropsVessel": "увядатьКаплиСудно",
-  "paraglider.configuration.section.paraglider.common.toml": "Включение функций",
-  "paraglider.configuration.section.paraglider.player.states.toml": "Состояния игрока",
-  "paraglider.configuration.section.paraglider.server.toml": "Основные настройки",
-  "paraglider.configuration.verbosePlayerStateLoading": "Подробный журнал загрузки состояний игрока"
+  "paraglider.configuration.witherDropsVessel": "увядатьКаплиСудно"
 }

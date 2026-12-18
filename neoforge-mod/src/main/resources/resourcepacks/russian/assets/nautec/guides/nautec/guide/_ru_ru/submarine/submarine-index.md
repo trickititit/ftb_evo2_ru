@@ -9,7 +9,7 @@ navigation:
 
 <Column alignItems="center" fullWidth={true}>
   <ItemImage id="submarine" scale="2"/>
-  Подводный аппарат Морской разведчик, его модули и док, а также Волновая струя.
+  Возьмите с собой пассажира на Sea Scout или поплавайте с портативным Wave Jet во время одиночного погружения.
 </Column>
 
 ***

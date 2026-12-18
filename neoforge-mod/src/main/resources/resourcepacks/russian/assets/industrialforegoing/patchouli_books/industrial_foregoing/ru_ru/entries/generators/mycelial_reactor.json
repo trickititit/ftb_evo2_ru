@@ -1,0 +1,21 @@
+{
+  "name": "Мицелиальный реактор",
+  "icon": "industrialforegoing:mycelial_reactor",
+  "category": "industrialforegoing:generators",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Используя $(6)мицелиальную сеть$() (подпространственный домен, содержащий живую вегетативную массу гриба, называемую мицелием), этот реактор может обнаруживать другие $(6)мицелиальные генераторы$() и генерировать огромное количество FE. $(br2)Чтобы это произошло, один экземпляр каждого генератора должен работать одновременно."
+    },
+    {
+      "type": "text",
+      "text": "Возможно, в будущем с помощью этой сети можно будет открыть новые технологии."
+    },
+    {
+      "type": "industrialforegoing:dissolution",
+      "recipe": "industrialforegoing:dissolution_chamber/mycelial_reactor"
+    }
+  ]
+}

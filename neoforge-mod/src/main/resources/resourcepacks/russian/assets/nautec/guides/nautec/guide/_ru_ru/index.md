@@ -7,14 +7,14 @@ item_ids:
   - nautec:nautec_guide
 ---
 
-# <Color id="gold">НауТек 2</Color>
+# <Color id="gold">NauTec 2</Color>
 
 <Column alignItems="center" fullWidth={true}>
   <ItemImage id="aquatic_catalyst" scale="2"/>
-  Океанский технологический мод, работающий на лазерных лучах.
+  Исследуйте дно океана в поисках деталей, чтобы построить свой первый лазер.
 </Column>
 
-Машины NauTec работают на энергии лазера (AP), излучаемого из одного блока в другой. В этом руководстве рассказывается о изготовлении и прокладке балок, машинах, которые их используют, разведении бактерий для получения ресурсов, установке дополнений к вашему телу и подводном аппарате Морской разведчик.
+Лазерные лучи переносят мощность (AP) между блоками. Вы можете направить их к машинам, разводить бактерии для получения ресурсов, прикреплять к своему телу аугменты или вывести в море подводный аппарат Sea Scout.
 
 Впервые в моде? Прочтите [Введение](getting_started/introduction.md), затем [Мощность лазера](getting_started/laser_power.md), чтобы запустить первый луч.
 
@@ -22,7 +22,7 @@ item_ids:
 
 ## <Color id="gold">Разделы</Color>
 
-* <ItemImage id="prismarine_crystal" scale="0.75"/> [Первые шаги](getting_started/getting_started-index.md)
+* <ItemImage id="prismarine_crystal" scale="0.75"/> [С чего начать](getting_started/getting_started-index.md)
 * <ItemImage id="eas_vial" scale="0.75"/> [Лазерная химия](laser_chemistry/laser_chemistry-index.md)
 * <ItemImage id="petri_dish" scale="0.75"/> [Водная биология](aquatic_biology/aquatic_biology-index.md)
 * <ItemImage id="resonant_shard" scale="0.75"/> [Глубокая инженерия](deep_engineering/deep_engineering-index.md)

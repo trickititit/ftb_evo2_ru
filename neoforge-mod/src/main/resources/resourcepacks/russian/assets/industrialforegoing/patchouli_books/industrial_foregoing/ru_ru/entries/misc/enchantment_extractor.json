@@ -1,0 +1,17 @@
+{
+  "name": "Экстрактор чар",
+  "icon": "industrialforegoing:enchantment_extractor",
+  "category": "industrialforegoing:misc",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Эта машина может накладывать чары на предметы, если у нее есть книга. $(br2)Он может действовать двумя способами: извлекать чары в книгу или извлекать чары и трансформировать их в $(l:agr_husb/essence)Сущность$()."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:enchantment_extractor"
+    }
+  ]
+}

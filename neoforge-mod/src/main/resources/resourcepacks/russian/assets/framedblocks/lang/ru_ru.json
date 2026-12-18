@@ -274,5 +274,14 @@
   "value.framedblocks.state_cycling.property.front.front": "Фронт",
   "value.framedblocks.state_cycling.property.front.rear": "Задний",
   "value.framedblocks.state_cycling.property.slope_slab.orientation.upright": "Вертикальный",
-  "value.framedblocks.state_cycling.property.slope_slab.orientation.upside_down": "вверх тормашками"
+  "value.framedblocks.state_cycling.property.slope_slab.orientation.upside_down": "вверх тормашками",
+  "config.framedblocks.client.transferItemsInPoweredFramingSawJeiTransfer": "Перенос предметов при передаче рецептов JEI в рамочной пиле.",
+  "config.framedblocks.client.transferItemsInPoweredFramingSawJeiTransfer.tooltip": "Определяет, передается ли рецепт JEI в элементах передачи рамочной пилы или только настраивает рецепт.",
+  "config.framedblocks.client.useAlternativesInFramingSawJeiTransfer": "Используйте альтернативные входные данные при передаче рецептов JEI в Фреймовой пиле.",
+  "config.framedblocks.client.useAlternativesInFramingSawJeiTransfer.tooltip": "Определяет, может ли передача рецептов JEI в рамочной пиле использовать альтернативные ингредиенты для ввода материала, если входные данные, отображаемые на дисплее рецептов JEI, недоступны.",
+  "config.framedblocks.client.useAlternativesInPoweredFramingSawJeiTransfer": "Используйте альтернативные входные данные при передаче рецептов JEI в механической рамной пиле.",
+  "config.framedblocks.client.useAlternativesInPoweredFramingSawJeiTransfer.tooltip": "Определяет, может ли передача рецептов JEI в рецептах рамочной пилы использовать альтернативные ингредиенты для ввода материала, если входные данные, отображаемые на дисплее рецептов JEI, недоступны.",
+  "config.framedblocks.devtools.quadOutlineDebug": "Четырехконтурная отладка",
+  "config.framedblocks.devtools.quadOutlineDebug.tooltip": "Включите средство отладки контуров четырехугольников, чтобы проверить наличие проблем с границами четырехугольников в преобразованных четырехугольниках.\nBlockEntities из надстроек необходимо зарегистрировать в средстве рендеринга через AttachDebugRenderersEvent.",
+  "msg.framedblocks.framing_saw.transfer.only_select_recipe": "Не хватает ресурсов, будет настроен только результат"
 }

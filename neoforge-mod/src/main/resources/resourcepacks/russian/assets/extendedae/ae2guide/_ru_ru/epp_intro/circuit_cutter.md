@@ -12,7 +12,7 @@ item_ids:
 # <a name="circuit-slicer" />Слайсер цепей
 
 <Row gap="20">
-<BlockImage id="extendedae:circuit_cutter" scale="8"></BlockImage>
+<BlockImage id="extendedae:circuit_cutter" p:working="true" scale="8"></BlockImage>
 </Row>
 
 Устали от медленной скорости Inscriber? Попробуйте слайсер цепей! Он может нарезать блоки материала непосредственно в процессор [принты](ae2:items-blocks-machines/processors.md), что в большинстве случаев делает его до девяти раз быстрее, чем Inscriber.

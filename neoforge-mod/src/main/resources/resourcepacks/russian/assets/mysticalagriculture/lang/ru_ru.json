@@ -190,12 +190,12 @@
   "item.mysticalagriculture.redstone_crystal_seeds": "Семена кристаллов красного камня",
   "item.mysticalagriculture.salt_essence": "Солевая эссенция",
   "item.mysticalagriculture.salt_seeds": "Семена соли",
-  "item.mysticalagriculture.vitae_essence": "Витэ Эссенция",
-  "item.mysticalagriculture.vitae_seeds": "Семена витэ",
-  "item.mysticalagriculture.xychorium_essence": "ксикориевая эссенция",
-  "item.mysticalagriculture.xychorium_seeds": "Семена ксикория",
   "item.mysticalagriculture.sunstone_essence": "Эссенция солнечного камня",
   "item.mysticalagriculture.sunstone_seeds": "Семена солнечного камня",
   "item.mysticalagriculture.vinteum_essence": "Эссенция винтеума",
-  "item.mysticalagriculture.vinteum_seeds": "Семена винтеума"
+  "item.mysticalagriculture.vinteum_seeds": "Семена винтеума",
+  "item.mysticalagriculture.vitae_essence": "Витэ Эссенция",
+  "item.mysticalagriculture.vitae_seeds": "Семена витэ",
+  "item.mysticalagriculture.xychorium_essence": "ксикориевая эссенция",
+  "item.mysticalagriculture.xychorium_seeds": "Семена ксикория"
 }

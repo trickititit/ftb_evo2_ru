@@ -1,0 +1,17 @@
+{
+  "name": "Блок обработки латекса",
+  "icon": "industrialforegoing:latex_processing_unit",
+  "category": "industrialforegoing:basics",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Установка по переработке латекса будет использовать $(6)750$()mb из $(l:basics/latex)латекса$() и $(6)500$()mb воды для производства 1 $(l:basics/plastic) сухой резины$()"
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:latex_processing_unit"
+    }
+  ]
+}

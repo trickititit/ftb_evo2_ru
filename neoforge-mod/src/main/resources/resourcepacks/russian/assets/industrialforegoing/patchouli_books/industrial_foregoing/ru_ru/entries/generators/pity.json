@@ -1,0 +1,17 @@
+{
+  "name": "Пифифул Генератор",
+  "icon": "industrialforegoing:pitiful_generator",
+  "category": "industrialforegoing:generators",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Очень неэффективный генератор, потребляющий горючее топливо, например уголь. $(br2)Это настолько неэффективно, что, когда энергетический буфер машины полон, она продолжает потреблять топливо."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:pitiful_generator"
+    }
+  ]
+}

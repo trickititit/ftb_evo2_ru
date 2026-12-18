@@ -1,0 +1,16 @@
+{
+  "name": "Увядающий строитель",
+  "icon": "industrialforegoing:wither_builder",
+  "category": "industrialforegoing:agriculture_husbandry",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Машина, используемая для создания иссушителей. При наличии силы $(6)3 Черепа-иссушителя$() и $(6)4 песка душ$() он полностью построит структуру нереста иссушителя в рабочей зоне."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:wither_builder"
+    }
+  ]
+}

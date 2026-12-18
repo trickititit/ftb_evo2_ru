@@ -5,5 +5,6 @@
   "tooltip.meinfinitycell.show_context": "Включает в себя следующие предметы:",
   "tooltip.meinfinitycell.infinity_in": "Бесконечность в %s",
   "tooltip.meinfinitycell.fluid.infinity_in": "Бесконечность в %s как жидкость",
-  "tooltip.meinfinitycell.type": "Тип"
+  "tooltip.meinfinitycell.type": "Тип",
+  "jei.meinfinitycell.cell_info": "Информация о бесконечной ячейке"
 }

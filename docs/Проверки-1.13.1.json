@@ -1,0 +1,4066 @@
+{
+  "status": "PASS",
+  "date": "2026-12-18",
+  "pack_version": "1.13.1",
+  "mod_version": "1.9.0",
+  "jar_sha256": "cc718512d896c713b23ad01104b4f7f4409a7d61ded3de46ceae7ff2534e1a51",
+  "static": {
+    "status": "PASS",
+    "checks": 101703,
+    "jar_sha256": "cc718512d896c713b23ad01104b4f7f4409a7d61ded3de46ceae7ff2534e1a51",
+    "quest_entries": 4642,
+    "language_entries": 51962,
+    "unchanged_technical_or_proper_names": 1124,
+    "guide_counts": {
+      "guideme": 769,
+      "patchouli": 1053,
+      "meta": 25,
+      "oracle": 197,
+      "stellaris": 61
+    },
+    "client_rendering_tested": false
+  },
+  "quest_overlay": {
+    "status": "PASS",
+    "entries": 4642,
+    "real_ftb_classes": true,
+    "source_guard": true,
+    "user_override": true,
+    "cache_invalidation": true
+  },
+  "preservation": {
+    "status": "PASS",
+    "unchanged_quest_entries": 4026,
+    "unchanged_quest_values_identical": true,
+    "java_logic_unchanged_except_version_and_expected_count": true
+  },
+  "changed_quest_structure": {
+    "status": "PASS",
+    "rich_components_checked": 105,
+    "changed_entries": 616,
+    "numeric_review_pending": []
+  },
+  "quest_editorial": {
+    "new_entries_reviewed": 183,
+    "added": 183,
+    "changed": 433,
+    "removed": 2,
+    "edited_after_draft": 170,
+    "keys": [
+      "quest.4B9C056E1FAE75F5.quest_desc",
+      "quest.400EF0F598308431.title",
+      "quest.13FD704C45145E23.quest_desc",
+      "quest.549D8C17D292D5AE.title",
+      "quest.7A7B3CDAAAC2409D.title",
+      "task.702A573EC03F816A.title",
+      "quest.396406DCD7549767.title",
+      "quest.059B456424293FF3.quest_desc",
+      "quest.16F7490FA5DE307C.title",
+      "quest.36DD75256D280C4A.quest_desc",
+      "quest.7EA2616705E80E24.quest_desc",
+      "quest.7D84ECD5BBB7964A.quest_desc",
+      "quest.5E7C8903C5347DC4.quest_desc",
+      "quest.400EF0F598308431.quest_desc",
+      "quest.637CDD290456F2B2.title",
+      "quest.22251BF887A5EB81.quest_desc",
+      "task.0E023EF28D4D86F3.title",
+      "quest.75D124AF83D637A8.title",
+      "quest.6E67AD2A35330006.quest_desc",
+      "task.631987FB2E930B33.title",
+      "quest.57DF1A1F0556B970.quest_desc",
+      "quest.726891EAC51F5F70.quest_desc",
+      "quest.13FD704C45145E23.title",
+      "quest.2E283756BD053685.quest_desc",
+      "quest.6972543BA7D28870.title",
+      "quest.2F2F66D8206067D5.quest_desc",
+      "task.4A00B679438257DF.title",
+      "quest.0971483C3C7A4259.quest_desc",
+      "quest.4F6FD394B6217AF6.title",
+      "quest.6972543BA7D28870.quest_desc",
+      "quest.6FB2393F2348D59E.quest_desc",
+      "quest.2AF7EB99F6B256EB.title",
+      "quest.549D8C17D292D5AE.quest_desc",
+      "quest.099594F0A383C280.quest_desc",
+      "quest.600A5D8C21C2D788.title",
+      "quest.6FB2393F2348D59E.title",
+      "quest.477D2779953FEDED.quest_desc",
+      "quest.67F4331DAA7B5D77.quest_desc",
+      "quest.2AF7EB99F6B256EB.quest_desc",
+      "quest.36DD75256D280C4A.title",
+      "quest.2474908186EBBD0D.quest_desc",
+      "quest.099594F0A383C280.title",
+      "quest.726891EAC51F5F70.title",
+      "quest.7A7B3CDAAAC2409D.quest_desc",
+      "quest.799685E89DB310DE.quest_desc",
+      "quest.5829EED4CAEF9142.quest_desc",
+      "quest.0934AB6290F7BCF6.quest_desc",
+      "quest.477D2779953FEDED.title",
+      "quest.032BAE6F419CA6C8.quest_desc",
+      "quest.2DB65FAD021CE598.quest_desc",
+      "quest.4FE945C26EDB2A53.title",
+      "quest.52AF8A0A1D71C85D.quest_desc",
+      "quest.1C9A469C85F3425F.quest_desc",
+      "quest.0FEE43187F69FA22.quest_desc",
+      "quest.75D124AF83D637A8.quest_desc",
+      "quest.396406DCD7549767.quest_desc",
+      "task.36E104D9A1432380.title",
+      "quest.4FE945C26EDB2A53.quest_desc",
+      "quest.059B456424293FF3.title",
+      "quest.1D912C656C0B9286.title",
+      "quest.16F7490FA5DE307C.quest_desc",
+      "quest.6E67AD2A35330006.title",
+      "quest.0FEE43187F69FA22.title",
+      "quest.6723F721E065313A.quest_desc",
+      "quest.600A5D8C21C2D788.quest_desc",
+      "quest.4F6FD394B6217AF6.quest_desc",
+      "quest.637CDD290456F2B2.quest_desc",
+      "quest.1D912C656C0B9286.quest_desc",
+      "quest.75A2BA06CA7EA440.quest_desc",
+      "quest.689C8F410201E690.quest_desc",
+      "quest.3B330717DB813385.quest_desc",
+      "quest.3B330717DB813385.title",
+      "quest.689C8F410201E690.title",
+      "quest.75A2BA06CA7EA440.title",
+      "quest.1EC5D0255403EC29.quest_desc",
+      "quest.6802BC0C8CE0CBFF.quest_desc",
+      "quest.3AC9F16CC4D04CEB.quest_desc",
+      "quest.641CA470A615779A.quest_desc",
+      "quest.292E21666A261E6F.quest_desc",
+      "quest.4800CBBFC75BD826.quest_desc",
+      "quest.0921BFD448B3AD2C.quest_desc",
+      "quest.200AF0E2DA1BFBD8.quest_desc",
+      "quest.33824273588D1A9C.quest_desc",
+      "quest.20E92E70673FD225.quest_desc",
+      "quest.7136202AC13F21B7.quest_desc",
+      "quest.4A070F9C6E4B092D.quest_desc",
+      "quest.542CD0FC0E3876D6.quest_desc",
+      "quest.078E30C485152F10.quest_desc",
+      "quest.6802BC0C8CE0CBFF.title",
+      "quest.74E1651DA40B419B.quest_desc",
+      "quest.644C6E7FB6445266.quest_desc",
+      "quest.62EC2B12190B2379.quest_desc",
+      "quest.1B2219DEB973F368.quest_desc",
+      "quest.6BB5005E44DA6EE0.title",
+      "quest.4D81BC5FFF08DE6B.quest_desc",
+      "quest.06B2836BE980A2C4.quest_desc",
+      "quest.3213E1E6A25B708B.quest_desc",
+      "quest.37DDD97F1D8E85DE.quest_desc",
+      "quest.1F50EA451A1DDB7D.quest_desc",
+      "quest.705A42CD1FC270D3.quest_desc",
+      "quest.601E7A33EB7D3075.title",
+      "quest.001472000E26418B.title",
+      "quest.001472000E26418B.quest_desc",
+      "quest.48975BD0B87C7E3D.quest_desc",
+      "quest.6B23966BE396DD98.quest_desc",
+      "quest.09AB9A2D70B3EF48.title",
+      "quest.0BE27A13B0414570.quest_desc",
+      "quest.12E683A7F7FE7EDF.quest_desc",
+      "quest.641CA470A615779A.title",
+      "task.75E2285D51632F80.title",
+      "quest.06B2836BE980A2C4.title",
+      "quest.762D48EF22C8D35A.quest_desc",
+      "quest.6BB5005E44DA6EE0.quest_desc",
+      "quest.43BC786A4C440EA9.quest_desc",
+      "quest.43BC786A4C440EA9.title",
+      "quest.3F11E95C27796914.quest_desc",
+      "quest.6352D3D26E28DB0A.quest_desc",
+      "quest.33533B9BCE90803F.quest_desc",
+      "quest.1ADE3A8148738057.quest_desc",
+      "quest.161E4C1FDAB06EB1.quest_desc",
+      "quest.601E7A33EB7D3075.quest_desc",
+      "quest.09AB9A2D70B3EF48.quest_desc",
+      "quest.00373241CE03C850.quest_desc",
+      "quest.02A8E1ACE4DE31B0.title",
+      "quest.02A8E1ACE4DE31B0.quest_desc",
+      "quest.1980C42D8CDBE51C.quest_desc",
+      "quest.7E88C7654F281E43.quest_desc",
+      "quest.16B60BCB8240F808.quest_desc",
+      "quest.30BAA2AC524A2ACD.quest_desc",
+      "quest.5A610BA53A395CEC.quest_desc",
+      "quest.2E1676FE0AE8E2D3.quest_desc",
+      "quest.48D3937A90BD8669.quest_desc",
+      "quest.2331E407E82138AB.quest_desc",
+      "quest.5F23221A22811049.quest_desc",
+      "quest.30A058E82CF6766A.quest_desc",
+      "quest.0DC9E401CA949038.quest_desc",
+      "quest.160787EC65DDE421.quest_desc",
+      "quest.29685DB8EA94F30A.quest_desc",
+      "quest.5D1FE4A25E78926C.quest_desc",
+      "quest.5085FC6585F588B9.quest_desc",
+      "quest.77FFEC3A2289F5C2.quest_desc",
+      "quest.40653ACDABFB5BE1.quest_desc",
+      "quest.07ACFFA6F8A00E9C.quest_desc",
+      "quest.4144063FFB1CD735.quest_desc",
+      "quest.6F33FC5D591FE07E.quest_desc",
+      "quest.101942B6906F4BA0.quest_desc",
+      "quest.3110B6A87C933A2D.quest_desc",
+      "quest.718C50DBF9A20D01.quest_desc",
+      "quest.062E3FE8A6A3A450.quest_desc",
+      "quest.675D7B6F6826316D.quest_desc",
+      "quest.3BA1F3D850C3C624.quest_desc",
+      "quest.53F8764099C14F93.quest_desc",
+      "quest.4010127C15772AD3.quest_desc",
+      "quest.732885E121BD83A4.quest_desc",
+      "quest.06CC49037F4B3008.quest_desc",
+      "quest.2D0A433D8257F15E.quest_desc",
+      "quest.38D9F4CF31A86E71.quest_desc",
+      "quest.5085CFD8AB65A4B3.quest_desc",
+      "quest.1F00BCA0042DB923.quest_desc",
+      "quest.589A5835042DC2C1.quest_desc",
+      "quest.4FB344B1F965D434.quest_desc",
+      "quest.6BE0A49FD008FB92.quest_desc",
+      "quest.60D72BA4EEBEF0EF.quest_desc",
+      "quest.633843210DE84A0D.quest_desc",
+      "quest.5F0AAD028931A220.quest_desc",
+      "quest.4113BA0BADB486F0.quest_desc",
+      "quest.107B36DF506002D4.quest_desc",
+      "quest.339B63DF5067A4F4.quest_desc",
+      "quest.5C2FD440426A2BD7.quest_desc",
+      "quest.493BC709709F7B7C.quest_desc"
+    ],
+    "new_rich_entries_hand_translated": 23,
+    "unchanged_entries_preserved": 4026,
+    "full_human_review_of_all_changed_entries": false,
+    "source_incomplete_sentence": "quest.726891EAC51F5F70.quest_desc: the source omits the supplied item in its last sentence; no missing item was invented.",
+    "additional_numeric_editorial_entries": 16
+  },
+  "translation_update": {
+    "status": "PASS",
+    "stats": {
+      "language_added_or_updated": 3919,
+      "literal_added": 51,
+      "guideme_retained": 589,
+      "patchouli_retained": 969,
+      "patchouli_added_or_updated": 84,
+      "guideme_added_or_updated": 180,
+      "meta_retained": 24,
+      "oracle_retained": 176,
+      "oracle_added_or_updated": 21,
+      "meta_added_or_updated": 1,
+      "stellaris_retained": 61
+    },
+    "quest_entries": 4642,
+    "quest_added": 183,
+    "quest_updated": 433,
+    "language_entries": 51962,
+    "source_counts": {
+      "guideme": 769,
+      "patchouli": 1053,
+      "meta": 25,
+      "oracle": 197,
+      "stellaris": 61
+    },
+    "game_rendering_tested": false
+  },
+  "new_text_review": {
+    "status": "PASS",
+    "new_or_changed_english_keys": 6177,
+    "missing_translations": [],
+    "technical_identifier_issues": [],
+    "formatting_issues": [],
+    "intentional_unchanged_values": [
+      [
+        "industrialforegoing",
+        "key.industrialforegoing.category",
+        "Industrial Foregoing"
+      ],
+      [
+        "industrialforegoing",
+        "text.industrialforegoing.tooltip.mb",
+        "mb"
+      ],
+      [
+        "industrialforegoing",
+        "tooltip.industrialforegoing.sec_short",
+        "s"
+      ],
+      [
+        "industrialforegoing",
+        "tooltip.industrialforegoing.fe_t",
+        " FE/t"
+      ],
+      [
+        "industrialforegoing",
+        "tooltip.industrialforegoing.tick_short",
+        "t"
+      ],
+      [
+        "industrialforegoing",
+        "text.industrialforegoing.display.rf",
+        "FE "
+      ],
+      [
+        "industrialforegoing",
+        "text.industrialforegoing.jei.recipe.mb_work",
+        "mb/work"
+      ],
+      [
+        "industrialforegoing",
+        "text.industrialforegoing.display._fe",
+        " FE"
+      ],
+      [
+        "industrialforegoing",
+        "tooltip.industrialforegoing.hydroponic.drop_format",
+        " - %s%s x %s"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.edit_area_coords",
+        "X %s–%s   Z %s–%s"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.assembly",
+        "3D"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.heat_legend_cool",
+        "<%s%%"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.heat_legend_warm",
+        "%s–<%s%%"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.heat_legend_hot",
+        "≥%s%%"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.symmetry.x",
+        "X"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.symmetry.z",
+        "Z"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.symmetry.quad",
+        "4×"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.preview_3d_short",
+        "3D"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.picker.count",
+        "%s / %s"
+      ],
+      [
+        "libtooltips",
+        "tooltip.libtooltips.debug.4",
+        "ltlangkey: <ltlangkey>tooltip.libtooltips.debug.langkey_example</ltlangkey>"
+      ],
+      [
+        "mahoutsukai",
+        "itemGroup.mahoutsukai",
+        "Mahou Tsukai"
+      ],
+      [
+        "mahoutsukai",
+        "itemGroup.mahoutsukai.creative",
+        "Mahou Tsukai"
+      ],
+      [
+        "mahoutsukai",
+        "key.category.mahoutsukai.controls",
+        "Mahou Tsukai"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.intro.name",
+        "Mahou Tsukai"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.william2.desc",
+        "..."
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.config.treasury_projection_speed_min.comment",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.config.weapon_shooter_damagwai.configuration.displacement.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.Client.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.alarm.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.alchemical.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.aoe explosion.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.ascension.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.beam.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.big explosion.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.binding.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.black flame.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.borrowed authority.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.boundary.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.butterfly effect.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.catalyst.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.chronal.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.clairvoyance.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.clarent.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.contract.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.cup of heaven.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.damage.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.death collection.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.displacement.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.drain life.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.durability.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.emrys.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.enclosure.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.equivalent.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.exchange.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.eyes.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.fallen down.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.familiar.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.familiars garden.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.fay sight.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.fogprojector.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.gandr.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.geas.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.gravity.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.immunity.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.insight.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.integration.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.kodoku.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.leylines.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.mana storage.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.mana.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.mental.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.morgan and caliburn.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.mystic code.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.mystic.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.nobu.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.ordered.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.other.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.power consolidation.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.presence concealment.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.projecblock.mahoutsukai.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.projection.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.projector.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.protective.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.proximity.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.reality marble.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.recall familiar.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.replica.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.retribution.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.reversion.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.rho aias.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.rhongomyniad.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.rule breaker.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.scrying.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.secret.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.selective displacement.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.shared pain.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.shared vision.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.spatial.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.strengthening.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.summon familiar.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.swap familiar.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.tangible.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.treasury.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.volume.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.weapon projecblock.mahoutsukai.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.william.tooltip",
+        ""
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.entityFoundF1",
+        "?"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.foundF1",
+        "!"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.projector.bvalue",
+        "B:"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.projector.gvalue",
+        "G:"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.projector.rvalue",
+        "R:"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.projector.xvalue",
+        "X:"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.projector.yvalue",
+        "Y:"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.projector.zvalue",
+        "Z:"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.altar.name",
+        "Ara Vitae"
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.3.right.3",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.3.right.4",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.3.right.7",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.3.right.10",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.3.right.15",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.4.left.11",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.4.left.12",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.4.left.13",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.4.right.5",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.4.right.11",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.4.right.17",
+        "    "
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.5.left.15",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.5.right.14",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.6.left.8",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.6.left.12",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.6.right.8",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.7.right.4",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.7.right.10",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.8.left.9",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.8.left.10",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.8.right.7",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.10.right.7",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.10.right.13",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.11.left.9",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.11.right.8",
+        "  "
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.12.left.0",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.12.left.1",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.12.left.2",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.12.left.3",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.12.left.4",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.12.left.11",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.12.right.12",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.13.right.0",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.13.right.1",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.13.right.2",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.13.right.3",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.13.right.4",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.13.right.10",
+        ""
+      ],
+      [
+        "starcatcher",
+        "gui.starcatcher.tournament.first_to",
+        "%s"
+      ],
+      [
+        "titamlib",
+        "key.titamlib.shift",
+        "Shift"
+      ],
+      [
+        "titamlib",
+        "key.titamlib.ctrl",
+        "Ctrl"
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.brew_of_bodega.brewing.brew_of_bodega.cauldron_brewing/brew_of_bodega.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.brew_of_cursed_leaping.brewing.brew_of_cursed_leaping.cauldron_brewing/brew_of_cursed_leaping.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.brew_of_frogs_tongue.brewing.brew_of_frogs_tongue.cauldron_brewing/brew_of_frogs_tongue.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.brew_of_thorns.brewing.brew_of_thorns.cauldron_brewing/brew_of_thorns.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/any_potion.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_erosion.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_frost.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_ink.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_last_stand.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_love.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_oblivion.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_raising.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_revealing.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_sleeping.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_the_depths.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_the_grotesque.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_verdant_foul.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_wasting.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.brewing.cauldron_rituals.brewing.cauldron_rituals.cauldron_ritual/brew/brew_of_webs.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.ritual.chalk_talisman.chalk_talisman_ritual.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.ritual.replace_chalk.convert_chalk.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.ritual.replace_chalk.convert_chalk_binding.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.ritual.replace_chalk.convert_chalk_infernal.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.ritual.replace_chalk.convert_chalk_otherwhere.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.ritual.summon_beelzebub.summon_beelzebub_ritual.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.ritual.walking_nightmare.walking_nightmare_ritual.text",
+        ""
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.tarot.baba_yaga.description",
+        ""
+      ],
+      [
+        "witchery",
+        "witchery.cauldron_ritual.any_potion",
+        ""
+      ],
+      [
+        "witchery_forbidden_magic",
+        "book.witchery.guidebook.brewing.cauldron_ritual_extra.brewing.cauldron_ritual_extra.cauldron_ritual/brew/brew_of_soul_severance.text",
+        ""
+      ]
+    ],
+    "rich_json_components_checked": 102,
+    "manual_review": {
+      "language_entries_edited": 182,
+      "entries": [
+        [
+          "collective",
+          "collective.areas.message.maplink"
+        ],
+        [
+          "fancymenu",
+          "fancymenu.actions.openlink.desc"
+        ],
+        [
+          "hephaestus_tools",
+          "material.hephaestus_tools.replica"
+        ],
+        [
+          "industrialforegoing",
+          "item.industrialforegoing.laser_lens"
+        ],
+        [
+          "industrialforegoing",
+          "text.industrialforegoing.book.animal_stock_increaser"
+        ],
+        [
+          "industrialforegoing",
+          "text.industrialforegoing.book.wither_builder"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.auto.plan_tip"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.inject_tip"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.plan.simultaneous"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.card_delay_physics"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.card_loop_1_title"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.card_simul_2_body"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.compact_filter_lectern"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.loop_banner"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.node_lectern"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.economy.fuel_yield"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.printer_preview_hide"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.printer_preview_short"
+        ],
+        [
+          "mahoutsukai",
+          "enchantment.mahoutsukai.projector"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.alarm_boundary.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.alchemical_exchange.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.ascension.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.binding_eyes.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.black_flame_eyes.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.borrowed_authority.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.boundaries.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.butterfly_effect.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.catalyst_exchange.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.catalysts.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.catalysts2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.catalysts2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.categories.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.categories.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.categories2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.categories2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.chronal_exchange.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.clairvoyance.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.clarent.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.clarent2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.contract.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.cup_of_heaven.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.cup_of_heaven2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.cup_of_heaven2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.cup_of_heaven3.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.cup_of_heaven3.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.damage_exchange.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.damage_replication.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.death_collection_eyes.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.displacement_boundary.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.drain_life_boundary.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.durability_exchange.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.emrys.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.enclosure_boundary.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.equivalent_displacement.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.explosion_staff.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.explosion_staff2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.explosion_staff2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.explosion_staff3.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.fae.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.fallen_down.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.fallen_down.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.fallen_down2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.familiar_exchange.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.familiars_garden.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.fay_sight_eyes.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.fun1.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.fun2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.gandr.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.geas.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.geas.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.geas2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.gravity_boundary.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.immunity_exchange.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.insight.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.intro.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku3.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku3.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku4.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku4.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku5.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku5.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku6.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.kodoku6.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.leylines.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.mental_displacement.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.morgan.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.morgan2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.morgan2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.mystic_code.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.nobu.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.nobu.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.nobu2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.nobu2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.nobu3.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.nobu3.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.nobu4.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.ordered_displacement.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.power_consolidation.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.power_consolidation3.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.presence_concealment.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.presence_concealment.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.presence_concealment2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.presence_concealment2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.probability_alter.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.projectile_displacement.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.projection.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.projector.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.projector2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.projector2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.protective_displacement.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.proximity_projection.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.reality_marble.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.recall_familiar.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica3.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica3.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica4.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.replica4.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.reversion_eyes.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.rho_aias.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.rhongomyniad.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.rhongomyniad2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.rule_breaker2.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.rule_breaker2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.scrying.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.selective_displacement.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.shared_vision.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.spatial_disorientation.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.strengthening.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.summon_familiar.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.tangible_boundary.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.treasury_projection.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.treasury_projection.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.treasury_projection2.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.weapon_projectiles.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.william2_explanation.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.william2_explanation.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.william3_explanation.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.william3_explanation.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.book.william_explanation.desc"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.config.insight_bottom_y.name"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.configuration.borrowed authority"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.configuration.reality marble"
+        ],
+        [
+          "mahoutsukai",
+          "mahoutsukai.configuration.replica"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.downgrade_hollow_hunger.intro.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.downgrade_poisoned_blood.intro.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.downgrades.applying.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.downgrades.intro.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.liquified_experience_array.compat.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.liquified_experience_array.intro.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.liquified_experience_array.usage.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.upgrade_skilled.intro.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.alchemy_arrays.utility_arrays.light.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.rituals.ritual_diviner.tenebrae_crafting.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.rituals.ritual_enchanted_vitae.conflict.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.rituals.ritual_enchanted_vitae.cost.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.rituals.ritual_enchanted_vitae.info.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.rituals.ritual_magnetic.backfill.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.rituals.ritual_penance.info.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.routing_nodes.spiritus_channel.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.attunement.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.cost.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.export.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.intro.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.network.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.practice.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.retuning.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.spirit_accumulator.skimming.text"
+        ],
+        [
+          "starcatcher",
+          "gui.guide.page.5.left.16"
+        ],
+        [
+          "starcatcher",
+          "gui.guide.page.5.left.17"
+        ],
+        [
+          "starcatcher",
+          "tooltip.starcatcher.shroomfish.0"
+        ],
+        [
+          "witchery",
+          "book.witchery.guidebook.lycanthropy.were_4.were_4_b.text"
+        ],
+        [
+          "witchery",
+          "book.witchery.guidebook.lycanthropy.were_4.were_4_c.text"
+        ],
+        [
+          "witchery",
+          "witchery.werewolf.level4complete"
+        ],
+        [
+          "witchery",
+          "witchery.werewolf.level6complete"
+        ]
+      ],
+      "custom_book_variables_preserved": true,
+      "formatting_repairs": 111,
+      "full_human_proofread": false,
+      "numeric_repairs": 65
+    }
+  },
+  "manual_language_review": {
+    "language_entries_edited": 182,
+    "entries": [
+      [
+        "collective",
+        "collective.areas.message.maplink"
+      ],
+      [
+        "fancymenu",
+        "fancymenu.actions.openlink.desc"
+      ],
+      [
+        "hephaestus_tools",
+        "material.hephaestus_tools.replica"
+      ],
+      [
+        "industrialforegoing",
+        "item.industrialforegoing.laser_lens"
+      ],
+      [
+        "industrialforegoing",
+        "text.industrialforegoing.book.animal_stock_increaser"
+      ],
+      [
+        "industrialforegoing",
+        "text.industrialforegoing.book.wither_builder"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.auto.plan_tip"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.inject_tip"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.plan.simultaneous"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.card_delay_physics"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.card_loop_1_title"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.card_simul_2_body"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.compact_filter_lectern"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.loop_banner"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.node_lectern"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.economy.fuel_yield"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.printer_preview_hide"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.printer_preview_short"
+      ],
+      [
+        "mahoutsukai",
+        "enchantment.mahoutsukai.projector"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.alarm_boundary.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.alchemical_exchange.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.ascension.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.binding_eyes.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.black_flame_eyes.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.borrowed_authority.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.boundaries.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.butterfly_effect.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.catalyst_exchange.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.catalysts.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.catalysts2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.catalysts2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.categories.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.categories.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.categories2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.categories2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.chronal_exchange.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.clairvoyance.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.clarent.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.clarent2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.contract.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.cup_of_heaven.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.cup_of_heaven2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.cup_of_heaven2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.cup_of_heaven3.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.cup_of_heaven3.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.damage_exchange.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.damage_replication.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.death_collection_eyes.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.displacement_boundary.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.drain_life_boundary.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.durability_exchange.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.emrys.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.enclosure_boundary.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.equivalent_displacement.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.explosion_staff.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.explosion_staff2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.explosion_staff2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.explosion_staff3.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.fae.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.fallen_down.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.fallen_down.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.fallen_down2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.familiar_exchange.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.familiars_garden.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.fay_sight_eyes.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.fun1.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.fun2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.gandr.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.geas.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.geas.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.geas2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.gravity_boundary.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.immunity_exchange.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.insight.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.intro.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku3.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku3.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku4.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku4.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku5.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku5.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku6.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.kodoku6.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.leylines.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.mental_displacement.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.morgan.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.morgan2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.morgan2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.mystic_code.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.nobu.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.nobu.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.nobu2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.nobu2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.nobu3.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.nobu3.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.nobu4.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.ordered_displacement.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.power_consolidation.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.power_consolidation3.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.presence_concealment.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.presence_concealment.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.presence_concealment2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.presence_concealment2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.probability_alter.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.projectile_displacement.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.projection.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.projector.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.projector2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.projector2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.protective_displacement.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.proximity_projection.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.reality_marble.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.recall_familiar.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica3.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica3.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica4.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.replica4.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.reversion_eyes.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.rho_aias.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.rhongomyniad.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.rhongomyniad2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.rule_breaker2.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.rule_breaker2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.scrying.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.selective_displacement.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.shared_vision.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.spatial_disorientation.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.strengthening.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.summon_familiar.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.tangible_boundary.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.treasury_projection.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.treasury_projection.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.treasury_projection2.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.weapon_projectiles.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.william2_explanation.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.william2_explanation.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.william3_explanation.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.william3_explanation.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.book.william_explanation.desc"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.config.insight_bottom_y.name"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.borrowed authority"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.reality marble"
+      ],
+      [
+        "mahoutsukai",
+        "mahoutsukai.configuration.replica"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.downgrade_hollow_hunger.intro.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.downgrade_poisoned_blood.intro.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.downgrades.applying.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.downgrades.intro.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.liquified_experience_array.compat.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.liquified_experience_array.intro.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.liquified_experience_array.usage.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.upgrade_skilled.intro.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.alchemy_arrays.utility_arrays.light.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.rituals.ritual_diviner.tenebrae_crafting.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.rituals.ritual_enchanted_vitae.conflict.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.rituals.ritual_enchanted_vitae.cost.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.rituals.ritual_enchanted_vitae.info.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.rituals.ritual_magnetic.backfill.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.rituals.ritual_penance.info.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.routing_nodes.spiritus_channel.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.attunement.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.cost.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.export.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.intro.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.network.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.practice.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.retuning.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.spirit_accumulator.skimming.text"
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.5.left.16"
+      ],
+      [
+        "starcatcher",
+        "gui.guide.page.5.left.17"
+      ],
+      [
+        "starcatcher",
+        "tooltip.starcatcher.shroomfish.0"
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.lycanthropy.were_4.were_4_b.text"
+      ],
+      [
+        "witchery",
+        "book.witchery.guidebook.lycanthropy.were_4.were_4_c.text"
+      ],
+      [
+        "witchery",
+        "witchery.werewolf.level4complete"
+      ],
+      [
+        "witchery",
+        "witchery.werewolf.level6complete"
+      ]
+    ],
+    "custom_book_variables_preserved": true,
+    "formatting_repairs": 111,
+    "full_human_proofread": false,
+    "numeric_repairs": 65
+  },
+  "all_modified_language": {
+    "status": "PASS",
+    "checked": 4078,
+    "issues": [],
+    "custom_parameter_issues": []
+  },
+  "installer": {
+    "status": "PASS",
+    "checks": 220,
+    "cases": [
+      {
+        "target": "fresh-client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "wrong-version",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "custom-russian",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "modified-dependency",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "traversal",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "corrupt-payload",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Rollback",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "wrong-prism-loader",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "wrong-prism-minecraft",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      }
+    ],
+    "payload_sha256": "cc718512d896c713b23ad01104b4f7f4409a7d61ded3de46ceae7ff2534e1a51",
+    "world_sentinel_preserved": true,
+    "legacy_files_restored_byte_identically": true,
+    "direct_upgrade_versions": [
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.4.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0"
+    ],
+    "full_nested_rollback_chain": true,
+    "windows_powershell": "5.1",
+    "real_game_directories_modified": false
+  },
+  "server": {
+    "install": {
+      "mode": "install",
+      "ready": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 137,
+      "integration_pass": true,
+      "quest_config_byte_unchanged": false,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": "cc718512d896c713b23ad01104b4f7f4409a7d61ded3de46ceae7ff2534e1a51",
+      "builtin_client_pack_api_tested": true
+    },
+    "uninstall": {
+      "mode": "uninstall",
+      "ready": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 142,
+      "integration_pass": true,
+      "quest_config_byte_unchanged": false,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": null,
+      "builtin_client_pack_api_tested": false
+    },
+    "incompatible": {
+      "mode": "incompatible",
+      "ready": false,
+      "exit_code": 1,
+      "timed_out": false,
+      "seconds": 126,
+      "integration_pass": false,
+      "quest_config_byte_unchanged": true,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": "cc718512d896c713b23ad01104b4f7f4409a7d61ded3de46ceae7ff2534e1a51",
+      "builtin_client_pack_api_tested": false,
+      "compatibility_rejected": true
+    }
+  },
+  "client_rendering_tested": false,
+  "production_game_folders_modified": false
+}

@@ -63,11 +63,11 @@
   "aci.spawn.structure": "Структура: %s",
   "aci.spawn.weight": "Вес: %s",
   "aci.util.auto_detected": "Автоматически обнаружено: %s",
+  "aci.util.class": "Класс: %s",
   "aci.util.entry": "Вступление:",
   "aci.util.false": "Ложь",
   "aci.util.missing": "Не реализовано: %s",
   "aci.util.removed": "УДАЛЕНО",
   "aci.util.tag": "Тег: %s",
-  "aci.util.true": "Правда",
-  "aci.util.class": "Класс: %s"
+  "aci.util.true": "Правда"
 }

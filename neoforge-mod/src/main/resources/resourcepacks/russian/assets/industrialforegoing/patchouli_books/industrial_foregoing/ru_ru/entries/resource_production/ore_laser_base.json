@@ -1,0 +1,17 @@
+{
+  "name": "Рудная лазерная база",
+  "icon": "industrialforegoing:ore_laser_base",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 14,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "При полной зарядке $(l:resource_production/laser_drill)Лазерной дрели$() он будет производить руду. Каждая добытая руда имеет вес, зависящий от биома, в котором расположена машина, и от глубины, на которой машина настроена для добычи. $(br2)Лазерные линзы увеличивают вес добытой руды. $(br2)Отметьте JEI значения."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:ore_laser_base"
+    }
+  ]
+}

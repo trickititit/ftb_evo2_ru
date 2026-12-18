@@ -1,0 +1,17 @@
+{
+  "name": "Инструмент для заключения в тюрьму мафии",
+  "icon": "industrialforegoing:mob_imprisonment_tool",
+  "category": "industrialforegoing:tools",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Когда вы $(6)щелкните правой кнопкой мыши$() по объекту с MIB в вашей руке, этот объект будет сохранен внутри MIB. $(br2)Вы можете освободить сущность, $(6)Щелкнув правой кнопкой мыши$(), оставив ее в земле."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:mob_imprisonment_tool"
+    }
+  ]
+}

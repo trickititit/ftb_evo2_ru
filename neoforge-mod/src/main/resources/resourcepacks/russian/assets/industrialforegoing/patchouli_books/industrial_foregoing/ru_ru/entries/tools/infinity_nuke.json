@@ -1,0 +1,17 @@
+{
+  "name": "Бесконечная ядерная бомба",
+  "icon": "industrialforegoing:infinity_nuke",
+  "category": "industrialforegoing:tools",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Infinity Nuke — это инструмент массового поражения, радиус взрыва которого увеличивается в зависимости от уровня и количества биотоплива в нем. Ядерное оружие не будет уничтожать объекты заявленными кусками. $(br2)Чтобы он взорвался, вам нужно положить его на землю, щелкнуть правой кнопкой мыши, чтобы активировать его, и щелкнуть правой кнопкой мыши по кремню и стали, чтобы он взорвался."
+    },
+    {
+      "type": "industrialforegoing:dissolution",
+      "recipe": "industrialforegoing:dissolution_chamber/infinity_nuke"
+    }
+  ]
+}

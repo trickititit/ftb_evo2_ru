@@ -1,0 +1,17 @@
+{
+  "name": "Стазисная палата",
+  "icon": "industrialforegoing:stasis_chamber",
+  "category": "industrialforegoing:misc",
+  "sortnum": 5,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "При подаче питания эта машина $(6)замораживает$() и $(6)исцеляет$() любой объект, находящийся в ее рабочей зоне."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:stasis_chamber"
+    }
+  ]
+}

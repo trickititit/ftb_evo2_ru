@@ -260,9 +260,6 @@
   "item.hephaestus.molten_blaze_bucket": "Ведро расплавленного пламени",
   "block.hephaestus.molten_blaze_block": "Расплавленное пламя",
   "block.titammods.smeltery_controller": "Контроллер плавильни",
-  "gui.hephaestus.unit.blocks": "Блоки",
-  "gui.hephaestus.unit.ingots": "Слитки",
-  "gui.hephaestus.unit.nuggets": "Наггетсы",
   "gui.hephaestus.fluid_amount": "%s / %s mB",
   "gui.hephaestus.fluid_mb": "%s mB",
   "gui.hephaestus.tank_capacity": "Вместимость: %s mB",
@@ -276,7 +273,6 @@
   "gui.hephaestus.melting.no_fuel": "Нет топлива",
   "gui.hephaestus.melting.no_tank": "Нет топливного бака",
   "gui.hephaestus.tank.bucket.auto.title": "Автоматическое заполнение/слив",
-  "gui.hephaestus.shift_hint": "[Shift] подробнее",
   "gui.hephaestus.tank_free": "Бесплатно: %s mB",
   "gui.hephaestus.entity_melting": "Сущность плавится",
   "gui.hephaestus.entity_melting.per_heart": "%s♥ за удар",
@@ -518,5 +514,6 @@
   "gui.hephaestus.energy_amount": "%s / %s FE",
   "gui.hephaestus.jei.energy": "Энергия",
   "gui.hephaestus.jei.energy_cost": "%s FE каждые %s тика",
-  "gui.hephaestus.jei.energy_requires": "Требуются обожжённые батареи и обожжённый энергетический порт"
+  "gui.hephaestus.jei.energy_requires": "Требуются обожжённые батареи и обожжённый энергетический порт",
+  "gui.hephaestus.shift_hint": "[%s] подробнее"
 }

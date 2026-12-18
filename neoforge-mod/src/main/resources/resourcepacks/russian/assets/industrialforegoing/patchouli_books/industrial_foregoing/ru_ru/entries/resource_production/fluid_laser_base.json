@@ -1,0 +1,17 @@
+{
+  "name": "Жидкостная лазерная основа",
+  "icon": "industrialforegoing:fluid_laser_base",
+  "category": "industrialforegoing:resource_production",
+  "sortnum": 15,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "При полной зарядке $(l:resource_production/laser_drill)Лазерной дрели$() он станет жидким. Для этого понадобится определенный катализатор, который не будет расходоваться, а машину нужно будет разместить в определенном биоме и бурить на определенной глубине. $(br2)Для производства некоторых жидкостей может потребоваться объект под машиной. $(br2)Отметьте JEI значения."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:fluid_laser_base"
+    }
+  ]
+}

@@ -31,5 +31,19 @@
   "key.extendedae.category": "Расширенная АЭ",
   "emi.extendedae.category.fixer": "Кристальный фиксатор",
   "emi.extendedae.text.success_chance": "Шанс успеха: %s",
-  "emi.extendedae.text.energy": "%s АЭ"
+  "emi.extendedae.text.energy": "%s АЭ",
+  "block.extendedae.vacuum_interface": "ME Вакуумный интерфейс",
+  "block.extendedae.pulverizer": "ME Пульверизатор",
+  "gui.extendedae.vacuum_interface": "ME Вакуумный интерфейс",
+  "gui.extendedae.vacuum_interface.render_enable": "Показать рабочую зону",
+  "gui.extendedae.vacuum_interface.render_disable": "Скрыть рабочую область",
+  "gui.extendedae.vacuum_interface.urgent": "Быстрая скорость",
+  "gui.extendedae.vacuum_interface.normal": "Нормальная скорость",
+  "gui.extendedae.vacuum_interface.set_work_area": "Конфигурация области",
+  "gui.extendedae.vacuum_interface.size_config": "Рабочий диапазон (X Y Z)",
+  "gui.extendedae.vacuum_interface.offset_config": "Смещение (XYZ)",
+  "gui.extendedae.network_status.highlight_hint": "Shift+Нажмите, чтобы выделить",
+  "gui.extendedae.pulverizer": "ME Пульверизатор",
+  "chat.network_status.highlight": "%sx %s теперь выделены в мире",
+  "emi.extendedae.text.output_chance": "Шанс выхода: %s"
 }

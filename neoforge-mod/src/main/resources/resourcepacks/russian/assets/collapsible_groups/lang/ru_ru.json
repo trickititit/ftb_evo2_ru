@@ -473,5 +473,11 @@
   "collapsible_groups.configuration.defaultGroups.disabledCategories": "Встроенные категории",
   "collapsible_groups.configuration.defaultGroups.disabledCategories.tooltip": "Выберите, какие встроенные категории включить. Созданные вами копии сохраняются. Изменения сохраняются с главного экрана настроек.",
   "collapsible_groups.configuration.ui.showCategorySidebar": "Показать боковую панель категории",
-  "collapsible_groups.configuration.ui.showCategorySidebar.tooltip": "Показать боковую панель категории и ее переключатель. Когда он скрыт, Менеджер отображает все категории и запоминает ваш предыдущий фильтр."
+  "collapsible_groups.configuration.ui.showCategorySidebar.tooltip": "Показать боковую панель категории и ее переключатель. Когда он скрыт, Менеджер отображает все категории и запоминает ваш предыдущий фильтр.",
+  "collapsible_groups.configuration.ui.tooltipPreviewMode": "Предварительный просмотр всплывающей подсказки",
+  "collapsible_groups.configuration.ui.tooltipPreviewMode.tooltip": "Выберите, когда подсказки свернутой группы отображают сетку предварительного просмотра. Наведите курсор на сундук, чтобы попробовать.",
+  "collapsible_groups.configuration.ui.tooltipPreviewMode.always": "Всегда",
+  "collapsible_groups.configuration.ui.tooltipPreviewMode.shift": "Удерживайте Shift",
+  "collapsible_groups.configuration.ui.tooltipPreviewMode.never": "Никогда",
+  "collapsible_groups.tooltip.preview_shift": "Удерживайте Shift для предварительного просмотра"
 }

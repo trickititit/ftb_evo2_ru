@@ -1,0 +1,17 @@
+{
+  "name": "Детектор толпы",
+  "icon": "industrialforegoing:mob_detector",
+  "category": "industrialforegoing:misc",
+  "sortnum": 6,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Эта машина определит, сколько объектов находится перед ней, и будет излучать сигнал красного камня сзади с той же силой, что и количество обнаруженных объектов."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:mob_detector"
+    }
+  ]
+}

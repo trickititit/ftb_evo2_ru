@@ -150,7 +150,7 @@
   "material.hephaestus_tools.dragonsteel_lightning": "Грозовая драконья сталь",
   "material.hephaestus_tools.duratium": "Дюратий",
   "material.hephaestus_tools.eclipse_alloy": "Сплав затмения",
-  "material.hephaestus_tools.replica": "Реплика",
+  "material.hephaestus_tools.replica": "Копия",
   "material.hephaestus_tools.end_steel": "Конец стали",
   "material.hephaestus_tools.energetic_alloy": "Энергетический сплав",
   "material.hephaestus_tools.energetic_silver": "Энергичное серебро",
@@ -211,8 +211,6 @@
   "tool_stat.hephaestus_tools.fortune": "Фортуна: ",
   "tool_stat.hephaestus_tools.looting": "Грабеж: ",
   "tooltip.hephaestus_tools.hold_ctrl": "Удерживайте %s, чтобы узнать больше",
-  "key.hephaestus_tools.shift": "Shift",
-  "key.hephaestus_tools.ctrl": "Ctrl",
   "item.hephaestus_tools.pick_head_cast": "Литая голова кирки",
   "item.hephaestus_tools.hammer_head_cast": "Мол Каст",
   "item.hephaestus_tools.small_axe_head_cast": "Топор Бит Литой",
@@ -701,5 +699,6 @@
   "modifier.hephaestus_tools.vengeful_infusion.desc": "Заклинания замедляют и ослабляют цель.",
   "gui.hephaestus_tools.build.cat_magic": "Магия",
   "tooltip.hephaestus_tools.staff.blood_nova": "Кольцо крови",
-  "tooltip.hephaestus_tools.staff.blood_drain": "Вытягивание крови"
+  "tooltip.hephaestus_tools.staff.blood_drain": "Вытягивание крови",
+  "gui.hephaestus_tools.build.cat_armor": "Броня"
 }

@@ -1,0 +1,17 @@
+{
+  "name": "Аппликатор чар",
+  "icon": "industrialforegoing:enchantment_applicator",
+  "category": "industrialforegoing:misc",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Эта машина действует так же, как наковальня, но вместо опыта использует $(l:agr_husb/essence)Сущность$(). Он может выхватить сущность из резервуара, поскольку стоимость слишком велика."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:enchantment_applicator"
+    }
+  ]
+}

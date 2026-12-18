@@ -1,0 +1,17 @@
+{
+  "name": "Гидропонная кровать",
+  "icon": "industrialforegoing:hydroponic_bed",
+  "category": "industrialforegoing:agriculture_husbandry",
+  "sortnum": 16,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Эта машина в сочетании с силой и $(6)водой$() (или $(6)лавой$() для нижних культур) немного ускорит рост урожая. $(br2)При предоставлении очень небольшого количества $(l:resource_production/ether_gas)Эфирного газа$() посевы будут расти намного быстрее, и они будут автоматически пересажены."
+    },
+    {
+      "type": "crafting",
+      "recipe": "industrialforegoing:hydroponic_bed"
+    }
+  ]
+}

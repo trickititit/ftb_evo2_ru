@@ -63,7 +63,7 @@ navigation:
 
 * <Color id="gray">Активация ритуала на </Color> <ItemLink id="neovitae:master_ritual_stone"/>: 100
 * <Color id="gray">Активация несовершенного ритуала на </Color> <ItemLink id="neovitae:imperfect_ritual_stone"/>: 20
-* <Color id="gray">Самопожертвование</Color>: 3 за каждое полученное очко здоровья. Это включает в себя наполнение Сферы Витэ, нахождение рядом с <ItemLink id="neovitae:ara_vitae"/>, пока она проливает вашу кровь, и Ритуал добровольной жертвы.
+* <Color id="gray">Самопожертвование</Color>: 3 Магии XP за каждое очко здоровья, которое вы тратите на заполнение Сферы Витэ, снабжение <ItemLink id="neovitae:ara_vitae"/> или выполнение Ритуала добровольной жертвы.
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 
@@ -125,4 +125,4 @@ navigation:
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 
-<Color id="gold">Совет</Color>: за ритуалы и обряды платят больше всего за действие. Несколько ритуалов Neo Vitae, Witchery, Roots или Occultism в день выравнивают дерево быстрее, чем заклинание в одиночку.
+<Color id="gold">Совет</Color>: Ритуалы и обряды приносят больше Магии XP за действие, чем за применение в одиночку. Активация ритуала Neo Vitae на Главном ритуальном камне дает вам 100 магических XP.

@@ -76,4 +76,13 @@ navigation:
 
 <ItemImage id="minecraft:air" scale="0.25"/>
 
-Nautec, Ars Magica, Modular Force Field System, Horse Powered, Integrated Dynamics, Productive Bees, AgriTech Evolved и Applied Flux — все они генерируют энергию со своими значениями по умолчанию.
+Следующие моды используют значения выходной мощности по умолчанию.
+
+* Развитие агротехнологий
+* Прикладной флюс
+* Ars Magica
+* Конная тяга
+* Integrated Dynamics
+* Modular Force Field Система
+* NauTec
+* Продуктивные пчелы

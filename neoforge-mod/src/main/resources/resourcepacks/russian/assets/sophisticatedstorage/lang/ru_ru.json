@@ -159,5 +159,8 @@
   "sophisticatedstorage.configuration.limitedBarrelCountDyeingEnabled": "Разрешить ограниченное окрашивание стволов",
   "sophisticatedstorage.configuration.controllerRange": "Диапазон контроллера",
   "sophisticatedstorage.configuration.maxUpgradesPerStorage": "Ограничения обновления",
-  "sophisticatedstorage.configuration.maxUpgradesPerStorage.tooltip": "Формат: тип_хранилища|обновление_или_группа|макс_номер.\nПример: сундук|stack_upgrades|2"
+  "sophisticatedstorage.configuration.maxUpgradesPerStorage.tooltip": "Формат: тип_хранилища|обновление_или_группа|макс_номер.\nПример: сундук|stack_upgrades|2",
+  "gui.sophisticatedstorage.status.tier_upgrade_open_storage": "Закройте хранилище перед обновлением его уровня.",
+  "gui.sophisticatedstorage.status.tier_upgrade_packed_storage": "Распакуйте хранилище перед обновлением его уровня.",
+  "gui.sophisticatedstorage.status.tier_upgrade_access_denied": "Вы не можете обновить хранилище, которое не можете открыть."
 }

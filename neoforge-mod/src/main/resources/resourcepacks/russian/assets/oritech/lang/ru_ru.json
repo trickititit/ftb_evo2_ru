@@ -206,5 +206,11 @@
   "oritech.configuration.baseEnergyUsage": "Базовое потребление энергии за поездку",
   "oritech.configuration.distanceEnergyUsage": "Множитель энергии на расстояние путешествия",
   "oritech.configuration.interaction": "Взаимодействующие машины",
-  "oritech.configuration.showOracleIndexWarning": "Показать Oracle Index Предупреждение"
+  "oritech.configuration.showOracleIndexWarning": "Показать Oracle Index Предупреждение",
+  "title.oritech.destroyer.harvest_whole_crop": "Собрать весь урожай",
+  "title.oritech.centrifuge.fluid_recipes_only": "🔒 Жидкость",
+  "tooltip.oritech.destroyer.harvest_whole_crop": "Соберите каждый блок высокого урожая. Выключите, чтобы сломать только верхний блок.",
+  "tooltip.oritech.centrifuge.fluid_recipes_only": "Обрабатывайте только рецепты центрифугирования жидкости.",
+  "text.oritech.accelerator.ui.accelerating.bend_score": "Макс. расстояние до ворот: %s\nТребуемый балл изгиба: %s",
+  "text.oritech.accelerator.ui.exited.bend_score": "Координаты %s\nОценка изгиба: %s\nТребуемый балл изгиба: %s"
 }
