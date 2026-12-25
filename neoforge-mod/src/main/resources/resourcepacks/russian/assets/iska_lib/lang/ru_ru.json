@@ -66,5 +66,20 @@
   "ftbquests.reward.iska_lib.iska_currency.failed": "Не удалось обновить баланс команды на %s %s.",
   "commands.iska_lib.stage.edit.unavailable": "Генератор стадий недоступен (установите Another Stages).",
   "gui.iska_lib.encoding_arrow.up": "Предыдущие режимы кодирования",
-  "gui.iska_lib.encoding_arrow.down": "Дополнительные режимы кодирования"
+  "gui.iska_lib.encoding_arrow.down": "Дополнительные режимы кодирования",
+  "block.iska_lib.half_sound": "Половина звука",
+  "item.iska_lib.half_sound": "Половина звука",
+  "subtitles.iska_lib.crusher_work": "Дробилка работает",
+  "subtitles.iska_lib.induction_machines": "Индукционная машина гудит",
+  "subtitles.iska_lib.press_work": "Пресс ударяет",
+  "gui.iska_lib.power.rf": "RF",
+  "gui.iska_lib.power.fe": "FE",
+  "gui.iska_lib.power.uf": "UF",
+  "gui.iska_lib.state.input": "Ввод",
+  "gui.iska_lib.state.input_all": "Ввод (все)",
+  "gui.iska_lib.state.output": "Выход",
+  "gui.iska_lib.state.output_all": "Выход (все)",
+  "gui.iska_lib.state.both": "Ввод/вывод",
+  "gui.iska_lib.state.both_all": "Ввод/вывод (все)",
+  "gui.iska_lib.state.both_all_io": "Ввод/вывод (все вводы/выводы)"
 }

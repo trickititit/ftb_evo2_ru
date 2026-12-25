@@ -211,366 +211,6 @@
     "source_sha256": "fd906f6c5af7974d62dc4fd507adbff3c01311e71bd5b9bc06593d8ab1cc31d0",
     "text": "Магические моды"
   },
-  "file.0000000000000001.title": {
-    "source_sha256": "ed7eab826f1de23372754f0af377edcd39931a8e69c5c42e130fe16d2c9c99a0",
-    "text": "FTB Evolution 2"
-  },
-  "image.33D990AA23FE0778.title": {
-    "source_sha256": "3c7d95ebabce2458c24d01994bfb2dcca5b92e1b2c1f98830b16b9b8f60f300d",
-    "text": "&6Плавильня&r"
-  },
-  "image.4EB0B64D7EB24A04.title": {
-    "source_sha256": "26224a43570472b7229af7d0b85788483013d916a72d9f5862b56d3492383211",
-    "text": "&6Ночной Лис"
-  },
-  "image.2381B7BA46F8C85D.title": {
-    "source_sha256": "acab8fdd0697919a8d58101b8202c01a9f567db077c033afa4ef1cbc8c9da2bf",
-    "text": "&6Лютоволк"
-  },
-  "image.71895D50BAC1DF00.title": {
-    "source_sha256": "f1da449eca5d05b86d3e4daf67c419ba193a3f2d3eb1b44fcc50e7ba5ae0b605",
-    "text": "&6Кузнечный стол Hephaestus&r"
-  },
-  "image.75F7A0453D8706CC.title": {
-    "source_sha256": "910acefeb26ceefeeb0bdb65959d1db6ec5d00ed9aed45fe1f2b85703a3d778f",
-    "text": "&6Квокка"
-  },
-  "image.4DF00BB43BF108D6.title": {
-    "source_sha256": "d43e3de3ec75fd02a567d88bfbcd192ccfeae3053a6bd69f3108371743659798",
-    "text": "Доска заказов"
-  },
-  "image.53440135ABA2D010.title": {
-    "source_sha256": "82d6feecfa879e18e53671afdf9182ef9199bc64d70001f17b55dd5710114ffc",
-    "text": "&aСтартовый дом «Уютный коттедж»&r"
-  },
-  "reward.0FA6A24CC860DE60.title": {
-    "source_sha256": "c324719fb84ea60bfc28115f21b6d1e2821fd384b68439005e1a5b4b5bbd8808",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.swiftness\"}"
-  },
-  "reward.469A90FDAC4A26BB.title": {
-    "source_sha256": "6b832b07c7872c97d870e1a406c9a65a5ccc6e769aacfeca4427779efb3f83ce",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.water_breathing\"}"
-  },
-  "reward.5CC1C2E4CE38E674.title": {
-    "source_sha256": "9b30874c4d664f3c882333c7ad877a267d6b91a29f574ddc2b74cbf25ff74138",
-    "text": "Открывает шахтёрский портал Незера"
-  },
-  "reward.7E422D9FD5A70250.title": {
-    "source_sha256": "9a19e768659f5d5d64c1e5a650787ef0c8838c7249b2b3a1c6197bf0211c4f90",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.strength\"}]}"
-  },
-  "reward.4AAA303842EA6BCC.title": {
-    "source_sha256": "0db530f70e805d89c60d6947a7fe410ce12cec9f6fe72a9b1d0065a5b99ab49f",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.turtle_master\"}]}"
-  },
-  "reward.07A38E889109A420.title": {
-    "source_sha256": "56abcb0269376f109a5f69f5d10c7b50ca0c4145bfe87a12b6e8f0707b1075e1",
-    "text": "Открывает шахтёрский портал"
-  },
-  "reward.10AA8E44CF6465A4.title": {
-    "source_sha256": "d3a644035946b7a845f8cd88951678f96de994345c137db879f91f40eb46bce0",
-    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.slowness\"}"
-  },
-  "reward.2661FB7AA37C9736.title": {
-    "source_sha256": "a0bc4c81c2df4c0abeab842b493a58d994941fcd97a08855690715d749566212",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.slow_falling\"}"
-  },
-  "reward.2976BD5B44A4D97C.title": {
-    "source_sha256": "2c77df7dde1c418d60c820cc40d54c31ba390c22f878a222e00c7d0a08f52af8",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.invisibility\"}"
-  },
-  "reward.22617C54042FAF7C.title": {
-    "source_sha256": "7bd36c39fad71924bf64d689df4a64ab0edf346da08d7d31cf1ee0ce7783fa8a",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.fire_resistance\"}]}"
-  },
-  "reward.2C2357F47810DD45.title": {
-    "source_sha256": "f65059511e76df457b1928e92cf791054973ed8996eb2b6785fbf1cc8cb56364",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.leaping\"}]}"
-  },
-  "reward.378F200F6FF37AF7.title": {
-    "source_sha256": "131a4090b19eda8a5cf48364aa71f4760d4c66c1348834e8b7deb607bb35152b",
-    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.harming\"}"
-  },
-  "reward.6C5503786205A63D.title": {
-    "source_sha256": "8df0b520abe2a686de05633f25df32c28b0bfc9065bf822729122e87eb757df3",
-    "text": "{\"translate\": \"ftbquests.gamba.random_fisherman_hat\"}"
-  },
-  "reward.5B249B3D5AED8700.title": {
-    "source_sha256": "d0062cad6d8095a2fca4ab5b534e95e98f24e9341f7d475fa24277f3fbaa1f1d",
-    "text": "Новая шляпа"
-  },
-  "reward.1574C56C3F0431A9.title": {
-    "source_sha256": "538b27d8737c3d8f748b2b63541fb9a762198b0c9f960e7385374c659de28e5c",
-    "text": "{\"translate\": \"ftbquests.gamba.random_hat\"}"
-  },
-  "reward.09AA76BE7CAC24C6.title": {
-    "source_sha256": "b8602ba5fb023ced0a56c1f2230d65504f3630555c609e6ca24695005d66e98c",
-    "text": "{\"translate\": \"item.minecraft.lingering_potion.effect.regeneration\"}"
-  },
-  "reward.1FEE0173138088E1.title": {
-    "source_sha256": "ed64f7cc39e0db27bd3aa650626645d34a7bba6b16525fe3959f3b3dca99f6f7",
-    "text": "Открывает рецепт сердца Зверя"
-  },
-  "reward.1C6F9CE4E3A267A8.title": {
-    "source_sha256": "75606b402f9727ebfb62431ca86e2879b46fd48252eef98e04acdcbe94736b72",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.strength\"}]}"
-  },
-  "reward.629FBAEC4F1C67D9.title": {
-    "source_sha256": "2c419a49d15e6227ff3799853fed65f56fcb32e424658275b44f949eb99979e8",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.turtle_master\"}"
-  },
-  "reward.68AB7434D90C57B2.title": {
-    "source_sha256": "ca5c80abd47ee9b4e34f50a0522f239f800d9bb542faefce8c2ef37bb2b25aea",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.night_vision\"}"
-  },
-  "reward.5300D310F389D3B9.title": {
-    "source_sha256": "600aa210622d09e4907463ea3ef205064d2d5370ac6968f72fb0cef053d1044e",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.strength\"}"
-  },
-  "reward.0CC5C10E1F79DC1C.title": {
-    "source_sha256": "44787dd4a93a23912b791c513b7c8dbd38caf6889e93d9e07b714e62e724f093",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.swiftness\"}]}"
-  },
-  "reward.3393408A7600186E.title": {
-    "source_sha256": "a74c084bf98d741ef524a404505bcaec1f43976d037c31abc38d5cfdaf2cd7d5",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.night_vision\"}]}"
-  },
-  "reward.4078BDFF2C1FF2BE.title": {
-    "source_sha256": "3a2fd91198751fcb959e397771b1fb47cef3b8fb2004780e59c270015e824e8d",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.fire_resistance\"}"
-  },
-  "reward.4ABAB1DA921F8544.title": {
-    "source_sha256": "15775fea1b61f305bb1f5679caaa81b53cc91dbaaf831fd2d2fa33c85c4cf730",
-    "text": "{\"translate\": \"ftbquests.gamba.random_enchanted_book\"}"
-  },
-  "reward.5C1E290CE3B1C81A.title": {
-    "source_sha256": "03aacbc3958f37732530c086afa591913fdf8850d6a02bfcf2cfcd752d14205f",
-    "text": "{\"translate\": \"ftbquests.gamba.random_armor_trim\"}"
-  },
-  "reward.37D278BC473771FC.title": {
-    "source_sha256": "8c2c4842a5245ef454161a30ced4088ea43487a00c9e40c5ec4b8743eadc4bc3",
-    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.poison\"}"
-  },
-  "reward.3B7E097C40789884.title": {
-    "source_sha256": "af219380f4f55f3846433aa739e0186615baddac9b91455a83095aeed9135702",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.regeneration\"}]}"
-  },
-  "reward.2BC3B9AD79C26B83.title": {
-    "source_sha256": "962a516594e4a53c313924791872f8975c83ca1434118041f5a9a0eecefed815",
-    "text": "Открывает рецепты сборочных узлов"
-  },
-  "reward.5F134365EDE23286.title": {
-    "source_sha256": "ff22f4394ff07c379d4b4726130bc4abd203e4785ace22fbfd5ab9a355c44c21",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.water_breathing\"}]}"
-  },
-  "reward.4BE407D131F0F53A.title": {
-    "source_sha256": "7e90d4529c6f63f6585d37ae62d5a556960ec4aa440b7b931fb0406de1a8af0c",
-    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.weakness\"}"
-  },
-  "reward.652B2B05CF109A06.title": {
-    "source_sha256": "ada372e2e9dd8dd053953b533e75541b33fe51b623b5d17e2b4bbf9b1fa9b513",
-    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.regeneration\"}"
-  },
-  "reward.497E3567F41E9CBC.title": {
-    "source_sha256": "0ce96721c24b57f8c494c63689e114aa56db8f99a68aea3708ecc5f3e0afa907",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.swiftness\"}]}"
-  },
-  "reward.2C6D94106D6B7FA3.title": {
-    "source_sha256": "f58c580e6c20e29327cc2493fe7801652e2878bd26aa4d1a46185cb806cf90fa",
-    "text": "{\"translate\": \"ftbquests.gamba.random_starcatcher_template\"}"
-  },
-  "reward.5D204E91066049FC.title": {
-    "source_sha256": "ad9b61705df004255bcc968edce27699676dfa42a9b3b5d13485dc3fc068d902",
-    "text": "{\"translate\": \"item.minecraft.lingering_potion.effect.healing\"}"
-  },
-  "reward.3F25EC6784363FF9.title": {
-    "source_sha256": "64cdf797e5b59dde7f6738604bb477d50569264c104b473bcd237179402f77aa",
-    "text": "Открывает рецепты комбинаций"
-  },
-  "reward.5B5EEA0A1CBF5231.title": {
-    "source_sha256": "cbb97faaa974b8725fc5511b26291825e91ec3001cfb88e4bf4367b51e5db9c5",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.luck\"}"
-  },
-  "reward.4C16D88A17DA7811.title": {
-    "source_sha256": "d7c04775610d81f0d7cf4ce61fd83d5ffdf0833fafa1c06bdcbacfff558ff50f",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.leaping\"}"
-  },
-  "reward.64213E452D906812.title": {
-    "source_sha256": "8f277f04b88d1cd9e954f44b3918353b36f2d6a3d492aacddcbc9aec533b3191",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.turtle_master\"}]}"
-  },
-  "reward.1883B0E54BD2DDA3.title": {
-    "source_sha256": "92914c42b3a90fa3f0ef4e8efbc8ab23a7c2456194b78c48d8af314ee48ad102",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.healing\"}"
-  },
-  "reward.30B171148480D269.title": {
-    "source_sha256": "041b2ab7bf6270db2cf17a63c0c1236d6bcfac64dbc07d950af484d93af32321",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.healing\"}]}"
-  },
-  "reward.41E5D1F5B19ED330.title": {
-    "source_sha256": "c2d49d884cb4228e1389fcb8ef7a5f3a94d5d426d20fc6fc0cd8e44a213ba0b3",
-    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.healing\"}"
-  },
-  "reward.4414C38AEA41B05F.title": {
-    "source_sha256": "4534088c3864da136df9ba04971d075f652865fc089f0f2883639d632fa7d1b0",
-    "text": "{\"translate\": \"ftbquests.gamba.enchanted_book\", \"with\": [{\"translate\": \"enchantment.mysticalagriculture.mystical_enlightenment\", \"extra\": [\" \", {\"translate\": \"enchantment.level.5\", \"fallback\": \"5\"}]}]}"
-  },
-  "reward.6A33A459C4BF02EE.title": {
-    "source_sha256": "117e9907e5c6dede80eb2286540d2fe9f99b69b992d987d5c197f7c4dc114194",
-    "text": "Открывает рецепт охотничьего знамени"
-  },
-  "reward.24E6CBE2C8A8C7B4.title": {
-    "source_sha256": "a803322e3d48b5a4211a2f50b331810b617981f19feed1efd1c18567ef85ab6e",
-    "text": "Открывает шахтёрский портал Края"
-  },
-  "reward.4E04B559E5FB590F.title": {
-    "source_sha256": "2ffc532da635858922ef3800bc8966e832f849f4037f7ecc7d8f4d942cf13d96",
-    "text": "{\"translate\": \"item.minecraft.potion.effect.regeneration\"}"
-  },
-  "reward.0C9002C3F7307B49.title": {
-    "source_sha256": "f6e9949e7fc0f0dbd0ff7724f1cd0f3f266daa0066c78f7a69e5e8089103aa13",
-    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.regeneration\"}]}"
-  },
-  "reward_table.4D6F39068B0224D8.title": {
-    "source_sha256": "ae6d0bdf4a7814ce89a8f5b89a186e493d494d5520e9a22bbaa44a7035ee1323",
-    "text": "{\"translate\": \"ftbquests.reward_table.modules\"}"
-  },
-  "reward_table.73CA5D656483D081.title": {
-    "source_sha256": "acae8bf1ad4bcc2852b265cb5567f7adfeee702a46b0cecd6983743fe760ab35",
-    "text": "{\"translate\": \"ftbquests.loot_crate.high_roller\"}"
-  },
-  "reward_table.70C3518C6FE8D5EF.title": {
-    "source_sha256": "1262c2ec42281f5718cb643bcebe5ef2f99356861821024995d709fe8b567d94",
-    "text": "{\"translate\": \"ftbquests.reward_table.grandmas_treat\"}"
-  },
-  "reward_table.687E9C40DF18ED70.title": {
-    "source_sha256": "fef4ab694eecb205bd2fef3b88e118f752abc47121c5a364452c8607deea7fa4",
-    "text": "{\"translate\": \"ftbquests.reward_table.perfect_gems\"}"
-  },
-  "reward_table.6F0ACE308CAE2FE4.title": {
-    "source_sha256": "34b937cb7c15ff7b6e936a472bb793921544509dfa2e413258e68916d811961c",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_builder\"}"
-  },
-  "reward_table.424EA588C0548AB7.title": {
-    "source_sha256": "fa9fe73c0dbb9f86577c37a36bcbec82cd7121948cd1f0a14942cd41884161cd",
-    "text": "{\"translate\": \"ftbquests.loot_crate.tribute_choice\"}"
-  },
-  "reward_table.695147F5B6398B40.title": {
-    "source_sha256": "9ed607c0f9a4156f5a9d1d153d773f1265448b01dbef8b3b166887070f93e139",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_tackle\"}"
-  },
-  "reward_table.0B06E5BDCF0EF1C5.title": {
-    "source_sha256": "a3295654de9001eb9b9ec3b8499a67983e2bc0df780b5c52ad7e654ea5d6b663",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_logistics\"}"
-  },
-  "reward_table.19DAA0A82CBD4FB8.title": {
-    "source_sha256": "80112ebc5d73df2f95905cec11703f86b20b0159270b8dd3924e04cca114624f",
-    "text": "{\"translate\": \"ftbquests.reward_table.bees\"}"
-  },
-  "reward_table.5980398643E65CBF.title": {
-    "source_sha256": "faabe138fcf11debba332b05ba90fa80ca727c894a68d6eccaa1b114b08aa5bf",
-    "text": "{\"translate\": \"ftbquests.loot_crate.technology_bundle\"}"
-  },
-  "reward_table.37050078793DE537.title": {
-    "source_sha256": "a08dbf7c0c65119ad64626b275ff4899d959ae07d3cb5be15779c9d783272202",
-    "text": "{\"translate\": \"ftbquests.loot_crate.box_of_ae2_goodies\"}"
-  },
-  "reward_table.3162793DB33D4E0A.title": {
-    "source_sha256": "c3a212e985868c6edfa86acb1c328a7044370d2770631ec1f90f2e86d416ee77",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_garden\"}"
-  },
-  "reward_table.3E3BC8B780787010.title": {
-    "source_sha256": "8605937e354e428c43c69e955cd5ad9ddd5261976de9f4ce0587b6d87f08079b",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_monster\"}"
-  },
-  "reward_table.1E2D6248E209E76E.title": {
-    "source_sha256": "99e4f934c5c63912431a4e0293147e348d684d68323e6df906d3c4ad3bbc825d",
-    "text": "{\"translate\": \"ftbquests.loot_crate.box_of_rs2_goodies\"}"
-  },
-  "reward_table.2232FF3665BD8A7F.title": {
-    "source_sha256": "e6e00d8a436032a4be44e3872abac56e652adf7c8d674d0edb8620fd8f12fe13",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_armory_3\"}"
-  },
-  "reward_table.2F1621E7D65D48A1.title": {
-    "source_sha256": "67e61312326c2325df71aaa954b243d5dca1c103c0db928b70bb455e04859801",
-    "text": "{\"translate\": \"ftbquests.loot_crate.first_ones_on_the_house\"}"
-  },
-  "reward_table.78E0BA6772A9265E.title": {
-    "source_sha256": "1144d4864c601aa30d871f39bd4e1e3db1a2a4fbe9702f7bf47e81e21cc39949",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_potion\"}"
-  },
-  "reward_table.165710BC12C6202A.title": {
-    "source_sha256": "ef842663eea1113c39f5cb035f12d4bc02deeeb98bfd4aaeb793fc6b1d402b0f",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_mob_farm\"}"
-  },
-  "reward_table.2251B0D25D273087.title": {
-    "source_sha256": "1717b3f1cf7c4b5c33c9271a8a94d28932bd5cab2d1fefa59d098f7e32a61059",
-    "text": "{\"translate\": \"ftbquests.loot_crate.starter_houses\"}"
-  },
-  "reward_table.047970A558866918.title": {
-    "source_sha256": "944b31dd42cda972644af275e9386495760c5ef71f872eca762f5dbe8a354716",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_enchanter\"}"
-  },
-  "reward_table.664568D148890948.title": {
-    "source_sha256": "65e2fc780df5ec586c7ce5f9a8a97a6ee514b5c5685b46b43f91748040ac4c39",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_anima\"}"
-  },
-  "reward_table.6E00621943707265.title": {
-    "source_sha256": "a8198df46b8cbabceee12744cd1c9a64308d4614b16bfe27e95af35cb258a10c",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_arcane\"}"
-  },
-  "reward_table.2D5B0AB55A109CF4.title": {
-    "source_sha256": "40442aa20dcc4e907a96ab3371ff1a55512e9a6e0f40bb08667b9bae36b4fd1e",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_wardrobe\"}"
-  },
-  "reward_table.29CA775215711C7C.title": {
-    "source_sha256": "4bb2b2e5ded5344be0bb4f96786bed2aaa4964cd46822ef506129ea4e7cddf90",
-    "text": "{\"translate\": \"ftbquests.loot_crate.spirit_companion_egg\"}"
-  },
-  "reward_table.37BAC011D926EE4F.title": {
-    "source_sha256": "d10399f129daf5e0995d3831f866442d6750f1917a08fc1b4eebe36e35ef78ad",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_furnace\"}"
-  },
-  "reward_table.6611B3CF71F4EDDD.title": {
-    "source_sha256": "725d1c3ba9ff9e753f63fdc36e3cfdd26271a5620109b3b5b05b2decbd4f0e60",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_passive_egg\"}"
-  },
-  "reward_table.09F3A395B0548939.title": {
-    "source_sha256": "e61a587bd75ea3c802f7ebf611500fad317a6bf7369e25f0f0c84b0cfff3b4a0",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_backpack_addon\"}"
-  },
-  "reward_table.59E282709FE3D0C7.title": {
-    "source_sha256": "5997190889b7da6992f2f714c3b58f330ee50542b95f9ac265586f4f2d37fc3d",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_occult\"}"
-  },
-  "reward_table.6D0567AF6C43AB37.title": {
-    "source_sha256": "c38033997e576bd6dfe6f2778ecffad86b1139b12165475a7f91bac7d51cd304",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_armory_1\"}"
-  },
-  "reward_table.0BCFC3959C93667A.title": {
-    "source_sha256": "7d3aee149200975f10329eba0b4aba97a25adb165baefdb7d23ec1b11464479f",
-    "text": "{\"translate\": \"ftbquests.loot_crate.storage_box\"}"
-  },
-  "reward_table.7D4F4BCAA73DD644.title": {
-    "source_sha256": "b912ef25174a42f25317017f53a28c1bac77304e8293c8a2e1c7686fd5cefced",
-    "text": "{\"translate\": \"ftbquests.reward_table.adventure_bundle\"}"
-  },
-  "reward_table.5CB96C3606EC2291.title": {
-    "source_sha256": "1bf259ad0435d4c5bb1c23045a4db621fc03035fdce0e0587b10b0db4d75b8a4",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_artifact\"}"
-  },
-  "reward_table.2FB94A1F549961B6.title": {
-    "source_sha256": "e0b59b05214a2f67b070b447d1201c2c27cd3664c30cc21dfab63932ea622ca8",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_armory_2\"}"
-  },
-  "reward_table.74D2721A88E9AAA0.title": {
-    "source_sha256": "43997209bbd286d03e7be7efcc3c1ed41d2d0813037ff6118ed544f41e6ebb48",
-    "text": "{\"translate\": \"ftbquests.reward_table.essences\"}"
-  },
-  "reward_table.13ABC50EA066059D.title": {
-    "source_sha256": "79fcdebee5860a66153c07b2d7032849277b935c10c4b31abe31dbbcdc2d9b6c",
-    "text": "{\"translate\": \"ftbquests.loot_crate.random_heart\"}"
-  },
   "quest.373B87566F6879E4.title": {
     "source_sha256": "eecf3890980f929d5fb8a0d69deb83373650b328464ece6a6688d14f54624af4",
     "text": "&aТочные детали"
@@ -16278,13 +15918,13 @@
     "text": "Мистик"
   },
   "quest.1F50EA451A1DDB7D.quest_desc": {
-    "source_sha256": "f32312a26f9cf63d3795bd352c98eb8d8b3a33ddb1691b03c392ae1d1f54cdd0",
+    "source_sha256": "44484e0ee5acbc994d3652d230f1529d1a47d26838ef19e909d1724573a3d371",
     "text": [
       "&dКалибурн&r — священный меч. Его урон равен урону исходного меча с дополнительной прибавкой за зачарования.",
       "",
       "Начертите круг &aконсолидации силы&r на земле. Расходуя вашу ману, он создаёт растущее озеро. Когда озеро достигнет полного размера, бросьте в него свой зачарованный меч.",
       "",
-      "Чтобы усилить Калибурн, зачаруйте его и снова бросьте в озеро. Начальный предел его урона — 100. Бросайте в озеро &dзвёзды Незера&r вместе с мечом, чтобы повысить предел.",
+      "Чтобы усилить Калибурн, зачаруйте его и снова бросьте в озеро. Предел его урона — 100.",
       "",
       "ПКМ Калибурном притягивает вас и ближайших нечестивых монстров друг к другу."
     ]
@@ -29873,5 +29513,365 @@
       "",
       "Поверните его с помощью гаечного ключа, чтобы выбрать, какая грань будет передней."
     ]
+  },
+  "file.0000000000000001.title": {
+    "source_sha256": "ed7eab826f1de23372754f0af377edcd39931a8e69c5c42e130fe16d2c9c99a0",
+    "text": "FTB Evolution 2"
+  },
+  "image.33D990AA23FE0778.title": {
+    "source_sha256": "3c7d95ebabce2458c24d01994bfb2dcca5b92e1b2c1f98830b16b9b8f60f300d",
+    "text": "&6Плавильня&r"
+  },
+  "image.4EB0B64D7EB24A04.title": {
+    "source_sha256": "26224a43570472b7229af7d0b85788483013d916a72d9f5862b56d3492383211",
+    "text": "&6Ночной Лис"
+  },
+  "image.2381B7BA46F8C85D.title": {
+    "source_sha256": "acab8fdd0697919a8d58101b8202c01a9f567db077c033afa4ef1cbc8c9da2bf",
+    "text": "&6Лютоволк"
+  },
+  "image.71895D50BAC1DF00.title": {
+    "source_sha256": "f1da449eca5d05b86d3e4daf67c419ba193a3f2d3eb1b44fcc50e7ba5ae0b605",
+    "text": "&6Кузнечный стол Hephaestus&r"
+  },
+  "image.75F7A0453D8706CC.title": {
+    "source_sha256": "910acefeb26ceefeeb0bdb65959d1db6ec5d00ed9aed45fe1f2b85703a3d778f",
+    "text": "&6Квокка"
+  },
+  "image.4DF00BB43BF108D6.title": {
+    "source_sha256": "d43e3de3ec75fd02a567d88bfbcd192ccfeae3053a6bd69f3108371743659798",
+    "text": "Доска заказов"
+  },
+  "image.53440135ABA2D010.title": {
+    "source_sha256": "82d6feecfa879e18e53671afdf9182ef9199bc64d70001f17b55dd5710114ffc",
+    "text": "&aСтартовый дом «Уютный коттедж»&r"
+  },
+  "reward.0FA6A24CC860DE60.title": {
+    "source_sha256": "c324719fb84ea60bfc28115f21b6d1e2821fd384b68439005e1a5b4b5bbd8808",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.swiftness\"}"
+  },
+  "reward.469A90FDAC4A26BB.title": {
+    "source_sha256": "6b832b07c7872c97d870e1a406c9a65a5ccc6e769aacfeca4427779efb3f83ce",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.water_breathing\"}"
+  },
+  "reward.5CC1C2E4CE38E674.title": {
+    "source_sha256": "9b30874c4d664f3c882333c7ad877a267d6b91a29f574ddc2b74cbf25ff74138",
+    "text": "Открывает шахтёрский портал Незера"
+  },
+  "reward.7E422D9FD5A70250.title": {
+    "source_sha256": "9a19e768659f5d5d64c1e5a650787ef0c8838c7249b2b3a1c6197bf0211c4f90",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.strength\"}]}"
+  },
+  "reward.4AAA303842EA6BCC.title": {
+    "source_sha256": "0db530f70e805d89c60d6947a7fe410ce12cec9f6fe72a9b1d0065a5b99ab49f",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.turtle_master\"}]}"
+  },
+  "reward.07A38E889109A420.title": {
+    "source_sha256": "56abcb0269376f109a5f69f5d10c7b50ca0c4145bfe87a12b6e8f0707b1075e1",
+    "text": "Открывает шахтёрский портал"
+  },
+  "reward.10AA8E44CF6465A4.title": {
+    "source_sha256": "d3a644035946b7a845f8cd88951678f96de994345c137db879f91f40eb46bce0",
+    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.slowness\"}"
+  },
+  "reward.2661FB7AA37C9736.title": {
+    "source_sha256": "a0bc4c81c2df4c0abeab842b493a58d994941fcd97a08855690715d749566212",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.slow_falling\"}"
+  },
+  "reward.2976BD5B44A4D97C.title": {
+    "source_sha256": "2c77df7dde1c418d60c820cc40d54c31ba390c22f878a222e00c7d0a08f52af8",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.invisibility\"}"
+  },
+  "reward.22617C54042FAF7C.title": {
+    "source_sha256": "7bd36c39fad71924bf64d689df4a64ab0edf346da08d7d31cf1ee0ce7783fa8a",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.fire_resistance\"}]}"
+  },
+  "reward.2C2357F47810DD45.title": {
+    "source_sha256": "f65059511e76df457b1928e92cf791054973ed8996eb2b6785fbf1cc8cb56364",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.leaping\"}]}"
+  },
+  "reward.378F200F6FF37AF7.title": {
+    "source_sha256": "131a4090b19eda8a5cf48364aa71f4760d4c66c1348834e8b7deb607bb35152b",
+    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.harming\"}"
+  },
+  "reward.6C5503786205A63D.title": {
+    "source_sha256": "8df0b520abe2a686de05633f25df32c28b0bfc9065bf822729122e87eb757df3",
+    "text": "{\"translate\": \"ftbquests.gamba.random_fisherman_hat\"}"
+  },
+  "reward.5B249B3D5AED8700.title": {
+    "source_sha256": "d0062cad6d8095a2fca4ab5b534e95e98f24e9341f7d475fa24277f3fbaa1f1d",
+    "text": "Новая шляпа"
+  },
+  "reward.1574C56C3F0431A9.title": {
+    "source_sha256": "538b27d8737c3d8f748b2b63541fb9a762198b0c9f960e7385374c659de28e5c",
+    "text": "{\"translate\": \"ftbquests.gamba.random_hat\"}"
+  },
+  "reward.09AA76BE7CAC24C6.title": {
+    "source_sha256": "b8602ba5fb023ced0a56c1f2230d65504f3630555c609e6ca24695005d66e98c",
+    "text": "{\"translate\": \"item.minecraft.lingering_potion.effect.regeneration\"}"
+  },
+  "reward.1FEE0173138088E1.title": {
+    "source_sha256": "ed64f7cc39e0db27bd3aa650626645d34a7bba6b16525fe3959f3b3dca99f6f7",
+    "text": "Открывает рецепт сердца Зверя"
+  },
+  "reward.1C6F9CE4E3A267A8.title": {
+    "source_sha256": "75606b402f9727ebfb62431ca86e2879b46fd48252eef98e04acdcbe94736b72",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.strength\"}]}"
+  },
+  "reward.629FBAEC4F1C67D9.title": {
+    "source_sha256": "2c419a49d15e6227ff3799853fed65f56fcb32e424658275b44f949eb99979e8",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.turtle_master\"}"
+  },
+  "reward.68AB7434D90C57B2.title": {
+    "source_sha256": "ca5c80abd47ee9b4e34f50a0522f239f800d9bb542faefce8c2ef37bb2b25aea",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.night_vision\"}"
+  },
+  "reward.5300D310F389D3B9.title": {
+    "source_sha256": "600aa210622d09e4907463ea3ef205064d2d5370ac6968f72fb0cef053d1044e",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.strength\"}"
+  },
+  "reward.0CC5C10E1F79DC1C.title": {
+    "source_sha256": "44787dd4a93a23912b791c513b7c8dbd38caf6889e93d9e07b714e62e724f093",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.swiftness\"}]}"
+  },
+  "reward.3393408A7600186E.title": {
+    "source_sha256": "a74c084bf98d741ef524a404505bcaec1f43976d037c31abc38d5cfdaf2cd7d5",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.night_vision\"}]}"
+  },
+  "reward.4078BDFF2C1FF2BE.title": {
+    "source_sha256": "3a2fd91198751fcb959e397771b1fb47cef3b8fb2004780e59c270015e824e8d",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.fire_resistance\"}"
+  },
+  "reward.4ABAB1DA921F8544.title": {
+    "source_sha256": "15775fea1b61f305bb1f5679caaa81b53cc91dbaaf831fd2d2fa33c85c4cf730",
+    "text": "{\"translate\": \"ftbquests.gamba.random_enchanted_book\"}"
+  },
+  "reward.5C1E290CE3B1C81A.title": {
+    "source_sha256": "03aacbc3958f37732530c086afa591913fdf8850d6a02bfcf2cfcd752d14205f",
+    "text": "{\"translate\": \"ftbquests.gamba.random_armor_trim\"}"
+  },
+  "reward.37D278BC473771FC.title": {
+    "source_sha256": "8c2c4842a5245ef454161a30ced4088ea43487a00c9e40c5ec4b8743eadc4bc3",
+    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.poison\"}"
+  },
+  "reward.3B7E097C40789884.title": {
+    "source_sha256": "af219380f4f55f3846433aa739e0186615baddac9b91455a83095aeed9135702",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.regeneration\"}]}"
+  },
+  "reward.2BC3B9AD79C26B83.title": {
+    "source_sha256": "962a516594e4a53c313924791872f8975c83ca1434118041f5a9a0eecefed815",
+    "text": "Открывает рецепты сборочных узлов"
+  },
+  "reward.5F134365EDE23286.title": {
+    "source_sha256": "ff22f4394ff07c379d4b4726130bc4abd203e4785ace22fbfd5ab9a355c44c21",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.water_breathing\"}]}"
+  },
+  "reward.4BE407D131F0F53A.title": {
+    "source_sha256": "7e90d4529c6f63f6585d37ae62d5a556960ec4aa440b7b931fb0406de1a8af0c",
+    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.weakness\"}"
+  },
+  "reward.652B2B05CF109A06.title": {
+    "source_sha256": "ada372e2e9dd8dd053953b533e75541b33fe51b623b5d17e2b4bbf9b1fa9b513",
+    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.regeneration\"}"
+  },
+  "reward.497E3567F41E9CBC.title": {
+    "source_sha256": "0ce96721c24b57f8c494c63689e114aa56db8f99a68aea3708ecc5f3e0afa907",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_long\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.swiftness\"}]}"
+  },
+  "reward.2C6D94106D6B7FA3.title": {
+    "source_sha256": "f58c580e6c20e29327cc2493fe7801652e2878bd26aa4d1a46185cb806cf90fa",
+    "text": "{\"translate\": \"ftbquests.gamba.random_starcatcher_template\"}"
+  },
+  "reward.5D204E91066049FC.title": {
+    "source_sha256": "ad9b61705df004255bcc968edce27699676dfa42a9b3b5d13485dc3fc068d902",
+    "text": "{\"translate\": \"item.minecraft.lingering_potion.effect.healing\"}"
+  },
+  "reward.3F25EC6784363FF9.title": {
+    "source_sha256": "64cdf797e5b59dde7f6738604bb477d50569264c104b473bcd237179402f77aa",
+    "text": "Открывает рецепты комбинаций"
+  },
+  "reward.5B5EEA0A1CBF5231.title": {
+    "source_sha256": "cbb97faaa974b8725fc5511b26291825e91ec3001cfb88e4bf4367b51e5db9c5",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.luck\"}"
+  },
+  "reward.4C16D88A17DA7811.title": {
+    "source_sha256": "d7c04775610d81f0d7cf4ce61fd83d5ffdf0833fafa1c06bdcbacfff558ff50f",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.leaping\"}"
+  },
+  "reward.64213E452D906812.title": {
+    "source_sha256": "8f277f04b88d1cd9e954f44b3918353b36f2d6a3d492aacddcbc9aec533b3191",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.turtle_master\"}]}"
+  },
+  "reward.1883B0E54BD2DDA3.title": {
+    "source_sha256": "92914c42b3a90fa3f0ef4e8efbc8ab23a7c2456194b78c48d8af314ee48ad102",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.healing\"}"
+  },
+  "reward.30B171148480D269.title": {
+    "source_sha256": "041b2ab7bf6270db2cf17a63c0c1236d6bcfac64dbc07d950af484d93af32321",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.healing\"}]}"
+  },
+  "reward.41E5D1F5B19ED330.title": {
+    "source_sha256": "c2d49d884cb4228e1389fcb8ef7a5f3a94d5d426d20fc6fc0cd8e44a213ba0b3",
+    "text": "{\"translate\": \"item.minecraft.splash_potion.effect.healing\"}"
+  },
+  "reward.4414C38AEA41B05F.title": {
+    "source_sha256": "4534088c3864da136df9ba04971d075f652865fc089f0f2883639d632fa7d1b0",
+    "text": "{\"translate\": \"ftbquests.gamba.enchanted_book\", \"with\": [{\"translate\": \"enchantment.mysticalagriculture.mystical_enlightenment\", \"extra\": [\" \", {\"translate\": \"enchantment.level.5\", \"fallback\": \"5\"}]}]}"
+  },
+  "reward.6A33A459C4BF02EE.title": {
+    "source_sha256": "117e9907e5c6dede80eb2286540d2fe9f99b69b992d987d5c197f7c4dc114194",
+    "text": "Открывает рецепт охотничьего знамени"
+  },
+  "reward.24E6CBE2C8A8C7B4.title": {
+    "source_sha256": "a803322e3d48b5a4211a2f50b331810b617981f19feed1efd1c18567ef85ab6e",
+    "text": "Открывает шахтёрский портал Края"
+  },
+  "reward.4E04B559E5FB590F.title": {
+    "source_sha256": "2ffc532da635858922ef3800bc8966e832f849f4037f7ecc7d8f4d942cf13d96",
+    "text": "{\"translate\": \"item.minecraft.potion.effect.regeneration\"}"
+  },
+  "reward.0C9002C3F7307B49.title": {
+    "source_sha256": "f6e9949e7fc0f0dbd0ff7724f1cd0f3f266daa0066c78f7a69e5e8089103aa13",
+    "text": "{\"translate\": \"ftbquests.gamba.potion_strong\", \"with\": [{\"translate\": \"item.minecraft.potion.effect.regeneration\"}]}"
+  },
+  "reward_table.4D6F39068B0224D8.title": {
+    "source_sha256": "ae6d0bdf4a7814ce89a8f5b89a186e493d494d5520e9a22bbaa44a7035ee1323",
+    "text": "{\"translate\": \"ftbquests.reward_table.modules\"}"
+  },
+  "reward_table.73CA5D656483D081.title": {
+    "source_sha256": "acae8bf1ad4bcc2852b265cb5567f7adfeee702a46b0cecd6983743fe760ab35",
+    "text": "{\"translate\": \"ftbquests.loot_crate.high_roller\"}"
+  },
+  "reward_table.70C3518C6FE8D5EF.title": {
+    "source_sha256": "1262c2ec42281f5718cb643bcebe5ef2f99356861821024995d709fe8b567d94",
+    "text": "{\"translate\": \"ftbquests.reward_table.grandmas_treat\"}"
+  },
+  "reward_table.687E9C40DF18ED70.title": {
+    "source_sha256": "fef4ab694eecb205bd2fef3b88e118f752abc47121c5a364452c8607deea7fa4",
+    "text": "{\"translate\": \"ftbquests.reward_table.perfect_gems\"}"
+  },
+  "reward_table.6F0ACE308CAE2FE4.title": {
+    "source_sha256": "34b937cb7c15ff7b6e936a472bb793921544509dfa2e413258e68916d811961c",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_builder\"}"
+  },
+  "reward_table.424EA588C0548AB7.title": {
+    "source_sha256": "fa9fe73c0dbb9f86577c37a36bcbec82cd7121948cd1f0a14942cd41884161cd",
+    "text": "{\"translate\": \"ftbquests.loot_crate.tribute_choice\"}"
+  },
+  "reward_table.695147F5B6398B40.title": {
+    "source_sha256": "9ed607c0f9a4156f5a9d1d153d773f1265448b01dbef8b3b166887070f93e139",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_tackle\"}"
+  },
+  "reward_table.0B06E5BDCF0EF1C5.title": {
+    "source_sha256": "a3295654de9001eb9b9ec3b8499a67983e2bc0df780b5c52ad7e654ea5d6b663",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_logistics\"}"
+  },
+  "reward_table.19DAA0A82CBD4FB8.title": {
+    "source_sha256": "80112ebc5d73df2f95905cec11703f86b20b0159270b8dd3924e04cca114624f",
+    "text": "{\"translate\": \"ftbquests.reward_table.bees\"}"
+  },
+  "reward_table.5980398643E65CBF.title": {
+    "source_sha256": "faabe138fcf11debba332b05ba90fa80ca727c894a68d6eccaa1b114b08aa5bf",
+    "text": "{\"translate\": \"ftbquests.loot_crate.technology_bundle\"}"
+  },
+  "reward_table.37050078793DE537.title": {
+    "source_sha256": "a08dbf7c0c65119ad64626b275ff4899d959ae07d3cb5be15779c9d783272202",
+    "text": "{\"translate\": \"ftbquests.loot_crate.box_of_ae2_goodies\"}"
+  },
+  "reward_table.3162793DB33D4E0A.title": {
+    "source_sha256": "c3a212e985868c6edfa86acb1c328a7044370d2770631ec1f90f2e86d416ee77",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_garden\"}"
+  },
+  "reward_table.3E3BC8B780787010.title": {
+    "source_sha256": "8605937e354e428c43c69e955cd5ad9ddd5261976de9f4ce0587b6d87f08079b",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_monster\"}"
+  },
+  "reward_table.1E2D6248E209E76E.title": {
+    "source_sha256": "99e4f934c5c63912431a4e0293147e348d684d68323e6df906d3c4ad3bbc825d",
+    "text": "{\"translate\": \"ftbquests.loot_crate.box_of_rs2_goodies\"}"
+  },
+  "reward_table.2232FF3665BD8A7F.title": {
+    "source_sha256": "e6e00d8a436032a4be44e3872abac56e652adf7c8d674d0edb8620fd8f12fe13",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_armory_3\"}"
+  },
+  "reward_table.2F1621E7D65D48A1.title": {
+    "source_sha256": "67e61312326c2325df71aaa954b243d5dca1c103c0db928b70bb455e04859801",
+    "text": "{\"translate\": \"ftbquests.loot_crate.first_ones_on_the_house\"}"
+  },
+  "reward_table.78E0BA6772A9265E.title": {
+    "source_sha256": "1144d4864c601aa30d871f39bd4e1e3db1a2a4fbe9702f7bf47e81e21cc39949",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_potion\"}"
+  },
+  "reward_table.165710BC12C6202A.title": {
+    "source_sha256": "ef842663eea1113c39f5cb035f12d4bc02deeeb98bfd4aaeb793fc6b1d402b0f",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_mob_farm\"}"
+  },
+  "reward_table.2251B0D25D273087.title": {
+    "source_sha256": "1717b3f1cf7c4b5c33c9271a8a94d28932bd5cab2d1fefa59d098f7e32a61059",
+    "text": "{\"translate\": \"ftbquests.loot_crate.starter_houses\"}"
+  },
+  "reward_table.047970A558866918.title": {
+    "source_sha256": "944b31dd42cda972644af275e9386495760c5ef71f872eca762f5dbe8a354716",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_enchanter\"}"
+  },
+  "reward_table.664568D148890948.title": {
+    "source_sha256": "65e2fc780df5ec586c7ce5f9a8a97a6ee514b5c5685b46b43f91748040ac4c39",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_anima\"}"
+  },
+  "reward_table.6E00621943707265.title": {
+    "source_sha256": "a8198df46b8cbabceee12744cd1c9a64308d4614b16bfe27e95af35cb258a10c",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_arcane\"}"
+  },
+  "reward_table.2D5B0AB55A109CF4.title": {
+    "source_sha256": "40442aa20dcc4e907a96ab3371ff1a55512e9a6e0f40bb08667b9bae36b4fd1e",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_wardrobe\"}"
+  },
+  "reward_table.29CA775215711C7C.title": {
+    "source_sha256": "4bb2b2e5ded5344be0bb4f96786bed2aaa4964cd46822ef506129ea4e7cddf90",
+    "text": "{\"translate\": \"ftbquests.loot_crate.spirit_companion_egg\"}"
+  },
+  "reward_table.37BAC011D926EE4F.title": {
+    "source_sha256": "d10399f129daf5e0995d3831f866442d6750f1917a08fc1b4eebe36e35ef78ad",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_furnace\"}"
+  },
+  "reward_table.6611B3CF71F4EDDD.title": {
+    "source_sha256": "725d1c3ba9ff9e753f63fdc36e3cfdd26271a5620109b3b5b05b2decbd4f0e60",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_passive_egg\"}"
+  },
+  "reward_table.09F3A395B0548939.title": {
+    "source_sha256": "e61a587bd75ea3c802f7ebf611500fad317a6bf7369e25f0f0c84b0cfff3b4a0",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_backpack_addon\"}"
+  },
+  "reward_table.59E282709FE3D0C7.title": {
+    "source_sha256": "5997190889b7da6992f2f714c3b58f330ee50542b95f9ac265586f4f2d37fc3d",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_occult\"}"
+  },
+  "reward_table.6D0567AF6C43AB37.title": {
+    "source_sha256": "c38033997e576bd6dfe6f2778ecffad86b1139b12165475a7f91bac7d51cd304",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_armory_1\"}"
+  },
+  "reward_table.0BCFC3959C93667A.title": {
+    "source_sha256": "7d3aee149200975f10329eba0b4aba97a25adb165baefdb7d23ec1b11464479f",
+    "text": "{\"translate\": \"ftbquests.loot_crate.storage_box\"}"
+  },
+  "reward_table.7D4F4BCAA73DD644.title": {
+    "source_sha256": "b912ef25174a42f25317017f53a28c1bac77304e8293c8a2e1c7686fd5cefced",
+    "text": "{\"translate\": \"ftbquests.reward_table.adventure_bundle\"}"
+  },
+  "reward_table.5CB96C3606EC2291.title": {
+    "source_sha256": "1bf259ad0435d4c5bb1c23045a4db621fc03035fdce0e0587b10b0db4d75b8a4",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_artifact\"}"
+  },
+  "reward_table.2FB94A1F549961B6.title": {
+    "source_sha256": "e0b59b05214a2f67b070b447d1201c2c27cd3664c30cc21dfab63932ea622ca8",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_armory_2\"}"
+  },
+  "reward_table.74D2721A88E9AAA0.title": {
+    "source_sha256": "43997209bbd286d03e7be7efcc3c1ed41d2d0813037ff6118ed544f41e6ebb48",
+    "text": "{\"translate\": \"ftbquests.reward_table.essences\"}"
+  },
+  "reward_table.13ABC50EA066059D.title": {
+    "source_sha256": "79fcdebee5860a66153c07b2d7032849277b935c10c4b31abe31dbbcdc2d9b6c",
+    "text": "{\"translate\": \"ftbquests.loot_crate.random_heart\"}"
   }
 }

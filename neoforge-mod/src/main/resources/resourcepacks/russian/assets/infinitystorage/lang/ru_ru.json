@@ -9,5 +9,19 @@
   "item.infinitystorage.infinity_sand_drive": "Бесконечный Песчаный Драйв",
   "item.infinitystorage.infinity_stone_drive": "Каменный проезд бесконечности",
   "item.infinitystorage.empty_infinity_drive": "Пустой бесконечный драйв",
-  "tooltip.infinitystorage.infinity_storage_drive": "При заполнении Infinity Drive предоставит неограниченное количество этого ресурса!"
+  "tooltip.infinitystorage.infinity_storage_drive": "При заполнении Infinity Drive предоставит неограниченное количество этого ресурса!",
+  "item.infinitystorage.infinity_cobbled_deepslate_drive": "Бесконечный накопитель колотого глубинного сланца",
+  "item.infinitystorage.infinity_granite_drive": "Бесконечный накопитель гранита",
+  "item.infinitystorage.infinity_andesite_drive": "Бесконечный накопитель андезита",
+  "item.infinitystorage.infinity_diorite_drive": "Бесконечный накопитель диорита",
+  "item.infinitystorage.infinity_deepslate_drive": "Бесконечный накопитель глубинного сланца",
+  "item.infinitystorage.infinity_basalt_drive": "Бесконечный накопитель базальта",
+  "item.infinitystorage.infinity_blackstone_drive": "Бесконечный накопитель чернита",
+  "item.infinitystorage.infinity_netherrack_drive": "Бесконечный накопитель незерака",
+  "item.infinitystorage.infinity_soul_sand_drive": "Бесконечный накопитель песка душ",
+  "item.infinitystorage.infinity_end_stone_drive": "Бесконечный накопитель эндерняка",
+  "screen.infinitystorage.configure_outputs": "Выходные предметы накопителя",
+  "tooltip.infinitystorage.configure_outputs": "Выберите, какие предметы, получаемые из этого накопителя, можно извлекать",
+  "tooltip.infinitystorage.toggle_all": "Переключить все",
+  "tooltip.infinitystorage.back": "Назад"
 }

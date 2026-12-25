@@ -16,10 +16,13 @@
   "__comment2": "@PAGE@\" -> создаст новую страницу, и следующий текст будет на новой странице.",
   "__comment3": "{\" -> Начнёт выделяться жирной/цветной строкой",
   "__comment4": "}\" -> Остановит выделение -->",
+  "text.industrialforegoing.book.animal_stock_increaser": "При наличии питания и {food} животных он накормит и поднимет настроение. Ему нужен предмет разведения для животного.\\@L@\\@L@Может быть только {35} животных одновременно в рабочей зоне.",
+  "text.industrialforegoing.book.wither_builder": "Когда ему дают власть, {3} Увядающие черепа и {4} Soulsand, он полностью построит структуру нереста иссушителя в рабочей зоне.",
   "block.industrialforegoing.black_hole_label": "Этикетка «Черная дыра»",
   "block.industrialforegoing.pink_slime_block": "Розовый блок слизи",
   "block.industrialforegoing.simulated_hydroponic_bed": "Имитация гидропонной кровати",
   "item.industrialforegoing.hydroponic_simulation_processor": "Процессор гидропонного моделирования",
+  "item.industrialforegoing.laser_lens": "Лазерная линза (%s)",
   "item.industrialforegoing.machinehull": "Корпус машины",
   "text.industrialforegoing.requirements": "Требования",
   "text.industrialforegoing.tooltip.infinitydrill.common": "Общий",
@@ -105,8 +108,5 @@
   "tooltip.titanium.facing_handler.seed": "Имитированное семя",
   "tooltip.industrialforegoing.hydroponic.function_1": "* Используйте на гидропонной грядке для сбора данных об урожае.",
   "tooltip.industrialforegoing.hydroponic.function_2": "* Используйте в имитации гидропонной кровати, чтобы получить капли.",
-  "If you need to automate all the things! $(br2)You can become my patreon $(l:https://www.patreon.com/buuz135)here$().": "Если вам нужно автоматизировать все дела! $(br2)Вы можете стать моим патроном $(l:https://www.patreon.com/buuz135)здесь$().",
-  "item.industrialforegoing.laser_lens": "Лазерная линза (%s)",
-  "text.industrialforegoing.book.animal_stock_increaser": "При наличии питания и {food} животных он накормит и поднимет настроение. Ему нужен предмет разведения для животного.\\@L@\\@L@Может быть только {35} животных одновременно в рабочей зоне.",
-  "text.industrialforegoing.book.wither_builder": "Когда ему дают власть, {3} Увядающие черепа и {4} Soulsand, он полностью построит структуру нереста иссушителя в рабочей зоне."
+  "If you need to automate all the things! $(br2)You can become my patreon $(l:https://www.patreon.com/buuz135)here$().": "Если вам нужно автоматизировать все дела! $(br2)Вы можете стать моим патроном $(l:https://www.patreon.com/buuz135)здесь$()."
 }

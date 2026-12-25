@@ -1,0 +1,2716 @@
+{
+  "status": "PASS",
+  "date": "2026-12-25",
+  "pack_version": "1.13.2",
+  "mod_version": "1.9.1",
+  "jar_sha256": "7020701d95879492865c094d79cd55db76a1a4f749a233ce6b63d0a7cabc11d3",
+  "static": {
+    "status": "PASS",
+    "checks": 101899,
+    "jar_sha256": "7020701d95879492865c094d79cd55db76a1a4f749a233ce6b63d0a7cabc11d3",
+    "quest_entries": 4642,
+    "language_entries": 52101,
+    "unchanged_technical_or_proper_names": 1132,
+    "guide_counts": {
+      "guideme": 770,
+      "patchouli": 1053,
+      "meta": 25,
+      "oracle": 197,
+      "stellaris": 61
+    },
+    "client_rendering_tested": false
+  },
+  "quest_overlay": {
+    "status": "PASS",
+    "entries": 4642,
+    "real_ftb_classes": true,
+    "source_guard": true,
+    "user_override": true,
+    "cache_invalidation": true
+  },
+  "preservation": {
+    "status": "PASS",
+    "unchanged_quest_entries": 4641,
+    "unchanged_quest_values_identical": true,
+    "java_logic_unchanged_except_version_and_expected_count": true
+  },
+  "changed_quest_structure": {
+    "status": "PASS",
+    "rich_components_checked": 0,
+    "changed_entries": 1,
+    "numeric_review_pending": []
+  },
+  "quest_editorial": {
+    "status": "PASS",
+    "reviewed_entries": 1,
+    "edited_after_draft": 1,
+    "key": "quest.1F50EA451A1DDB7D.quest_desc",
+    "change": "Removed obsolete Nether Stars damage-cap instruction to match 1.13.2; retained cap 100. Other 4641 quest values are identical."
+  },
+  "book_editorial": {
+    "status": "PASS",
+    "manually_reviewed_guideme_pages": [
+      "getting_started/distributor.md",
+      "laser_chemistry/confined_spawner.md",
+      "laser_chemistry/crystal_cultivator.md",
+      "laser_chemistry/experience_distributor.md"
+    ],
+    "patchouli_display_nodes_preserved": 203,
+    "patchouli_changes": "All 57 byte-changed source files parse to the same JSON as 1.13.1. Their text and technical structure are unchanged; prior Russian translation is retained.",
+    "changed_patchouli_files_checked": 57,
+    "patchouli_english_display_nodes_identical": true,
+    "guideme_jsx_tags_links_numeric_values_and_line_structure_checked": true,
+    "patchouli_parsed_structure_identical": true
+  },
+  "translation_update": {
+    "status": "PASS",
+    "stats": {
+      "language_added_or_updated": 137,
+      "guideme_retained": 766,
+      "patchouli_added_or_updated": 57,
+      "patchouli_retained": 996,
+      "meta_retained": 25,
+      "oracle_retained": 197,
+      "guideme_added_or_updated": 4,
+      "stellaris_retained": 61
+    },
+    "quest_entries": 4642,
+    "quest_added": 0,
+    "quest_updated": 1,
+    "language_entries": 52101,
+    "source_counts": {
+      "guideme": 770,
+      "patchouli": 1053,
+      "meta": 25,
+      "oracle": 197,
+      "stellaris": 61
+    },
+    "game_rendering_tested": false
+  },
+  "new_text_review": {
+    "status": "PASS",
+    "new_or_changed_english_keys": 271,
+    "missing_translations": [],
+    "technical_identifier_issues": [],
+    "formatting_issues": [],
+    "intentional_unchanged_values": [
+      [
+        "integrateddynamics",
+        "gui.integrateddynamics.battery.used",
+        "%s / %s"
+      ],
+      [
+        "iska_lib",
+        "gui.iska_lib.power.rf",
+        "RF"
+      ],
+      [
+        "iska_lib",
+        "gui.iska_lib.power.fe",
+        "FE"
+      ],
+      [
+        "iska_lib",
+        "gui.iska_lib.power.uf",
+        "UF"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.level_change.short",
+        "%s > %s"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.millibuckets",
+        "%s mB"
+      ],
+      [
+        "placebo",
+        "key.category.placebo.keys",
+        "Placebo"
+      ]
+    ],
+    "rich_json_components_checked": 0,
+    "manual_review": {
+      "language_entries_edited": 129,
+      "entries": [
+        [
+          "collective",
+          "collective.deathbackup.message.experienceloadedforyou"
+        ],
+        [
+          "collective",
+          "collective.deathbackup.message.loadexperiencewarning"
+        ],
+        [
+          "collective",
+          "collective.deathbackup.message.noexperience"
+        ],
+        [
+          "collective",
+          "collective.deathbackup.message.successfullyloadedexperience"
+        ],
+        [
+          "collective",
+          "collective.deathbackup.message.successfullyloadedexperienceof"
+        ],
+        [
+          "collective",
+          "collective.deathbackup.message.usageloadxp"
+        ],
+        [
+          "ftb",
+          "ftb.tooltip.infinity_cell.convert"
+        ],
+        [
+          "ftb",
+          "ftb.tooltip.infinity_drive.block_only"
+        ],
+        [
+          "ftb",
+          "item.ftb.infinity_kivi_drive"
+        ],
+        [
+          "ftb",
+          "item.ftb.infinity_sky_stone_drive"
+        ],
+        [
+          "ftbultimine",
+          "ftbultimine.client_settings.general.double_tap_window_ms"
+        ],
+        [
+          "ftbultimine",
+          "ftbultimine.client_settings.general.double_tap_window_ms.tooltip"
+        ],
+        [
+          "ftbultimine",
+          "ftbultimine.server_settings.costs_limits.limit_to_world_border"
+        ],
+        [
+          "ftbultimine",
+          "ftbultimine.server_settings.costs_limits.limit_to_world_border.tooltip"
+        ],
+        [
+          "ftbultimine",
+          "ftbultimine.server_settings.features.right_click_planting"
+        ],
+        [
+          "ftbultimine",
+          "ftbultimine.server_settings.features.right_click_planting.tooltip"
+        ],
+        [
+          "ftbultimine",
+          "key.category.ftbultimine.shapes"
+        ],
+        [
+          "ftbultimine",
+          "key.ftbultimine.shapes.select_shape.ftbultimine.escape_tunnel"
+        ],
+        [
+          "ftbultimine",
+          "key.ftbultimine.shapes.select_shape.ftbultimine.shapeless"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_andesite_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_basalt_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_blackstone_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_cobbled_deepslate_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_deepslate_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_diorite_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_end_stone_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_granite_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_netherrack_drive"
+        ],
+        [
+          "infinitystorage",
+          "item.infinitystorage.infinity_soul_sand_drive"
+        ],
+        [
+          "infinitystorage",
+          "screen.infinitystorage.configure_outputs"
+        ],
+        [
+          "infinitystorage",
+          "tooltip.infinitystorage.configure_outputs"
+        ],
+        [
+          "integrateddynamics",
+          "gui.integrateddynamics.battery.absorb.does_not_fit"
+        ],
+        [
+          "integrateddynamics",
+          "gui.integrateddynamics.battery.absorb.in_use"
+        ],
+        [
+          "integrateddynamics",
+          "gui.integrateddynamics.battery.absorb.info"
+        ],
+        [
+          "integrateddynamics",
+          "gui.integrateddynamics.battery.absorb.invalid"
+        ],
+        [
+          "integrateddynamics",
+          "gui.integrateddynamics.battery.infinite"
+        ],
+        [
+          "integrateddynamics",
+          "gui.integrateddynamics.battery.priority.info"
+        ],
+        [
+          "integrateddynamics",
+          "info_book.integrateddynamics.manual.machines.energy_battery.text5"
+        ],
+        [
+          "iska_lib",
+          "gui.iska_lib.power.uf"
+        ],
+        [
+          "iska_lib",
+          "subtitles.iska_lib.crusher_work"
+        ],
+        [
+          "iska_lib",
+          "subtitles.iska_lib.induction_machines"
+        ],
+        [
+          "iska_lib",
+          "subtitles.iska_lib.press_work"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.astra.derail"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.picker.tip_end_portal_warn"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.picker.tip_nether_portal_warn"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.card_finish_end_portal"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.card_finish_nether_portal"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.rs.loop_banner"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.howto_manual_2"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.howto_pnp_bh_1"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.howto_pnp_craft_1"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.howto_pnp_craft_2"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.howto_pnp_portal_1"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.howto_pnp_portal_2"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.howto_pnp_speed_1"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.rs_guide_btn"
+        ],
+        [
+          "just_enough_oritech",
+          "gui.just_enough_oritech.accel.simple.slot_out_tip"
+        ],
+        [
+          "malisisdoorsreborn",
+          "block.malisisdoorsreborn.access_keypad"
+        ],
+        [
+          "malisisdoorsreborn",
+          "item.malisisdoorsreborn.access_keypad"
+        ],
+        [
+          "malisisdoorsreborn",
+          "message.malisisdoorsreborn.access_keypad.owner_only"
+        ],
+        [
+          "malisisdoorsreborn",
+          "tooltip.malisisdoorsreborn.access_keypad"
+        ],
+        [
+          "malisisdoorsreborn",
+          "tooltip.malisisdoorsreborn.hbm_vertical_blast_door"
+        ],
+        [
+          "malisisdoorsreborn",
+          "tooltip.malisisdoorsreborn.hbm_vertical_blast_door.skin.red_hazard"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.conditional_link.description"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.conditional_link.name"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.conditional_link.page1.text"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.link.invalid_link.text"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.missing_mod_entry.description"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.missing_mod_entry.name"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.missing_mod_entry.page1.text"
+        ],
+        [
+          "modonomicon",
+          "book.modonomicon.demo.formatting.missing_mod_entry.page1.title"
+        ],
+        [
+          "nautec",
+          "block.nautec.experience_algae_fluid"
+        ],
+        [
+          "nautec",
+          "block.nautec.experience_distributor"
+        ],
+        [
+          "nautec",
+          "block.nautec.nautechnical_distributor"
+        ],
+        [
+          "nautec",
+          "fluid_type.nautec.experience_algae"
+        ],
+        [
+          "nautec",
+          "item.nautec.aquarine_steel_wrench"
+        ],
+        [
+          "nautec",
+          "item.nautec.experience_algae_bucket"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.blacklist"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.blacklist.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.cycle.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.filter.cycle"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.filter.empty"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.filter.right_click"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.filter.toggle"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.power"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.power_source"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.power_use"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.release.not_empty"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.filtered.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.full"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.full.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.no_mob"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.no_mob.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.no_power"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.no_power.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.running"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.status.running.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.whitelist.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.xp.desc"
+        ],
+        [
+          "nautec",
+          "nautec.confined_spawner.xp.drain"
+        ],
+        [
+          "nautec",
+          "nautec.distributor.empty.hint"
+        ],
+        [
+          "nautec",
+          "nautec.distributor.link.full"
+        ],
+        [
+          "nautec",
+          "nautec.distributor.link.hint"
+        ],
+        [
+          "nautec",
+          "nautec.distributor.link.hint.title"
+        ],
+        [
+          "nautec",
+          "nautec.distributor.link.invalid"
+        ],
+        [
+          "nautec",
+          "nautec.distributor.link.missing"
+        ],
+        [
+          "nautec",
+          "nautec.distributor.link.too_far"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.empty.hint"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.level"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.link.hint"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.link.missing"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.link.table"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.link.table.tooltip"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.links"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.store"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.unlinked"
+        ],
+        [
+          "nautec",
+          "nautec.experience_distributor.you"
+        ],
+        [
+          "nautec",
+          "nautec.jade.confined_spawner.running"
+        ],
+        [
+          "neovitae",
+          "block.neovitae.revenant_plating_block"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.dungeons.demon_drops.revenant_blocks.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.spiritus.lex_vitae.modes.text"
+        ],
+        [
+          "neovitae",
+          "book.neovitae.guide.tabula_vitae.anointments.intro.text"
+        ],
+        [
+          "neovitae",
+          "tooltip.neovitae.lexVitae.desc"
+        ],
+        [
+          "neovitae",
+          "tooltip.neovitae.revenant_plate_block"
+        ],
+        [
+          "neovitae",
+          "tooltip.neovitae.revenant_plating_block"
+        ],
+        [
+          "placebo",
+          "key.category.placebo.keys"
+        ],
+        [
+          "trainingdummy",
+          "trainingdummy.command.scoreboard.local.not_found"
+        ],
+        [
+          "trainingdummy",
+          "trainingdummy.command.scoreboard.local.remove"
+        ],
+        [
+          "trainingdummy",
+          "trainingdummy.command.scoreboard.local.reset"
+        ]
+      ],
+      "scope": "Reviewed all 271 new/changed English keys, including upstream Russian translations. Corrected terminology, meaning, controls and Markdown title delimiters. Full inherited translation not reproofread. Also corrected inherited NauTec item names and status messages directly used by the four revised guides."
+    }
+  },
+  "manual_language_review": {
+    "language_entries_edited": 129,
+    "entries": [
+      [
+        "collective",
+        "collective.deathbackup.message.experienceloadedforyou"
+      ],
+      [
+        "collective",
+        "collective.deathbackup.message.loadexperiencewarning"
+      ],
+      [
+        "collective",
+        "collective.deathbackup.message.noexperience"
+      ],
+      [
+        "collective",
+        "collective.deathbackup.message.successfullyloadedexperience"
+      ],
+      [
+        "collective",
+        "collective.deathbackup.message.successfullyloadedexperienceof"
+      ],
+      [
+        "collective",
+        "collective.deathbackup.message.usageloadxp"
+      ],
+      [
+        "ftb",
+        "ftb.tooltip.infinity_cell.convert"
+      ],
+      [
+        "ftb",
+        "ftb.tooltip.infinity_drive.block_only"
+      ],
+      [
+        "ftb",
+        "item.ftb.infinity_kivi_drive"
+      ],
+      [
+        "ftb",
+        "item.ftb.infinity_sky_stone_drive"
+      ],
+      [
+        "ftbultimine",
+        "ftbultimine.client_settings.general.double_tap_window_ms"
+      ],
+      [
+        "ftbultimine",
+        "ftbultimine.client_settings.general.double_tap_window_ms.tooltip"
+      ],
+      [
+        "ftbultimine",
+        "ftbultimine.server_settings.costs_limits.limit_to_world_border"
+      ],
+      [
+        "ftbultimine",
+        "ftbultimine.server_settings.costs_limits.limit_to_world_border.tooltip"
+      ],
+      [
+        "ftbultimine",
+        "ftbultimine.server_settings.features.right_click_planting"
+      ],
+      [
+        "ftbultimine",
+        "ftbultimine.server_settings.features.right_click_planting.tooltip"
+      ],
+      [
+        "ftbultimine",
+        "key.category.ftbultimine.shapes"
+      ],
+      [
+        "ftbultimine",
+        "key.ftbultimine.shapes.select_shape.ftbultimine.escape_tunnel"
+      ],
+      [
+        "ftbultimine",
+        "key.ftbultimine.shapes.select_shape.ftbultimine.shapeless"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_andesite_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_basalt_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_blackstone_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_cobbled_deepslate_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_deepslate_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_diorite_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_end_stone_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_granite_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_netherrack_drive"
+      ],
+      [
+        "infinitystorage",
+        "item.infinitystorage.infinity_soul_sand_drive"
+      ],
+      [
+        "infinitystorage",
+        "screen.infinitystorage.configure_outputs"
+      ],
+      [
+        "infinitystorage",
+        "tooltip.infinitystorage.configure_outputs"
+      ],
+      [
+        "integrateddynamics",
+        "gui.integrateddynamics.battery.absorb.does_not_fit"
+      ],
+      [
+        "integrateddynamics",
+        "gui.integrateddynamics.battery.absorb.in_use"
+      ],
+      [
+        "integrateddynamics",
+        "gui.integrateddynamics.battery.absorb.info"
+      ],
+      [
+        "integrateddynamics",
+        "gui.integrateddynamics.battery.absorb.invalid"
+      ],
+      [
+        "integrateddynamics",
+        "gui.integrateddynamics.battery.infinite"
+      ],
+      [
+        "integrateddynamics",
+        "gui.integrateddynamics.battery.priority.info"
+      ],
+      [
+        "integrateddynamics",
+        "info_book.integrateddynamics.manual.machines.energy_battery.text5"
+      ],
+      [
+        "iska_lib",
+        "gui.iska_lib.power.uf"
+      ],
+      [
+        "iska_lib",
+        "subtitles.iska_lib.crusher_work"
+      ],
+      [
+        "iska_lib",
+        "subtitles.iska_lib.induction_machines"
+      ],
+      [
+        "iska_lib",
+        "subtitles.iska_lib.press_work"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.astra.derail"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.picker.tip_end_portal_warn"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.picker.tip_nether_portal_warn"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.card_finish_end_portal"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.card_finish_nether_portal"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.rs.loop_banner"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.howto_manual_2"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.howto_pnp_bh_1"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.howto_pnp_craft_1"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.howto_pnp_craft_2"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.howto_pnp_portal_1"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.howto_pnp_portal_2"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.howto_pnp_speed_1"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.rs_guide_btn"
+      ],
+      [
+        "just_enough_oritech",
+        "gui.just_enough_oritech.accel.simple.slot_out_tip"
+      ],
+      [
+        "malisisdoorsreborn",
+        "block.malisisdoorsreborn.access_keypad"
+      ],
+      [
+        "malisisdoorsreborn",
+        "item.malisisdoorsreborn.access_keypad"
+      ],
+      [
+        "malisisdoorsreborn",
+        "message.malisisdoorsreborn.access_keypad.owner_only"
+      ],
+      [
+        "malisisdoorsreborn",
+        "tooltip.malisisdoorsreborn.access_keypad"
+      ],
+      [
+        "malisisdoorsreborn",
+        "tooltip.malisisdoorsreborn.hbm_vertical_blast_door"
+      ],
+      [
+        "malisisdoorsreborn",
+        "tooltip.malisisdoorsreborn.hbm_vertical_blast_door.skin.red_hazard"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.conditional_link.description"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.conditional_link.name"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.conditional_link.page1.text"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.link.invalid_link.text"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.missing_mod_entry.description"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.missing_mod_entry.name"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.missing_mod_entry.page1.text"
+      ],
+      [
+        "modonomicon",
+        "book.modonomicon.demo.formatting.missing_mod_entry.page1.title"
+      ],
+      [
+        "nautec",
+        "block.nautec.experience_algae_fluid"
+      ],
+      [
+        "nautec",
+        "block.nautec.experience_distributor"
+      ],
+      [
+        "nautec",
+        "block.nautec.nautechnical_distributor"
+      ],
+      [
+        "nautec",
+        "fluid_type.nautec.experience_algae"
+      ],
+      [
+        "nautec",
+        "item.nautec.aquarine_steel_wrench"
+      ],
+      [
+        "nautec",
+        "item.nautec.experience_algae_bucket"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.blacklist"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.blacklist.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.cycle.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.filter.cycle"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.filter.empty"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.filter.right_click"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.filter.toggle"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.power"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.power_source"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.power_use"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.release.not_empty"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.filtered.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.full"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.full.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.no_mob"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.no_mob.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.no_power"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.no_power.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.running"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.status.running.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.whitelist.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.xp.desc"
+      ],
+      [
+        "nautec",
+        "nautec.confined_spawner.xp.drain"
+      ],
+      [
+        "nautec",
+        "nautec.distributor.empty.hint"
+      ],
+      [
+        "nautec",
+        "nautec.distributor.link.full"
+      ],
+      [
+        "nautec",
+        "nautec.distributor.link.hint"
+      ],
+      [
+        "nautec",
+        "nautec.distributor.link.hint.title"
+      ],
+      [
+        "nautec",
+        "nautec.distributor.link.invalid"
+      ],
+      [
+        "nautec",
+        "nautec.distributor.link.missing"
+      ],
+      [
+        "nautec",
+        "nautec.distributor.link.too_far"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.empty.hint"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.level"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.link.hint"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.link.missing"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.link.table"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.link.table.tooltip"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.links"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.store"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.unlinked"
+      ],
+      [
+        "nautec",
+        "nautec.experience_distributor.you"
+      ],
+      [
+        "nautec",
+        "nautec.jade.confined_spawner.running"
+      ],
+      [
+        "neovitae",
+        "block.neovitae.revenant_plating_block"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.dungeons.demon_drops.revenant_blocks.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.spiritus.lex_vitae.modes.text"
+      ],
+      [
+        "neovitae",
+        "book.neovitae.guide.tabula_vitae.anointments.intro.text"
+      ],
+      [
+        "neovitae",
+        "tooltip.neovitae.lexVitae.desc"
+      ],
+      [
+        "neovitae",
+        "tooltip.neovitae.revenant_plate_block"
+      ],
+      [
+        "neovitae",
+        "tooltip.neovitae.revenant_plating_block"
+      ],
+      [
+        "placebo",
+        "key.category.placebo.keys"
+      ],
+      [
+        "trainingdummy",
+        "trainingdummy.command.scoreboard.local.not_found"
+      ],
+      [
+        "trainingdummy",
+        "trainingdummy.command.scoreboard.local.remove"
+      ],
+      [
+        "trainingdummy",
+        "trainingdummy.command.scoreboard.local.reset"
+      ]
+    ],
+    "scope": "Reviewed all 271 new/changed English keys, including upstream Russian translations. Corrected terminology, meaning, controls and Markdown title delimiters. Full inherited translation not reproofread. Also corrected inherited NauTec item names and status messages directly used by the four revised guides."
+  },
+  "all_modified_language": {
+    "status": "PASS",
+    "checked": 184,
+    "issues": [],
+    "custom_parameter_issues": []
+  },
+  "installer": {
+    "status": "PASS",
+    "checks": 240,
+    "cases": [
+      {
+        "target": "fresh-client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "fresh-server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "upgrade-r4-and-mod",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "wrong-version",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "custom-russian",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "modified-dependency",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "traversal",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "corrupt-payload",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Rollback",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "damaged-backup",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Client",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.1.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.2.1-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.3.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.4.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.5.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.6.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.7.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.8.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Verify",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "direct-1.9.0-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Install",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "nested-all-Server",
+        "action": "Rollback",
+        "expected_success": true,
+        "pass": true
+      },
+      {
+        "target": "wrong-prism-loader",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      },
+      {
+        "target": "wrong-prism-minecraft",
+        "action": "Install",
+        "expected_success": false,
+        "pass": true
+      }
+    ],
+    "payload_sha256": "7020701d95879492865c094d79cd55db76a1a4f749a233ce6b63d0a7cabc11d3",
+    "world_sentinel_preserved": true,
+    "legacy_files_restored_byte_identically": true,
+    "direct_upgrade_versions": [
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.4.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "1.9.0"
+    ],
+    "full_nested_rollback_chain": true,
+    "windows_powershell": "5.1",
+    "real_game_directories_modified": false
+  },
+  "server": {
+    "install": {
+      "mode": "install",
+      "ready": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 141,
+      "integration_pass": true,
+      "quest_config_byte_unchanged": false,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": "7020701d95879492865c094d79cd55db76a1a4f749a233ce6b63d0a7cabc11d3",
+      "builtin_client_pack_api_tested": true
+    },
+    "uninstall": {
+      "mode": "uninstall",
+      "ready": true,
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 108,
+      "integration_pass": true,
+      "quest_config_byte_unchanged": false,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": null,
+      "builtin_client_pack_api_tested": false
+    },
+    "incompatible": {
+      "mode": "incompatible",
+      "ready": false,
+      "exit_code": 1,
+      "timed_out": false,
+      "seconds": 40,
+      "integration_pass": false,
+      "quest_config_byte_unchanged": true,
+      "quest_config_semantic_unchanged": true,
+      "no_legacy_russian_files": true,
+      "no_kubejs_wiki_patch": true,
+      "test_world_only": true,
+      "client_rendering_tested": false,
+      "jar_sha256": "7020701d95879492865c094d79cd55db76a1a4f749a233ce6b63d0a7cabc11d3",
+      "builtin_client_pack_api_tested": false,
+      "compatibility_rejected": true
+    }
+  },
+  "error_loggers_with_without_localization": {
+    "install": {
+      "[minecraft/SimpleJsonResourceReloadListener": 14,
+      "[co.wd.se.pr.AbstractProcessor/": 5,
+      "[minecraft/RecipeManager": 7,
+      "[ne.ne.ne.re.DataMapLoader/": 1
+    },
+    "uninstall": {
+      "[minecraft/SimpleJsonResourceReloadListener": 14,
+      "[minecraft/RecipeManager": 7,
+      "[co.wd.se.pr.AbstractProcessor/": 5,
+      "[ne.ne.ne.re.DataMapLoader/": 1
+    }
+  },
+  "client_rendering_tested": false,
+  "production_game_folders_modified": false
+}

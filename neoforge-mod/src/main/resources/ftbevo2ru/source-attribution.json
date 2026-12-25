@@ -147,7 +147,7 @@
     ]
   },
   {
-    "jar": "animal_pen-neoforge-26.1-2.6.0.jar",
+    "jar": "animal_pen-neoforge-26.1-2.6.1.jar",
     "namespaces": [
       "animal_pen"
     ],
@@ -212,7 +212,7 @@
     ]
   },
   {
-    "jar": "animusnv-26.1.2-5.2.22.jar",
+    "jar": "animusnv-26.1.2-5.2.23.jar",
     "namespaces": [
       "animusnv"
     ],
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "jar": "Apotheosis-26.1.2-9.1.0.jar",
+    "jar": "Apotheosis-26.1.2-9.2.0.jar",
     "namespaces": [
       "apotheosis"
     ],
@@ -357,7 +357,7 @@
     ]
   },
   {
-    "jar": "appliedenergistics2-26.1.15-beta.jar",
+    "jar": "appliedenergistics2-26.1.16-beta.jar",
     "namespaces": [
       "ae2"
     ],
@@ -748,7 +748,7 @@
     ]
   },
   {
-    "jar": "collective-26.1.2-9.2.jar",
+    "jar": "collective-26.1.2-9.7.jar",
     "namespaces": [
       "collective"
     ],
@@ -813,7 +813,7 @@
     ]
   },
   {
-    "jar": "commoncapabilities-26.1.2-neoforge-2.11.8.jar",
+    "jar": "commoncapabilities-26.1.2-neoforge-2.12.1.jar",
     "namespaces": [
       "commoncapabilities"
     ],
@@ -1008,7 +1008,7 @@
     ]
   },
   {
-    "jar": "cyclopscore-26.1.2-neoforge-1.31.8.jar",
+    "jar": "cyclopscore-26.1.2-neoforge-1.31.9.jar",
     "namespaces": [
       "cyclopscore"
     ],
@@ -1335,7 +1335,7 @@
     ]
   },
   {
-    "jar": "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
+    "jar": "EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar",
     "namespaces": [
       "euphoria_patcher"
     ],
@@ -1645,7 +1645,7 @@
     ]
   },
   {
-    "jar": "ftb-evolution-companion-26.1.2.36.jar",
+    "jar": "ftb-evolution-companion-26.1.2.38.jar",
     "namespaces": [
       "ftb",
       "ftbevolutioncompanion"
@@ -1750,7 +1750,7 @@
     ]
   },
   {
-    "jar": "ftb-ultimine-neoforge-26.1.2.7.jar",
+    "jar": "ftb-ultimine-neoforge-26.1.2.8.jar",
     "namespaces": [
       "ftbultimine"
     ],
@@ -2075,19 +2075,6 @@
     ]
   },
   {
-    "jar": "industrial-foregoing-souls-26.1.2-1.10.7.jar",
-    "namespaces": [
-      "industrialforegoingsouls"
-    ],
-    "license": "MIT",
-    "mods": [
-      {
-        "name": "Industrial Foregoing Souls",
-        "authors": "Buuz135, Rid"
-      }
-    ]
-  },
-  {
     "jar": "industrialforegoing-26.1.2-3.7.5.jar",
     "namespaces": [
       "industrialforegoing",
@@ -2102,7 +2089,7 @@
     ]
   },
   {
-    "jar": "infinitystorage-26.1.2-2.0.4.jar",
+    "jar": "infinitystorage-26.1.2-2.1.0.jar",
     "namespaces": [
       "infinitystorage"
     ],
@@ -2115,7 +2102,7 @@
     ]
   },
   {
-    "jar": "integrateddynamics-26.1.2-neoforge-1.37.3.jar",
+    "jar": "integrateddynamics-26.1.2-neoforge-1.38.0.jar",
     "namespaces": [
       "integrateddynamics",
       "integrateddynamicscompat"
@@ -2146,7 +2133,7 @@
     ]
   },
   {
-    "jar": "integratedterminals-26.1.2-neoforge-1.11.4.jar",
+    "jar": "integratedterminals-26.1.2-neoforge-1.11.5.jar",
     "namespaces": [
       "cyclopscore",
       "integratedterminals",
@@ -2165,7 +2152,7 @@
     ]
   },
   {
-    "jar": "integratedtunnels-26.1.2-neoforge-1.13.4.jar",
+    "jar": "integratedtunnels-26.1.2-neoforge-1.13.5.jar",
     "namespaces": [
       "integratedtunnels"
     ],
@@ -2260,7 +2247,7 @@
     ]
   },
   {
-    "jar": "irons_jewelry-26.1.2-2.0.2.1.jar",
+    "jar": "irons_jewelry-26.1.2-2.0.3.jar",
     "namespaces": [
       "irons_jewelry"
     ],
@@ -2286,7 +2273,7 @@
     ]
   },
   {
-    "jar": "iska_lib-1.14.0.2.0-neoforge-26.1.2.jar",
+    "jar": "iska_lib-1.15.0.0.0-neoforge-26.1.2.jar",
     "namespaces": [
       "iska_lib"
     ],
@@ -2299,7 +2286,7 @@
     ]
   },
   {
-    "jar": "itemcollectors-1.1.12a-neoforge-mc26.1.jar",
+    "jar": "itemcollectors-1.1.13-neoforge-mc26.1.jar",
     "namespaces": [
       "itemcollectors"
     ],
@@ -2403,7 +2390,7 @@
     ]
   },
   {
-    "jar": "just_enough_oritech-1.1.0.jar",
+    "jar": "just_enough_oritech-1.1.1.jar",
     "namespaces": [
       "just_enough_oritech"
     ],
@@ -2456,7 +2443,7 @@
     ]
   },
   {
-    "jar": "justenoughcraftingtables-neoforge-26.1.2-1.0.3.jar",
+    "jar": "justenoughcraftingtables-neoforge-26.1.2-1.0.4.jar",
     "namespaces": [
       "justenoughcraftingtables"
     ],
@@ -2678,7 +2665,7 @@
     ]
   },
   {
-    "jar": "malisisdoorsreborn-neoforge-26.1.2-1.0.20.jar",
+    "jar": "malisisdoorsreborn-neoforge-26.1.2-1.0.21.jar",
     "namespaces": [
       "malisisdoorsreborn"
     ],
@@ -2913,7 +2900,7 @@
     ]
   },
   {
-    "jar": "modonomicon-26.1.2-neoforge-2.25.1.jar",
+    "jar": "modonomicon-26.1.2-neoforge-2.27.0.jar",
     "namespaces": [
       "modonomicon"
     ],
@@ -3043,7 +3030,7 @@
     ]
   },
   {
-    "jar": "mutantmonsters-v26.1.4-mc26.1.x-neoforge.jar",
+    "jar": "mutantmonsters-v26.1.5-mc26.1.x-neoforge.jar",
     "namespaces": [
       "mutantmonsters"
     ],
@@ -3123,7 +3110,7 @@
     ]
   },
   {
-    "jar": "nautec-26.1.2-NeoForge-2.0.35.jar",
+    "jar": "nautec-26.1.2-NeoForge-2.0.36.jar",
     "namespaces": [
       "nautec"
     ],
@@ -3149,7 +3136,7 @@
     ]
   },
   {
-    "jar": "neovitae-26.1.2-1.1.57.jar",
+    "jar": "neovitae-26.1.2-1.1.60.jar",
     "namespaces": [
       "neovitae"
     ],
@@ -3306,7 +3293,7 @@
     ]
   },
   {
-    "jar": "pipe_connector-neoforge-0.6.12.jar",
+    "jar": "pipe_connector-neoforge-0.6.13.jar",
     "namespaces": [
       "pipe_connector"
     ],
@@ -3345,7 +3332,7 @@
     ]
   },
   {
-    "jar": "Placebo-26.1.2-10.0.2.jar",
+    "jar": "Placebo-26.1.2-10.0.3.jar",
     "namespaces": [
       "placebo"
     ],
@@ -3620,7 +3607,7 @@
     ]
   },
   {
-    "jar": "reliquary-26.1.2-2.0.102.1602.jar",
+    "jar": "reliquary-26.1.2-2.0.103.1620.jar",
     "namespaces": [
       "reliquary"
     ],
@@ -3698,7 +3685,7 @@
     ]
   },
   {
-    "jar": "rftoolsbuilder-26.1.2-8.0.3.jar",
+    "jar": "rftoolsbuilder-26.1.2-8.0.4.jar",
     "namespaces": [
       "rftoolsbase",
       "rftoolsbuilder"
@@ -3908,7 +3895,7 @@
     ]
   },
   {
-    "jar": "sophisticatedbackpacks-26.1.2-3.26.28.2290.jar",
+    "jar": "sophisticatedbackpacks-26.1.2-3.26.29.2300.jar",
     "namespaces": [
       "sophisticatedbackpacks"
     ],
@@ -3921,7 +3908,7 @@
     ]
   },
   {
-    "jar": "sophisticatedcore-26.1.2-1.5.52.2540.jar",
+    "jar": "sophisticatedcore-26.1.2-1.5.53.2545.jar",
     "namespaces": [
       "sophisticatedcore"
     ],
@@ -3960,7 +3947,7 @@
     ]
   },
   {
-    "jar": "sophisticatedstorage-26.1.2-1.5.142.2281.jar",
+    "jar": "sophisticatedstorage-26.1.2-1.5.146.2286.jar",
     "namespaces": [
       "sophisticatedstorage"
     ],
@@ -3973,7 +3960,7 @@
     ]
   },
   {
-    "jar": "sophisticatedstorageinmotion-26.1.2-0.10.41.415.jar",
+    "jar": "sophisticatedstorageinmotion-26.1.2-0.10.42.424.jar",
     "namespaces": [
       "sophisticatedstorageinmotion"
     ],
@@ -4064,7 +4051,7 @@
     ]
   },
   {
-    "jar": "supermartijn642corelib-1.1.28.1-neoforge-mc26.1.jar",
+    "jar": "supermartijn642corelib-1.1.29-neoforge-mc26.1.jar",
     "namespaces": [
       "supermartijn642corelib"
     ],
@@ -4142,7 +4129,7 @@
     ]
   },
   {
-    "jar": "tiab-neoforge-8.0.0.jar",
+    "jar": "tiab-neoforge-8.0.2.jar",
     "namespaces": [
       "tiab"
     ],
@@ -4194,7 +4181,7 @@
     ]
   },
   {
-    "jar": "trainingdummy-1.12.0-mc26.1.2.jar",
+    "jar": "trainingdummy-1.13.0-mc26.1.2.jar",
     "namespaces": [
       "trainingdummy"
     ],
@@ -4202,7 +4189,7 @@
     "mods": [
       {
         "name": "Training Dummy",
-        "authors": "Not declared"
+        "authors": "Topiinho"
       }
     ]
   },

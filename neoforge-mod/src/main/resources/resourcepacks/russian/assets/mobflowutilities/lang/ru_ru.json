@@ -178,6 +178,7 @@
   "menu.mobflowutilities.genesis_infuser": "Генезис Инфузер",
   "tooltip.mobflowutilities.fan.wireframe_toggle": "Показать/скрыть зону нажатия",
   "tooltip.mobflowutilities.requires_redstone": "Для работы нужен сигнал редстоуна",
+  "tooltip.mobflowutilities.block_spawn": "Не блокирует появление при размещении на Темной грязи или Мерцающей траве.",
   "message.mobflowutilities.tank.full": "Бак полон",
   "message.mobflowutilities.tank.empty": "Танк пуст",
   "message.mobflowutilities.fan.pushing": "Вентилятор переключён на отталкивание",
@@ -187,6 +188,5 @@
   "item.mobflowutilities.pad_wrench.error.controller_missing": "Выбранный контроллер больше не существует",
   "item.mobflowutilities.pad_wrench.error.invalid": "Неверная цель ссылки",
   "item.mobflowutilities.pad_wrench.multi.skipped_far": "%s контактные площадки пропущены: слишком далеко (максимум %s блоков)",
-  "item.mobflowutilities.pad_wrench.multi.skipped_full": "%s пэд(ы) пропущены: контроллер заполнен",
-  "tooltip.mobflowutilities.block_spawn": "Не блокирует появление при размещении на Темной грязи или Мерцающей траве."
+  "item.mobflowutilities.pad_wrench.multi.skipped_full": "%s пэд(ы) пропущены: контроллер заполнен"
 }

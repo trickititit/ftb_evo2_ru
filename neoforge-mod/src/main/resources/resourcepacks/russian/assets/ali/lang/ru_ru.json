@@ -1,5 +1,8 @@
 {
+  "ali.description.average": "Среднее: %s",
   "ali.description.chance": "Шанс: %s",
+  "ali.description.chance_per_item": "Шанс за предмет: %s",
+  "ali.description.chance_per_roll": "Шанс за бросок: %s",
   "ali.description.configured_loot": "Добыча задана для моба в настройках",
   "ali.description.count": "Счет: %s",
   "ali.description.plugin_loot": "Добыча задана для моба другим модом",
@@ -815,8 +818,5 @@
   "emi.category.ali.sniffer_digging": "Нюхач копает",
   "emi.category.ali.trade_loot": "Торговая добыча",
   "emi.category.ali.trial_chambers": "Судебные камеры",
-  "emi.category.ali.turtle_grow": "Черепаха растет",
-  "ali.description.average": "Среднее: %s",
-  "ali.description.chance_per_item": "Шанс за предмет: %s",
-  "ali.description.chance_per_roll": "Шанс за бросок: %s"
+  "emi.category.ali.turtle_grow": "Черепаха растет"
 }

@@ -4,6 +4,7 @@
   "fancymenu.actions.blocks.if": "ЕСЛИ (%s)",
   "fancymenu.actions.blocks.while": "ПОКА (%s)",
   "fancymenu.actions.blocks.for_each": "ЗА КАЖДУЮ ВХОД В (%s)",
+  "fancymenu.actions.openlink.desc": "Открывает ссылку в браузере по умолчанию. Поддерживаются веб-ссылки, начинающиеся с 'http://' или 'https://' и почтовые ссылки с префиксом 'mailto:'.",
   "fancymenu.actions.openlink.desc.value": "URL-адрес",
   "fancymenu.actions.script_editor.shortcuts.a": "A",
   "fancymenu.backgrounds.browser.url": "URL-адрес",
@@ -60,6 +61,5 @@
   "fancymenu.actions.variables.set_list.summary.json_array": "%1$s ← %2$s",
   "fancymenu.actions.variables.arrange_list.summary": "%1$s: %2$s",
   "fancymenu.profiles.version": "v%s",
-  "fancymenu.profiles.edit.url.hint": "https://…",
-  "fancymenu.actions.openlink.desc": "Открывает ссылку в браузере по умолчанию. Поддерживаются веб-ссылки, начинающиеся с 'http://' или 'https://' и почтовые ссылки с префиксом 'mailto:'."
+  "fancymenu.profiles.edit.url.hint": "https://…"
 }

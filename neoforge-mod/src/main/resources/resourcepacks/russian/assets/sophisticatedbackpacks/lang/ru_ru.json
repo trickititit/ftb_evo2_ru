@@ -1,6 +1,7 @@
 {
   "itemGroup.sophisticatedbackpacks": "Sophisticated Backpacks",
   "key.category.sophisticatedbackpacks.main": "Sophisticated Backpacks",
+  "gui.sophisticatedbackpacks.upgrades.sleeping.tooltip": "Настройки обновления сна",
   "gui.sophisticatedbackpacks.upgrades.refill.target_slot.any": "A",
   "gui.sophisticatedbackpacks.upgrades.refill.target_slot.main_hand": "M",
   "gui.sophisticatedbackpacks.upgrades.refill.target_slot.off_hand": "O",
@@ -10,7 +11,6 @@
   "sophisticatedbackpacks.configuration.noConnectionBlocks.tooltip": "Формат: идентификатор_блока\nПример: refinedstorage:external_storage",
   "sophisticatedbackpacks.configuration.disallowedItems.tooltip": "Формат: item_id\nПример: minecraft:shulker_box",
   "sophisticatedbackpacks.configuration.maxUpgradesPerStorage.tooltip": "Формат: обновление_или_группа|макс_номер.\nПример: stack_upgrades|3",
-  "gui.sophisticatedbackpacks.upgrades.sleeping.tooltip": "Настройки обновления сна",
   "item.sophisticatedbackpacks.sleeping_upgrade": "Улучшение сна",
   "item.sophisticatedbackpacks.sleeping_upgrade.tooltip": "Добавляет спальный мешок в ваш рюкзак.\nПозволяет положить его на землю и спать в нем.",
   "jei.sophisticatedbackpacks.sleeping_upgrade.mixed_wool": "Смешанная шерсть дает цвет по умолчанию.",

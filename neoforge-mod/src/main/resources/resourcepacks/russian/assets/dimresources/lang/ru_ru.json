@@ -10,6 +10,7 @@
   "block.dimresources.dimensional_stone_stairs": "Пространственные каменные лестницы",
   "block.dimresources.dimensional_stone_wall": "Пространственная каменная стена",
   "block.dimresources.laser": "Межпространственный лазер",
+  "block.dimresources.planet_radar": "Планета Радар",
   "chat.dimresources.discovered_planet": "Открытая планета: %s",
   "item.dimresources.dimensional_shard": "Пространственный осколок",
   "item.dimresources.planet_locator": "Планета Локатор",
@@ -18,6 +19,5 @@
   "jei.dimresource.weight": "Вес: %s%%",
   "tooltip.dimresources.laser_level": "Минимальный лазерный уровень: %s",
   "tooltip.dimresources.planet": "Планета: %s",
-  "tooltip.dimresources.rf_per_tick": "RF За тик: %s",
-  "block.dimresources.planet_radar": "Планета Радар"
+  "tooltip.dimresources.rf_per_tick": "RF За тик: %s"
 }

@@ -7,8 +7,8 @@
   "ftblibrary.select_entity.neutrals": "Нейтральные мобы",
   "ftblibrary.select_entity.animals": "Животные",
   "ftblibrary.read_only": "только чтение",
+  "ftblibrary.gui.loading": "Загрузка...",
   "ftblibrary.client_settings.tooltips.entity_modname": "Показывать название мода при выборе изображения сущности",
   "ftblibrary.server_settings": "Настройки сервера",
-  "itemGroup.ftbsuite.creative_tab": "ФТБ Люкс",
-  "ftblibrary.gui.loading": "Загрузка..."
+  "itemGroup.ftbsuite.creative_tab": "ФТБ Люкс"
 }

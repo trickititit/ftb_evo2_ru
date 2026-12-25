@@ -31,10 +31,10 @@
   "sophisticatedcore.configuration.sortButtonsPosition": "Положение кнопок сортировки",
   "sophisticatedcore.configuration.playButtonSound": "Звук кнопки воспроизведения",
   "sophisticatedcore.configuration.mouseTweaksScrollEnabled": "Настройки мыши",
+  "sophisticatedcore.configuration.disabledItems": "Отключенные элементы мода",
+  "sophisticatedcore.configuration.disabledItems.tooltip": "Перечислите идентификаторы реестра элементов, которые можно отключить в рецептах и скрыть с творческих вкладок. Элементы, не включенные в список, остаются включенными.\nПример: sophisticatedbackpacks:smelting_upgrade",
   "sophisticatedcore.configuration.sortButtonsPosition.title_line_right": "Строка заголовка справа",
   "sophisticatedcore.configuration.sortButtonsPosition.below_upgrades": "Ниже обновлений",
   "sophisticatedcore.configuration.sortButtonsPosition.below_upgrade_tabs": "Ниже вкладок обновления",
-  "sophisticatedcore.configuration.sortButtonsPosition.hidden": "Скрытый",
-  "sophisticatedcore.configuration.disabledItems": "Отключенные элементы мода",
-  "sophisticatedcore.configuration.disabledItems.tooltip": "Перечислите идентификаторы реестра элементов, которые можно отключить в рецептах и скрыть с творческих вкладок. Элементы, не включенные в список, остаются включенными.\nПример: sophisticatedbackpacks:smelting_upgrade"
+  "sophisticatedcore.configuration.sortButtonsPosition.hidden": "Скрытый"
 }

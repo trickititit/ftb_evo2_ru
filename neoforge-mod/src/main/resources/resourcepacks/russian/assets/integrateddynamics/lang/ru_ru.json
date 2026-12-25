@@ -359,5 +359,19 @@
   "info_book.integrateddynamics.manual.logic_programming.expressions.text3": "Кнопка со стрелкой справа вверху &lлогического программатора&r открывает панель с текстовым представлением выражения. Его можно редактировать напрямую.",
   "info_book.integrateddynamics.manual.logic_programming.expressions.text4": "Кнопка &l+ Параметр&r под заголовком добавляет &lпараметр&r в выражение. Перетащите его в ячейку, чтобы использовать в операторе. Выбрав параметр, введите новое имя; стрелки меняют его тип, а ПКМ удаляет его. Выражение хотя бы с одним параметром создаёт &2оператор&0. Например, его можно использовать как &oPredicate&r в &oFilter&r или передать в &oApply&r, &oMap&r и &oReduce&r. Выражение &o(item: Item) => item.nbt().size() > 3&r — это &oPredicate&r, принимающий только предметы с более чем тремя тегами NBT.",
   "info_book.integrateddynamics.manual.logic_programming.expressions.text5": "Опытные пользователи могут вводить выражения напрямую и переносить их между мирами и игроками через копирование текста. Операторы можно вызывать как методы значений, например &o(item: Item) => item.size() > 3&r. Явный тип параметра помогает выбрать нужный оператор, если несколько имеют одинаковое имя. На другие карточки можно ссылаться по ID или метке синтаксисом &o#5&r. Простые значения записываются как &o\"text\"&r, &o5&r, &o5L&r, &o1.5&r, &otrue&r и &o[1, 2]&r. Для сложных значений нужно указать тип, например &o@Item{id: \"minecraft:diamond\"}&r.",
-  "info_book.integrateddynamics.manual.diagnostics.text3": "При нажатии на ссылку, отображаемую после выполнения команды, откроется ваш веб-браузер и отобразится таблица, содержащая все сети и их элементы. Вы можете нажать на любую строку, чтобы выделить их в мире, или нажать кнопку &lТелепорт&r, чтобы телепортировать к ним вашего игрока."
+  "info_book.integrateddynamics.manual.diagnostics.text3": "При нажатии на ссылку, отображаемую после выполнения команды, откроется ваш веб-браузер и отобразится таблица, содержащая все сети и их элементы. Вы можете нажать на любую строку, чтобы выделить их в мире, или нажать кнопку &lТелепорт&r, чтобы телепортировать к ним вашего игрока.",
+  "gui.integrateddynamics.battery.used": "%s / %s",
+  "gui.integrateddynamics.battery.infinite": "Бесконечно",
+  "gui.integrateddynamics.battery.priority": "Приоритет",
+  "gui.integrateddynamics.battery.priority.info": "Сначала используются батареи с более высоким приоритетом.",
+  "gui.integrateddynamics.battery.channel": "Канал",
+  "gui.integrateddynamics.battery.channel.info": "Сетевой канал этой батареи.",
+  "gui.integrateddynamics.battery.absorb": "Поглощать",
+  "gui.integrateddynamics.battery.absorb.info": "Вставьте батареи, чтобы поглотить их энергию и ёмкость.",
+  "gui.integrateddynamics.battery.absorb.max_capacity": "Достигнута максимальная емкость",
+  "gui.integrateddynamics.battery.absorb.does_not_fit": "Недостаточно места для содержимого",
+  "gui.integrateddynamics.battery.absorb.in_use": "Хранилище уже используется",
+  "gui.integrateddynamics.battery.absorb.invalid": "Поглощение невозможно",
+  "gui.integrateddynamics.battery.absorb.disabled": "Поглощение отключено",
+  "info_book.integrateddynamics.manual.machines.energy_battery.text5": "Нажмите ПКМ по установленной батарее, чтобы посмотреть запас энергии, задать её приоритет и канал энергии в сети. Вставьте другие энергетические батареи в её слот, чтобы полностью поглотить их: их ёмкость и энергия добавятся к этой батарее."
 }

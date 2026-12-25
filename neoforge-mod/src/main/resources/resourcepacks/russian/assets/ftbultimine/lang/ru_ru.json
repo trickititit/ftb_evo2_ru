@@ -21,5 +21,14 @@
   "ftbultimine.modifier.max_blocks": "FTB Ultimine: максимум блоков",
   "ftbultimine.modifier.cooldown": "FTB Ultimine: перезарядка в тактах",
   "ftbultimine.modifier.exhaustion": "FTB Ultimine: расход сытости",
-  "ftbultimine.modifier.experience": "FTB Ultimine: расход опыта"
+  "ftbultimine.modifier.experience": "FTB Ultimine: расход опыта",
+  "ftbultimine.client_settings.general.double_tap_window_ms": "Интервал двойного нажатия (мс)",
+  "ftbultimine.client_settings.general.double_tap_window_ms.tooltip": "Максимальный интервал в миллисекундах между двумя нажатиями клавиши Ultimine для закрепления активного режима. Нажмите клавишу ещё раз, чтобы выключить его.\nУстановите 0, чтобы отключить включение двойным нажатием.",
+  "ftbultimine.server_settings.features.right_click_planting": "Семена: посадка сразу на нескольких грядках",
+  "ftbultimine.server_settings.features.right_click_planting.tooltip": "Удерживая клавишу Ultimine, нажмите ПКМ семенами (пшеницей, морковью, картофелем и т. д.) по грядке, чтобы засадить сразу несколько грядок",
+  "ftbultimine.server_settings.costs_limits.limit_to_world_border": "Ограничивать Ultimine границей мира",
+  "ftbultimine.server_settings.costs_limits.limit_to_world_border.tooltip": "Если включено и в мире установлена граница, Ultimine не затронет блоки за её пределами",
+  "key.category.ftbultimine.shapes": "Формы FTB Ultimine",
+  "key.ftbultimine.shapes.select_shape.ftbultimine.shapeless": "Произвольная форма",
+  "key.ftbultimine.shapes.select_shape.ftbultimine.escape_tunnel": "Туннель для выхода"
 }

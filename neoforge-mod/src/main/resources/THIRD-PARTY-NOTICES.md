@@ -166,7 +166,6 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Huge Structure Blocks — SamB440**. Declared license: LGPL-3.0. Namespaces: hugestructureblocks.
 - **Ice And Fire Community Edition — IAFEnvoy, xiaowu, uoay, aelux**. Declared license: LGPL-3.0. Namespaces: iceandfire.
 - **imfast — Bielhiss**. Declared license: GNU LGPL 3.0. Namespaces: imfast.
-- **Industrial Foregoing Souls — Buuz135, Rid**. Declared license: MIT. Namespaces: industrialforegoingsouls.
 - **Industrial Foregoing — Buuz135**. Declared license: MIT. Namespaces: industrialforegoing, titanium.
 - **Infinity Storage — benbenlaw**. Declared license: MIT. Namespaces: infinitystorage.
 - **IntegratedDynamics — Not declared; IntegratedDynamics-Compat — Not declared**. Declared license: MIT. Namespaces: integrateddynamics, integrateddynamicscompat.
@@ -327,7 +326,7 @@ Upstream license/notice files, when present at the JAR root or META-INF, are inc
 - **Titam Lib — titammods**. Declared license: All rights reserved. Namespaces: titamlib.
 - **Titanium — Not declared**. Declared license: GNU LESSER GENERAL PUBLIC LICENSE. Namespaces: titanium.
 - **Tool Belt — gigaherz**. Declared license: BSD (3 clause). Namespaces: toolbelt.
-- **Training Dummy — Not declared**. Declared license: All Rights Reserved. Namespaces: trainingdummy.
+- **Training Dummy — Topiinho**. Declared license: All Rights Reserved. Namespaces: trainingdummy.
 - **Transparent AE2 — rearth**. Declared license: All Rights Reserved. Namespaces: transparentae2.
 - **Trash Cans — SuperMartijn642**. Declared license: All rights reserved. Namespaces: trashcans.
 - **TrashSlot — BlayTheNinth**. Declared license: All Rights Reserved. Namespaces: trashslot.
